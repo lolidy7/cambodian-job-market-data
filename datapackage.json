@@ -1,7 +1,7 @@
 {
   "name": "cambodian-job-market-data",
   "title": "Cambodian Job Market Data",
-  "description": "Cambodian job market data from online job postings: which occupations employers are hiring for and what they ask for, by occupation (ISCO-08 / CSCO), sector (ISIC Rev.4 groups) and company size: skills (linked to ESCO), education, experience, seniority and fields of study. Grouped data only. Every group has at least 10 postings from at least 3 employers, no employer supplies more than half of a group, and each group carries a confidence level.",
+  "description": "Cambodian job market data from online job postings: which occupations employers are hiring for and what they ask for, by occupation (ISCO-08 / CSCO), sector (ISIC Rev.4 groups) and company size: skills (linked to ESCO), education, experience, seniority, fields of study and advertised pay. Also what kind of work each occupation is (interests, subjects, activities), from O*NET. Grouped data only. Every group has at least 10 postings from at least 3 employers, no employer supplies more than half of a group, and each group carries a confidence level.",
   "homepage": "https://github.com/lolidy7/cambodian-job-market-data",
   "licenses": [
     {
@@ -42,6 +42,10 @@
     {
       "title": "ESCO v1.2, European Skills, Competences, Qualifications and Occupations (European Commission, CC BY 4.0)",
       "path": "https://esco.ec.europa.eu"
+    },
+    {
+      "title": "O*NET 31.1 Database (U.S. Department of Labor, Employment and Training Administration, CC BY 4.0), modified by ACHIP",
+      "path": "https://www.onetcenter.org/database.html"
     },
     {
       "title": "ISIC Rev.4, International Standard Industrial Classification (UN)",
@@ -340,6 +344,198 @@
       "mediatype": "text/csv"
     },
     {
+      "name": "salary_ranges",
+      "title": "Advertised monthly pay, by occupation and experience",
+      "description": "Monthly pay in USD, from the postings that show a salary (about 1 in 8). Each posting counts once, at the middle of its advertised range. A group has at least 10 such postings from at least 3 employers, and no employer supplies more than half. All employers together, not split by sector or size.",
+      "schema": {
+        "primaryKey": [
+          "snapshot_date",
+          "isco_code",
+          "education",
+          "experience"
+        ],
+        "fields": [
+          {
+            "name": "snapshot_date",
+            "type": "date"
+          },
+          {
+            "name": "isco_level",
+            "type": "integer",
+            "description": "4, 3 or 2 digits; 0 = every occupation together."
+          },
+          {
+            "name": "isco_code",
+            "type": "string",
+            "description": "ISCO-08 code, or 'all' when isco_level is 0."
+          },
+          {
+            "name": "education",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "all",
+                "bachelor"
+              ]
+            },
+            "description": "all = every posting that shows a salary; bachelor = only those asking for a bachelor's degree or higher."
+          },
+          {
+            "name": "experience",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "all",
+                "0",
+                "1-2",
+                "3-4",
+                "5+"
+              ]
+            },
+            "description": "Minimum years of experience asked for. all = not split."
+          },
+          {
+            "name": "postings",
+            "type": "integer",
+            "description": "Postings in the group that show a salary."
+          },
+          {
+            "name": "employers",
+            "type": "integer"
+          },
+          {
+            "name": "pay_low",
+            "type": "integer",
+            "description": "25th percentile, USD a month, rounded to $10."
+          },
+          {
+            "name": "pay_median",
+            "type": "integer",
+            "description": "Median, USD a month, rounded to $10."
+          },
+          {
+            "name": "pay_high",
+            "type": "integer",
+            "description": "75th percentile, USD a month, rounded to $10."
+          },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "high",
+                "medium",
+                "early"
+              ]
+            },
+            "description": "Same thresholds as occupation_demand, counted on the postings that show a salary."
+          }
+        ]
+      },
+      "path": "data/salary_ranges.csv",
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "occupation_profiles",
+      "title": "What each occupation is",
+      "description": "Every ISCO-08 unit group with a rating in occupation_traits, including those with few or no online postings. Does not come from postings.",
+      "schema": {
+        "primaryKey": [
+          "isco_code"
+        ],
+        "fields": [
+          {
+            "name": "isco_code",
+            "type": "string",
+            "description": "ISCO-08 4-digit code."
+          },
+          {
+            "name": "name_en",
+            "type": "string"
+          },
+          {
+            "name": "name_km",
+            "type": "string",
+            "description": "Khmer name from CSCO."
+          },
+          {
+            "name": "about_en",
+            "type": "string",
+            "description": "What people in the occupation do, from the ISCO-08 definition (through ESCO)."
+          },
+          {
+            "name": "basis",
+            "type": "string",
+            "description": "How the ratings were found: through the ESCO-O*NET crosswalk, or from related occupations when there is no direct link."
+          },
+          {
+            "name": "based_on",
+            "type": "string",
+            "description": "The O*NET-SOC codes (or ISCO codes) the ratings come from."
+          }
+        ]
+      },
+      "path": "data/occupation_profiles.csv",
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "occupation_traits",
+      "title": "Interests, subjects and activities, by occupation",
+      "description": "What kind of work each occupation is, to match people with careers. Averages of O*NET 31.1 ratings, moved to ISCO-08 with the ESCO-O*NET crosswalk. The ratings describe occupations in the United States, not Cambodian postings.",
+      "schema": {
+        "primaryKey": [
+          "isco_code",
+          "trait_type",
+          "trait"
+        ],
+        "foreignKeys": [
+          {
+            "fields": "isco_code",
+            "reference": {
+              "resource": "occupation_profiles",
+              "fields": "isco_code"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "name": "isco_code",
+            "type": "string"
+          },
+          {
+            "name": "trait_type",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "interest",
+                "subject",
+                "activity"
+              ]
+            },
+            "description": "interest = the six RIASEC interest types; subject = knowledge used, by school subject; activity = how important an activity is."
+          },
+          {
+            "name": "trait",
+            "type": "string",
+            "description": "For subjects, 'khmer' is O*NET's knowledge of the workers' own language and 'english' is its foreign language."
+          },
+          {
+            "name": "score",
+            "type": "number",
+            "description": "interest: 1-7. subject and activity: 1-5."
+          }
+        ]
+      },
+      "path": "data/occupation_traits.csv",
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
       "name": "occupations",
       "title": "Occupation codes (ISCO-08 / CSCO)",
       "schema": {
@@ -537,6 +733,6 @@
       "mediatype": "text/csv"
     }
   ],
-  "version": "v0.1",
-  "created": "2026-12-23T09:23:15+00:00"
+  "version": "v0.2",
+  "created": "2026-12-23T19:15:41+00:00"
 }

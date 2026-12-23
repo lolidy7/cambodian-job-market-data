@@ -1,4 +1,4 @@
-# Methodology (v0.1)
+# Methodology (v0.2)
 
 ## 1. Collection
 
@@ -97,7 +97,35 @@ An independent check recomputes every published row from the source data
 before each export. It also confirms that no employer name appears anywhere in
 the files.
 
-## 6. Confidence levels
+## 6. Advertised pay
+
+- Only postings that show a monthly salary in USD are used (12%). Amounts in
+  riel are not read. A posting that gives a range counts once, at the middle
+  of its range.
+- Published figures are the 25th percentile, the median and the 75th
+  percentile, rounded to $10.
+- Groups follow the same privacy rules as above, counted only on the postings
+  that show a salary, for ISCO 4, 3 and 2 digits, and for all occupations
+  together. They are split by the minimum experience asked for and by whether
+  a degree is asked for.
+
+## 7. Interests, subjects and activities
+
+These two tables describe the occupation itself and do not come from postings.
+
+- O\*NET 31.1 rates about 900 occupations in the United States. The official
+  ESCO–O\*NET crosswalk links them to ESCO occupations, and ESCO gives each one
+  an ISCO-08 code.
+- For each ISCO-08 unit group, the linked ratings are averaged. Exact links
+  count 4, close and narrow links 2, and broad links 1.
+- Unit groups without a direct link take the average of related occupations.
+  The `basis` column says which method was used and `based_on` lists the codes.
+- School subjects are O\*NET knowledge areas. "Khmer" is O\*NET's knowledge of
+  the workers' own language, and "English" is its foreign language.
+- The ratings suggest careers to explore. They are not a validated test for
+  Cambodia.
+
+## 8. Confidence levels
 
 The thresholds come from a stability test. For each occupation, the employers
 were split into two random halves 30 times, and the top 10 skills of each half
@@ -109,7 +137,7 @@ were compared.
 | medium | 40+ postings, 15+ employers | about 7 of 10 |
 | early | 10+ postings, 3+ employers | about 5–6 of 10 |
 
-## 7. Known limits
+## 9. Known limits
 
 - **Online postings are not the whole labour market.**
   - The data over-represents office, sales, finance and marketing jobs and

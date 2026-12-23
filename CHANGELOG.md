@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.2 (snapshot 2026-12-22): pay and career profiles
+
+- Same postings as v0.1. The v0.1 tables have not changed.
+- New tables:
+  - salary_ranges: advertised monthly pay by occupation, experience and degree
+  - occupation_profiles: what people do in each of 429 occupations
+  - occupation_traits: interests (RIASEC), school subjects and activities, from
+    O\*NET 31.1
+
 ## v0.1 (snapshot 2026-12-22): first release of Cambodian Job Market Data
 
 - 3,490 postings from 683 employers, collected from CamHR, JobNet and Workingna.
