@@ -1,0 +1,151 @@
+﻿isco_code,isco_level,parent_code,name_en,name_km
+11,2,,"Chief executives, senior officials and legislators",នាយកប្រតិបត្តិ មន្ត្រីជាន់ខ្ពស់ និងនីតិពន្ធ
+112,3,11,Managing directors and chief executives,នាយកគ្រប់គ្រង និងនាយកប្រតិបត្តិ
+1120,4,112,Managing directors and chief executives,នាយកគ្រប់គ្រង និងនាយកប្រតិបត្តិ
+12,2,,Administrative and commercial managers,អ្នកគ្រប់គ្រងផ្នែករដ្ឋបាល និងពាណិជ្ជកម្ម
+121,3,12,Business services and administration managers,អ្នកគ្រប់គ្រងសេវាកម្មធុរកិច្ច និងរដ្ឋបាល
+1211,4,121,Finance managers,អ្នកគ្រប់គ្រងហិរញ្ញវត្ថុ
+1212,4,121,Human resource managers,អ្នកគ្រប់គ្រងធនធានមនុស្ស
+1219,4,121,Business services and administration managers not elsewhere classified,អ្នកគ្រប់គ្រងសេវាកម្មធុរកិច្ច និងរដ្ឋបាល មិនបានចាត់ថ្នាក់
+122,3,12,"Sales, marketing and development managers",អ្នកគ្រប់គ្រងផ្នែកលក់ ទីផ្សារ និងការអភិវឌ្ឍ
+1221,4,122,Sales and marketing managers,អ្នកគ្រប់គ្រងផ្នែកលក់ ទីផ្សារ និងការអភិវឌ្ឍ
+13,2,,Production and specialised services managers,អ្នកគ្រប់គ្រងផ្នែកផលិតកម្ម និងសេវាកម្មតាមឯកទេស
+132,3,13,"Manufacturing, mining, construction, and distribution managers",អ្នកគ្រប់គ្រងផ្នែកកម្មន្តសាល ការជីករ៉ែ សំណង់ និងការចែកចាយ
+1321,4,132,Manufacturing managers,អ្នកគ្រប់គ្រងផ្នែកកម្មន្តសាល
+1323,4,132,Construction managers,អ្នកគ្រប់គ្រងផ្នែកសំណង់
+1324,4,132,"Supply, distribution and related managers",អ្នកគ្រប់គ្រងផ្នែកផ្គត់ផ្គង់ ចែកចាយ និងការងារដែលពាក់ព័ន្ធ
+133,3,13,Information and communications technology service managers,អ្នកគ្រប់គ្រងផ្នែកសេវាកម្មបច្ចេកវិទ្យាទូរគមនាគមន៍ និងព័ត៌មានវិទ្យា
+1330,4,133,Information and communications technology service managers,អ្នកគ្រប់គ្រងផ្នែកសេវាកម្មបច្ចេកវិទ្យាទូរគមនាគមន៍ និងព័ត៌មានវិទ្យា
+134,3,13,Professional services managers,អ្នកគ្រប់គ្រងផ្នែកសេវាកម្មវិជ្ជាជីវៈ
+1345,4,134,Education managers,អ្នកគ្រប់គ្រងផ្នែកសេវាកម្មអប់រំ
+1346,4,134,Financial and insurance services branch managers,អ្នកគ្រប់គ្រងសាខាផ្នែកសេវាកម្មហិរញ្ញវត្ថុ និងធានារ៉ាប់រង
+14,2,,"Hospitality, retail and other services managers",អ្នកគ្រប់គ្រងផ្នែកបដិសណ្ឋារកិច្ច លក់រាយ និង សេវាកម្មដទៃទៀត
+141,3,14,Hotel and restaurant managers,អ្នកគ្រប់គ្រងសណ្ឋាគារ និងភោជនីយដ្ឋាន
+1412,4,141,Restaurant managers,អ្នកគ្រប់គ្រងភោជនីយដ្ឋាន
+142,3,14,Retail and wholesale trade managers,អ្នកគ្រប់គ្រងផ្នែកពាណិជ្ជកម្ម លក់រាយ និងលក់ដុំ
+1420,4,142,Retail and wholesale trade managers,អ្នកគ្រប់គ្រងផ្នែកពាណិជ្ជកម្ម លក់រាយ និងលក់ដុំ
+143,3,14,Other services managers,អ្នកគ្រប់គ្រងផ្នែកសេវាកម្មដទៃទៀត
+1439,4,143,Services managers not elsewhere classified,អ្នកគ្រប់គ្រងផ្នែកសេវាកម្ម មិនបានចាត់ថ្នាក់
+21,2,,Science and engineering professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកវិទ្យាសាស្ត្រ និងវិស្វកម្ម
+214,3,21,Engineering professionals (excluding electrotechnology),អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកវិស្វកម្ម (មិនរាប់បញ្ចូលបច្ចេកវិទ្យាអគ្គិសនី)
+2141,4,214,Industrial and production engineers,វិស្វករផ្នែកឧស្សាហកម្ម និងផលិតកម្ម
+2142,4,214,Civil engineers,វិស្វករផ្នែកសំណង់ស៊ីវិល
+2149,4,214,Engineering professionals not elsewhere classified,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកវិស្វកម្មដទៃទៀត មិនបានចាត់ថ្នាក់
+215,3,21,Electrotechnology engineers,វិស្វករផ្នែកបច្ចេកវិទ្យាអគ្គិសនី
+216,3,21,"Architects, planners, surveyors and designers",ស្ថាបត្យករ អ្នករៀបចំគម្រោង អ្នកស្ទង់អង្កេត និងអ្នករចនាម៉ូដ
+2166,4,216,Graphic and multimedia designers,អ្នករចនាក្រាហ្វិក និងពហុប្រព័ន្ធផ្សព្វផ្សាយ
+22,2,,Health professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកសុខភាព
+226,3,22,Other health professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកសុខភាពដទៃទៀត
+23,2,,Teaching professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកបង្រៀន
+233,3,23,Secondary education teachers,គ្រូបង្រៀនកម្រិតមធ្យមសិក្សា
+2330,4,233,Secondary education teachers,គ្រូបង្រៀនកម្រិតមធ្យមសិក្សា គ្រូបង្រៀនវិទ្យាល័យ គ្រូបង្រៀនអនុវិទ្យាល័យ
+234,3,23,Primary school and early childhood teachers,គ្រូបង្រៀនកម្រិតបឋមសិក្សា និងមត្តេយ្យសាលា
+2341,4,234,Primary school teachers,គ្រូបង្រៀនបឋមសិក្សាចំណេះដឹងទូទៅ
+235,3,23,Other teaching professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកបង្រៀនដ៏ទៃទៀត
+2353,4,235,Other language teachers,គ្រូបង្រៀនភាសាបរទេសផ្សេងៗ
+24,2,,Business and administration professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកអាជីវកម្ម និងរដ្ឋបាល
+241,3,24,Finance professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកហិរញ្ញវត្ថុ
+2411,4,241,Accountants,គណនេយ្យករ សវនករ
+2412,4,241,Financial and investment advisers,អ្នកប្រឹក្សាផ្នែកហិរញ្ញវត្ថុ និងការវិនិយោគ
+2413,4,241,Financial analysts,អ្នកវិភាគហិរញ្ញវត្ថុ
+242,3,24,Administration professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកកិច្ចការរដ្ឋបាល
+2421,4,242,Management and organisation analysts,អ្នកវិភាគការគ្រប់គ្រង និងការចាត់តាំង
+2422,4,242,Policy administration professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកកិច្ចការគោលនយោបាយ
+2423,4,242,Personnel and careers professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកបុគ្គលិក និងមុខរបរ
+2424,4,242,Training and staff development professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកបណ្តុះបណ្តាល និងការអភិវឌ្ឍបុគ្គលិក
+243,3,24,"Sales, marketing and public relations professionals",អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកលក់ ទីផ្សារ និងទំនាក់ទំនងសាធារណៈ
+2431,4,243,Advertising and marketing professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកផ្សព្វផ្សាយពាណិជ្ជកម្ម និងទីផ្សារ
+2433,4,243,Technical and medical sales professionals (excluding ICT),អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកលក់បច្ចេកវិទ្យា និងផលិតផលវេជ្ជសាស្ត្រ (លើកលែងICT)
+2434,4,243,Information and communications technology sales professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកការលក់បច្ចេកវិទ្យាព័ត៌មានបច្ចេកវិទ្យា និងទូរគមនាគមន៍
+25,2,,Information and communications technology professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកបច្ចេកវិទ្យាទូរគមនាគមន៍ និងព័ត៌មានវិទ្យា ICT
+251,3,25,Software and applications developers and analysts,អ្នកវិភាគ និងអ្នកបង្កើតផ្នែកទន់ និងកម្មវិធីនៃកុំព្យូទ័រ
+2511,4,251,Systems analysts,អ្នកវិភាគប្រព័ន្ធ
+2512,4,251,Software developers,អ្នកបង្កើតផ្នែកទន់នៃកុំព្យូទ័រ
+2514,4,251,Applications programmers,អ្នកសរសេរកម្មវិធីកុំព្យូទ័រ
+252,3,25,Database and network professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកទិន្នន័យមូលដ្ឋាន និងបណ្តាញ
+2522,4,252,Systems administrators,អ្នកគ្រប់គ្រងប្រព័ន្ធកុំព្យូទ័រ
+2529,4,252,Database and network professionals not elsewhere classified,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកទិន្នន័យមូលដ្ឋាន និងបណ្តាញផ្សេងទៀត មិនបានចាត់ថ្នាក់
+26,2,,"Legal, social and cultural professionals",អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកច្បាប់ សង្គម និងវប្បធម៌
+261,3,26,Legal professionals,អ្នកមានវិជ្ជាជីវៈជំនាញផ្នែកច្បាប់
+2611,4,261,Lawyers,មេធាវី
+264,3,26,"Authors, journalists and linguists",អ្នកនិពន្ធ អ្នកសារព័ត៌មាន និងអ្នកជំនាញផ្នែកភាសា
+2643,4,264,"Translators, interpreters and other linguists",អ្នកជំនាញបកប្រែភាសា បកប្រែភាសាដោយប្រដេញតាមអ្នកភាសាវិទ្យា
+265,3,26,Creative and performing artists,សិល្បករច្នៃប្រឌិត និងអ្នកសម្ដែងសិល្បៈ
+2654,4,265,"Film, stage and related directors and producers",អ្នកផលិតភាពយន្ត អ្នករៀបចំឆាក និងអ្នកដឹកនាំដែលពាក់ព័ន្ធ
+31,2,,Science and engineering associate professionals,សហការីវិជ្ជាជីវៈជំនាញផ្នែកវិទ្យាសាស្ត្រ និងវិស្វកម្ម
+311,3,31,Physical and engineering science technicians,អ្នកបច្ចេកទេសផ្នែកវិទ្យាសាស្ត្ររូបវិទ្យា និងវិស្វកម្ម
+312,3,31,"Mining, manufacturing and construction supervisors",អ្នកត្រួតពិនិត្យផ្នែកជីករ៉ែ កម្មន្តសាល និងសំណង់
+3122,4,312,Manufacturing supervisors,អ្នកត្រួតពិនិត្យផ្នែកកម្មន្តសាលកម្ម
+33,2,,Business and administration associate professionals,សហការវិជ្ជាជីវៈជំនាញផ្នែកធុរកិច្ច និងរដ្ឋបាល
+331,3,33,Financial and mathematical associate professionals,សហការវិជ្ជាជីវៈជំនាញផ្នែកហិរញ្ញវត្ថុ និងគិតលេខ
+3312,4,331,Credit and loans officers,មន្ត្រីឥណទាន និងកម្ចី
+3313,4,331,Accounting associate professionals,សហការវិជ្ជាជីវៈជំនាញផ្នែកគណនេយ្យ
+332,3,33,Sales and purchasing agents and brokers,ភ្នាក់ងារទិញលក់ និងឈ្មួញកណ្ដាល
+3321,4,332,Insurance representatives,អ្នកតំណាងធានារ៉ាប់រង
+3322,4,332,Commercial sales representatives,អ្នកតំណាងផ្នែកលក់ពាណិជ្ជកម្ម
+3323,4,332,Buyers,អ្នកទិញ
+333,3,33,Business services agents,ភ្នាក់ងារសេវាកម្មធុរកិច្ច
+3331,4,333,Clearing and forwarding agents,ភ្នាក់ងារពិនិត្យទូទាត់ និងបញ្ជូនត
+3332,4,333,Conference and event planners,អ្នកធ្វើគម្រោងកម្មវិធីសន្និសីទ និងព្រឹត្តិការណ៍
+3334,4,333,Real estate agents and property managers,ភ្នាក់ងារអចលនទ្រព្យ និងអ្នកគ្រប់គ្រងទ្រព្យសម្បត្តិ
+334,3,33,Administrative and specialised secretaries,លេខាធិការរដ្ឋបាល និងឯកទេស
+3341,4,334,Office supervisors,អ្នកត្រួតពិនិត្យការងារការិយាល័យ
+3343,4,334,Administrative and executive secretaries,លេខាធិការរដ្ឋបាល និងប្រតិបត្តិ
+34,2,,"Legal, social, cultural and related associate professionals",សហការវិជ្ជាជីវៈជំនាញផ្នែកច្បាប់ សង្គម វប្បធម៌ និង សហការវិជ្ជាជីវៈជំនាញ ដែលពាក់ព័ន្ធ
+343,3,34,"Artistic, cultural and culinary associate professionals",សហការីជំនាញវិជ្ជាជីវៈជំនាញផ្នែកសិល្បៈ វប្បធម៌ និងវិជ្ជាធ្វើម្ហូប
+3432,4,343,Interior designers and decorators,អ្នករចនា និងតុបតែងលម្អខាងក្នុង
+3434,4,343,Chefs,ចុងភៅ
+35,2,,Information and communications technicians,អ្នកបច្ចេកទេសផ្នែកទូរគមនាគមន៍ និងព័ត៌មានវិទ្យា
+351,3,35,Information and communications technology operations and user support technicians,អ្នកបច្ចេកទេសផ្នែកប្រតិបត្តិការបច្ចេកវិទ្យាព័ត៌មានវិទ្យា និងទំនាក់ទំនង និងអ្នក បច្ចេកទេសគាំទ្រអ្នកប្រើប្រាស់
+3512,4,351,Information and communications technology user support technicians,អ្នកបច្ចេកទេសគាំទ្រអ្នកប្រើប្រាស់ផ្នែកប្រតិបត្តិការបច្ចេកវិទ្យាព័ត៌មានវិទ្យា និងទំនាក់ទំនង
+41,2,,General and keyboard clerks,ស្មៀនទូទៅ និងស្មៀនវាយអក្សរ ឬលេខ
+411,3,41,General office clerks,ស្មៀនការិយាល័យទូទៅ
+4110,4,411,General office clerks,ស្មៀនការិយាល័យទូទៅ
+42,2,,Customer services clerks,ស្មៀនបម្រើសេវាកម្មដល់អតិថិជន
+421,3,42,"Tellers, money collectors and related clerks",ស្មៀនបើក/ទទួលប្រាក់ ប្រមូលប្រាក់ និងស្មៀនដែលពាក់ព័ន្ធ
+4211,4,421,Bank tellers and related clerks,ស្មៀនបើក/ទទួលប្រាក់ និងស្មៀនដែលពាក់ព័ន្ធ
+4214,4,421,Debt-collectors and related workers,អ្នកប្រមូលបំណុល និងអ្នកធ្វើការពាក់ព័ន្ធ
+422,3,42,Client information workers,អ្នកផ្តល់ព័ត៌មានដល់អតិថិជន
+4222,4,422,Contact centre information clerks,ស្មៀនសម្រាប់ទំនាក់ទំនងព័ត៌មាននៅទីស្នាក់ការកណ្តាល
+4224,4,422,Hotel receptionists,អ្នកទទួលភ្ញៀវនៅសណ្ឋាគារ
+4226,4,422,Receptionists (general),អ្នកទទួលភ្ញៀវ (ទូទៅ)
+4229,4,422,Client information workers not elsewhere classified,អ្នកធ្វើការសម្រាប់ព័ត៌មានអតិថិជន មិនបានចាត់ថ្នាក់
+43,2,,Numerical and material recording clerks,ស្មៀនកត់ត្រាលេខ និងសម្ភារៈ
+431,3,43,Numerical clerks,ស្មៀនកត់ត្រាលេខ
+4311,4,431,Accounting and bookkeeping clerks,ស្មៀនផ្នែកគណនេយ្យ និងបញ្ជីគណនេយ្យ
+432,3,43,Material-recording and transport clerks,ស្មៀនកត់ត្រាសម្ភារៈ និងដឹកជញ្ជួន
+4321,4,432,Stock clerks,ស្មៀនផ្នែកស្តុកទំនិញ
+4322,4,432,Production clerks,ស្មៀនផ្នែកផលិតកម្ម
+4323,4,432,Transport clerks,ស្មៀនផ្នែកដឹកជញ្ជូន
+44,2,,Other clerical support workers,អ្នកធ្វើការគាំទ្រការងារស្មៀនដទៃទៀត
+441,3,44,Other clerical support workers,អ្នកធ្វើការគាំទ្រការងារស្មៀនដទៃទៀត
+4416,4,441,Personnel clerks,ស្មៀនផ្នែកបុគ្គលិក
+51,2,,Personal service workers,អ្នកធ្វើការផ្នែកសេវាកម្មផ្ទាល់ខ្លួន
+513,3,51,Waiters and bartenders,អ្នករត់តុ និងអ្នកក្រឡុកស
+5131,4,513,Waiters,អ្នករត់តុ
+5132,4,513,Bartenders,អ្នកក្រឡុកស្រា
+52,2,,Sales workers,អ្នកធ្វើការងារផ្នែកលក់
+522,3,52,Shop salespersons,អ្នកលក់ក្នុងហាង
+5222,4,522,Shop supervisors,អ្នកត្រួតពិនិត្យកិច្ចការក្នុងហាងលក់ទំនិញ
+5223,4,522,Shop sales assistants,ជំនួយការផ្នែកលក់
+524,3,52,Other sales workers,អ្នកធ្វើការផ្នែកលក់ដទៃទៀត
+5244,4,524,Contact centre salespersons,អ្នកទំនាក់ទំនងផ្នែកលក់តាមទូរស័ព្ទ
+53,2,,Personal care workers,អ្នកធ្វើការផ្នែកថែទាំផ្ទាល់ខ្លួន
+531,3,53,Child care workers and teachers’ aides,អ្នកធ្វើការផ្នែកថែទាំកុមារ និងជំនួយការគ្រូបង្រៀន
+5312,4,531,Teachers’ aides,ជំនួយការគ្រូបង្រៀន
+54,2,,Protective services workers,អ្នកធ្វើការផ្នែកសេវាកម្មការពារ
+541,3,54,Protective services workers,អ្នកធ្វើការផ្នែកសេវាកម្មការពារ
+5414,4,541,Security guards,អ្នកយាម/សន្តិសុខ
+72,2,,"Metal, machinery and related trades workers",អ្នកធ្វើការផ្នែកលោហធាតុ គ្រឿងម៉ាស៊ីន និងអ្នកធ្វើការពាណិជ្ជកម្មដែលពាក់ព័ន្ធ
+723,3,72,Machinery mechanics and repairers,ជាងម៉ាស៊ីន និងជាងជួសជុល
+7231,4,723,Motor vehicle mechanics and repairers,ជាងម៉ាស៊ីន និងជាងជួសជុលយានយន្ត
+7233,4,723,Agricultural and industrial machinery mechanics and repairers,ជាងម៉ាស៊ីន និងជាងជួសជុលគ្រឿងយន្តកសិកម្ម និងឧស្សាហកម្ម
+74,2,,Electrical and electronic trades workers,អ្នកធ្វើការផ្នែកអគ្គិសនី និងអេឡិចត្រូនិក
+75,2,,"Food processing, wood working, garment and other craft and related trades workers",អ្នកធ្វើការផ្នែកសិប្បកម្មកែច្នៃម្ហូបអាហារ ការងារជាងឈើ វាយនភណ្ឌ សិប្បកម្ម ដទៃទៀត និងមុខរបរដែលពាក់ព័ន្ធ
+83,2,,Drivers and mobile plant operators,អ្នកបើកបរយានយន្ត និងការីរោងចក្រចល័ត
+832,3,83,"Car, van and motorcycle drivers",អ្នកបើកបររថយន្ត រថយន្តដឹកទំនិញ និងទោចក្រយានយន្ត
+8322,4,832,"Car, taxi and van drivers",អ្នកបើកបររថយន្តធុនតូច តាក់ស៊ី និងរថយន្តដឹកទំនិញ
+91,2,,Cleaners and helpers,អ្នកសម្អាត និងអ្នកជួយកិច្ចការ
+911,3,91,"Domestic, hotel and office cleaners and helpers",អ្នកសម្អាត និងអ្នកជួយកិច្ចការតាមផ្ទះ សណ្ឋាគារ និងការិយាល័យ
+9112,4,911,"Cleaners and helpers in offices, hotels and other establishments",អ្នកសម្អាត និងអ្នកជួយកិច្ចការតាមការិយាល័យ សណ្ឋាគារ និងគ្រឹះស្ថានផ្សេងៗ
+93,2,,"Labourers in mining, construction, manufacturing and transport",កម្មករជីករ៉ែ សំណង់ កម្មន្តសាល និងដឹកជញ្ជូន

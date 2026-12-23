@@ -1,0 +1,13 @@
+﻿sector,name_en,name_km,isic_sections
+agri_mining_energy,"Agriculture, mining and energy",កសិកម្ម រ៉ែ និងថាមពល,ABDE
+business_services,Professional and business services,សេវាវិជ្ជាជីវៈ និងសេវាអាជីវកម្ម,MN
+construction_real_estate,Construction and real estate,សំណង់ និងអចលនទ្រព្យ,FL
+education,Education,អប់រំ,P
+finance,Finance and insurance,ហិរញ្ញវត្ថុ និងធានារ៉ាប់រង,K
+health,Health,សុខាភិបាល,Q
+hospitality,Hospitality and tourism,បដិសណ្ឋារកិច្ច និងទេសចរណ៍,I
+ict_media,ICT and media,ព័ត៌មានវិទ្យា ទូរគមនាគមន៍ និងប្រព័ន្ធផ្សព្វផ្សាយ,J
+manufacturing,Manufacturing,ផលិតកម្ម,C
+public_social_other,"Public, social and other services",សេវាសាធារណៈ សង្គម និងសេវាផ្សេងៗ,ORSU
+trade,Trade and distribution,ពាណិជ្ជកម្ម និងការចែកចាយ,G
+transport,Transport and logistics,ដឹកជញ្ជូន និងភស្តុភារ,H

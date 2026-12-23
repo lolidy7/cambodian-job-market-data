@@ -1,0 +1,2889 @@
+﻿snapshot_date,breakdown,sector,size_band,isco_level,isco_code,field_of_study,postings_naming_field,share_of_postings,confidence
+2026-12-22,all,all,all,2,21,visual arts,5,0.0323,high
+2026-12-22,all,all,all,3,243,design,4,0.0163,high
+2026-12-22,all,all,all,3,243,statistics,5,0.0204,high
+2026-12-22,all,all,all,3,243,public relations,4,0.0163,high
+2026-12-22,all,all,all,3,243,advertising,3,0.0122,high
+2026-12-22,all,all,all,3,243,medicine,6,0.0245,high
+2026-12-22,all,all,all,3,243,nursing,4,0.0163,high
+2026-12-22,all,all,all,4,2431,communications,52,0.3006,high
+2026-12-22,all,all,all,4,2431,business administration,71,0.4104,high
+2026-12-22,all,all,all,4,2431,marketing,140,0.8092,high
+2026-12-22,all,all,all,4,2431,business,29,0.1676,high
+2026-12-22,all,all,all,4,2431,information technology,5,0.0289,high
+2026-12-22,all,all,all,4,2431,management,3,0.0173,high
+2026-12-22,all,all,all,4,2431,business management,4,0.0231,high
+2026-12-22,all,all,all,4,2431,economics,12,0.0694,high
+2026-12-22,all,all,all,4,2431,communication,8,0.0462,high
+2026-12-22,all,all,all,4,2431,digital marketing,15,0.0867,high
+2026-12-22,all,all,all,4,2431,finance,6,0.0347,high
+2026-12-22,all,all,all,4,2431,sales,4,0.0231,high
+2026-12-22,all,all,all,4,2431,digital media,4,0.0231,high
+2026-12-22,all,all,all,4,2431,design,4,0.0231,high
+2026-12-22,all,all,all,4,2431,media,14,0.0809,high
+2026-12-22,all,all,all,4,2431,statistics,5,0.0289,high
+2026-12-22,all,all,all,4,2431,advertising,3,0.0173,high
+2026-12-22,all,all,all,4,2433,information technology,7,0.1707,medium
+2026-12-22,all,all,all,4,2433,marketing,11,0.2683,medium
+2026-12-22,all,all,all,4,2433,business,3,0.0732,medium
+2026-12-22,all,all,all,4,2433,pharmacy,8,0.1951,medium
+2026-12-22,all,all,all,4,2433,mechanical engineering,4,0.0976,medium
+2026-12-22,all,all,all,4,2433,electrical engineering,4,0.0976,medium
+2026-12-22,all,all,all,4,2433,civil engineering,4,0.0976,medium
+2026-12-22,all,all,all,4,2433,engineering,8,0.1951,medium
+2026-12-22,all,all,all,4,2433,medicine,5,0.1220,medium
+2026-12-22,all,all,all,4,2433,business administration,4,0.0976,medium
+2026-12-22,all,all,all,4,2434,information technology,6,0.2609,early
+2026-12-22,all,all,all,4,2434,computer science,6,0.2609,early
+2026-12-22,all,all,all,4,2434,telecommunications,7,0.3043,early
+2026-12-22,all,all,all,4,2434,business administration,4,0.1739,early
+2026-12-22,all,all,all,4,2434,marketing,8,0.3478,early
+2026-12-22,all,all,all,4,2434,business,6,0.2609,early
+2026-12-22,all,all,all,2,25,computer science,75,0.6522,high
+2026-12-22,all,all,all,2,25,management information systems,13,0.1130,high
+2026-12-22,all,all,all,2,25,information technology,69,0.6000,high
+2026-12-22,all,all,all,2,25,finance,3,0.0261,high
+2026-12-22,all,all,all,2,25,statistics,6,0.0522,high
+2026-12-22,all,all,all,2,25,information systems,10,0.0870,high
+2026-12-22,all,all,all,2,25,engineering,6,0.0522,high
+2026-12-22,all,all,all,2,25,business administration,6,0.0522,high
+2026-12-22,all,all,all,2,25,software engineering,19,0.1652,high
+2026-12-22,all,all,all,2,25,data science,5,0.0435,high
+2026-12-22,all,all,all,2,25,economics,5,0.0435,high
+2026-12-22,all,all,all,2,25,cybersecurity,6,0.0522,high
+2026-12-22,all,all,all,2,25,computer engineering,3,0.0261,high
+2026-12-22,all,all,all,3,251,computer science,44,0.6567,medium
+2026-12-22,all,all,all,3,251,management information systems,11,0.1642,medium
+2026-12-22,all,all,all,3,251,finance,3,0.0448,medium
+2026-12-22,all,all,all,3,251,information technology,35,0.5224,medium
+2026-12-22,all,all,all,3,251,statistics,5,0.0746,medium
+2026-12-22,all,all,all,3,251,information systems,4,0.0597,medium
+2026-12-22,all,all,all,3,251,engineering,4,0.0597,medium
+2026-12-22,all,all,all,3,251,business administration,6,0.0896,medium
+2026-12-22,all,all,all,3,251,software engineering,18,0.2687,medium
+2026-12-22,all,all,all,3,251,data science,4,0.0597,medium
+2026-12-22,all,all,all,3,251,economics,5,0.0746,medium
+2026-12-22,all,all,all,4,2511,computer science,15,0.6522,early
+2026-12-22,all,all,all,4,2511,management information systems,7,0.3043,early
+2026-12-22,all,all,all,4,2511,finance,3,0.1304,early
+2026-12-22,all,all,all,4,2511,information technology,12,0.5217,early
+2026-12-22,all,all,all,4,2511,statistics,5,0.2174,early
+2026-12-22,all,all,all,4,2511,business administration,6,0.2609,early
+2026-12-22,all,all,all,4,2511,data science,3,0.1304,early
+2026-12-22,all,all,all,4,2511,economics,5,0.2174,early
+2026-12-22,all,all,all,4,2512,computer science,13,0.5909,early
+2026-12-22,all,all,all,4,2512,software engineering,9,0.4091,early
+2026-12-22,all,all,all,4,2512,information technology,11,0.5000,early
+2026-12-22,all,all,all,4,2514,computer science,8,0.7273,early
+2026-12-22,all,all,all,4,2514,information technology,5,0.4545,early
+2026-12-22,all,all,all,3,252,information technology,34,0.7083,medium
+2026-12-22,all,all,all,3,252,computer science,31,0.6458,medium
+2026-12-22,all,all,all,3,252,information systems,6,0.1250,medium
+2026-12-22,all,all,all,3,252,cybersecurity,6,0.1250,medium
+2026-12-22,all,all,all,4,2522,information technology,13,0.7647,early
+2026-12-22,all,all,all,4,2522,computer science,8,0.4706,early
+2026-12-22,all,all,all,4,2529,computer science,10,0.6250,early
+2026-12-22,all,all,all,4,2529,information technology,12,0.7500,early
+2026-12-22,all,all,all,4,2529,cybersecurity,6,0.3750,early
+2026-12-22,all,all,all,2,26,law,16,0.2807,medium
+2026-12-22,all,all,all,2,26,counselling,5,0.0877,medium
+2026-12-22,all,all,all,2,26,education,3,0.0526,medium
+2026-12-22,all,all,all,2,26,psychology,5,0.0877,medium
+2026-12-22,all,all,all,2,26,social work,3,0.0526,medium
+2026-12-22,all,all,all,2,26,media,8,0.1404,medium
+2026-12-22,all,all,all,2,26,communications,5,0.0877,medium
+2026-12-22,all,all,all,2,26,film,3,0.0526,medium
+2026-12-22,all,all,all,2,26,business administration,4,0.0702,medium
+2026-12-22,all,all,all,2,26,marketing,3,0.0526,medium
+2026-12-22,all,all,all,3,261,law,16,0.9412,early
+2026-12-22,all,all,all,4,2611,law,9,0.9000,early
+2026-12-22,all,all,all,3,264,marketing,3,0.1500,early
+2026-12-22,all,all,all,4,2654,media,5,0.5000,early
+2026-12-22,all,all,all,4,2654,communications,3,0.3000,early
+2026-12-22,all,all,all,4,2654,film,3,0.3000,early
+2026-12-22,all,all,all,2,31,chemistry,9,0.1343,medium
+2026-12-22,all,all,all,2,31,animal science,6,0.0896,medium
+2026-12-22,all,all,all,2,31,mechanical engineering,17,0.2537,medium
+2026-12-22,all,all,all,2,31,electrical engineering,8,0.1194,medium
+2026-12-22,all,all,all,2,31,biology,3,0.0448,medium
+2026-12-22,all,all,all,2,31,chemical engineering,7,0.1045,medium
+2026-12-22,all,all,all,2,31,industrial engineering,6,0.0896,medium
+2026-12-22,all,all,all,2,31,engineering,6,0.0896,medium
+2026-12-22,all,all,all,2,31,food technology,4,0.0597,medium
+2026-12-22,all,all,all,2,31,civil engineering,4,0.0597,medium
+2026-12-22,all,all,all,2,31,construction,4,0.0597,medium
+2026-12-22,all,all,all,3,311,chemistry,9,0.2500,early
+2026-12-22,all,all,all,3,311,mechanical engineering,11,0.3056,early
+2026-12-22,all,all,all,3,311,electrical engineering,5,0.1389,early
+2026-12-22,all,all,all,3,311,chemical engineering,3,0.0833,early
+2026-12-22,all,all,all,3,311,construction,4,0.1111,early
+2026-12-22,all,all,all,3,312,engineering,3,0.1429,early
+2026-12-22,all,all,all,2,33,business administration,295,0.2992,high
+2026-12-22,all,all,all,2,33,finance,196,0.1988,high
+2026-12-22,all,all,all,2,33,business management,37,0.0375,high
+2026-12-22,all,all,all,2,33,accounting,109,0.1105,high
+2026-12-22,all,all,all,2,33,marketing,234,0.2373,high
+2026-12-22,all,all,all,2,33,banking,97,0.0984,high
+2026-12-22,all,all,all,2,33,sales,80,0.0811,high
+2026-12-22,all,all,all,2,33,business,92,0.0933,high
+2026-12-22,all,all,all,2,33,management,78,0.0791,high
+2026-12-22,all,all,all,2,33,supply chain management,47,0.0477,high
+2026-12-22,all,all,all,2,33,procurement,16,0.0162,high
+2026-12-22,all,all,all,2,33,communications,13,0.0132,high
+2026-12-22,all,all,all,2,33,logistics,44,0.0446,high
+2026-12-22,all,all,all,2,33,finance and banking,9,0.0091,high
+2026-12-22,all,all,all,2,33,animal science,9,0.0091,high
+2026-12-22,all,all,all,2,33,economics,47,0.0477,high
+2026-12-22,all,all,all,2,33,information technology,4,0.0041,high
+2026-12-22,all,all,all,2,33,international business,14,0.0142,high
+2026-12-22,all,all,all,2,33,administration,6,0.0061,high
+2026-12-22,all,all,all,2,33,commerce,5,0.0051,high
+2026-12-22,all,all,all,2,33,agronomy,5,0.0051,high
+2026-12-22,all,all,all,2,33,agriculture,10,0.0101,high
+2026-12-22,all,all,all,2,33,hospitality,7,0.0071,high
+2026-12-22,all,all,all,2,33,operations management,3,0.0030,high
+2026-12-22,all,all,all,2,33,real estate,12,0.0122,high
+2026-12-22,all,all,all,2,33,hospitality management,3,0.0030,high
+2026-12-22,all,all,all,2,33,public administration,4,0.0041,high
+2026-12-22,all,all,all,2,33,event management,5,0.0051,high
+2026-12-22,all,all,all,2,33,property management,4,0.0041,high
+2026-12-22,all,all,all,2,33,law,7,0.0071,high
+2026-12-22,all,all,all,2,33,sales and marketing,11,0.0112,high
+2026-12-22,all,all,all,2,33,engineering,15,0.0152,high
+2026-12-22,all,all,all,2,33,construction,3,0.0030,high
+2026-12-22,all,all,all,2,33,international trade,8,0.0081,high
+2026-12-22,all,all,all,2,33,supply chain,6,0.0061,high
+2026-12-22,all,all,all,2,33,construction management,3,0.0030,high
+2026-12-22,all,all,all,2,33,civil engineering,4,0.0041,high
+2026-12-22,all,all,all,2,33,social science,4,0.0041,high
+2026-12-22,all,all,all,2,33,psychology,4,0.0041,high
+2026-12-22,all,all,all,2,33,tourism,5,0.0051,high
+2026-12-22,all,all,all,2,33,foreign languages,4,0.0041,high
+2026-12-22,all,all,all,3,331,accounting,88,0.4000,high
+2026-12-22,all,all,all,3,331,finance,145,0.6591,high
+2026-12-22,all,all,all,3,331,business management,19,0.0864,high
+2026-12-22,all,all,all,3,331,banking,77,0.3500,high
+2026-12-22,all,all,all,3,331,business,13,0.0591,high
+2026-12-22,all,all,all,3,331,management,13,0.0591,high
+2026-12-22,all,all,all,3,331,business administration,39,0.1773,high
+2026-12-22,all,all,all,3,331,economics,23,0.1045,high
+2026-12-22,all,all,all,3,331,marketing,8,0.0364,high
+2026-12-22,all,all,all,4,3312,accounting,14,0.1094,medium
+2026-12-22,all,all,all,4,3312,finance,77,0.6016,medium
+2026-12-22,all,all,all,4,3312,business management,17,0.1328,medium
+2026-12-22,all,all,all,4,3312,banking,64,0.5000,medium
+2026-12-22,all,all,all,4,3312,business,13,0.1016,medium
+2026-12-22,all,all,all,4,3312,management,11,0.0859,medium
+2026-12-22,all,all,all,4,3312,business administration,27,0.2109,medium
+2026-12-22,all,all,all,4,3312,economics,18,0.1406,medium
+2026-12-22,all,all,all,4,3312,marketing,6,0.0469,medium
+2026-12-22,all,all,all,4,3313,accounting,74,0.8706,medium
+2026-12-22,all,all,all,4,3313,finance,66,0.7765,medium
+2026-12-22,all,all,all,4,3313,business administration,11,0.1294,medium
+2026-12-22,all,all,all,4,3313,banking,12,0.1412,medium
+2026-12-22,all,all,all,4,3313,economics,5,0.0588,medium
+2026-12-22,all,all,all,4,3321,business administration,4,0.3636,early
+2026-12-22,all,all,all,4,3321,finance,7,0.6364,early
+2026-12-22,all,all,all,4,3322,business administration,127,0.2646,high
+2026-12-22,all,all,all,4,3322,finance,21,0.0437,high
+2026-12-22,all,all,all,4,3322,business management,14,0.0292,high
+2026-12-22,all,all,all,4,3322,marketing,182,0.3792,high
+2026-12-22,all,all,all,4,3322,banking,19,0.0396,high
+2026-12-22,all,all,all,4,3322,business,43,0.0896,high
+2026-12-22,all,all,all,4,3322,sales,75,0.1562,high
+2026-12-22,all,all,all,4,3322,logistics,9,0.0187,high
+2026-12-22,all,all,all,4,3322,animal science,9,0.0187,high
+2026-12-22,all,all,all,4,3322,economics,18,0.0375,high
+2026-12-22,all,all,all,4,3322,management,25,0.0521,high
+2026-12-22,all,all,all,4,3322,information technology,4,0.0083,high
+2026-12-22,all,all,all,4,3322,commerce,3,0.0063,high
+2026-12-22,all,all,all,4,3322,agronomy,4,0.0083,high
+2026-12-22,all,all,all,4,3322,agriculture,5,0.0104,high
+2026-12-22,all,all,all,4,3322,communications,4,0.0083,high
+2026-12-22,all,all,all,4,3322,sales and marketing,10,0.0208,high
+2026-12-22,all,all,all,4,3323,supply chain management,36,0.4500,medium
+2026-12-22,all,all,all,4,3323,business administration,37,0.4625,medium
+2026-12-22,all,all,all,4,3323,procurement,15,0.1875,medium
+2026-12-22,all,all,all,4,3323,finance,11,0.1375,medium
+2026-12-22,all,all,all,4,3323,marketing,4,0.0500,medium
+2026-12-22,all,all,all,4,3323,economics,3,0.0375,medium
+2026-12-22,all,all,all,4,3323,business,17,0.2125,medium
+2026-12-22,all,all,all,4,3323,logistics,16,0.2000,medium
+2026-12-22,all,all,all,4,3323,accounting,12,0.1500,medium
+2026-12-22,all,all,all,4,3323,engineering,10,0.1250,medium
+2026-12-22,all,all,all,4,3323,supply chain,5,0.0625,medium
+2026-12-22,all,all,all,4,3323,international business,3,0.0375,medium
+2026-12-22,all,all,all,3,333,sales,5,0.0446,high
+2026-12-22,all,all,all,3,333,marketing,28,0.2500,high
+2026-12-22,all,all,all,3,333,business administration,38,0.3393,high
+2026-12-22,all,all,all,3,333,communications,5,0.0446,high
+2026-12-22,all,all,all,3,333,management,6,0.0536,high
+2026-12-22,all,all,all,3,333,international business,4,0.0357,high
+2026-12-22,all,all,all,3,333,logistics,17,0.1518,high
+2026-12-22,all,all,all,3,333,hospitality,4,0.0357,high
+2026-12-22,all,all,all,3,333,business,12,0.1071,high
+2026-12-22,all,all,all,3,333,real estate,12,0.1071,high
+2026-12-22,all,all,all,3,333,supply chain management,8,0.0714,high
+2026-12-22,all,all,all,3,333,event management,5,0.0446,high
+2026-12-22,all,all,all,3,333,property management,4,0.0357,high
+2026-12-22,all,all,all,3,333,finance,6,0.0536,high
+2026-12-22,all,all,all,3,333,international trade,5,0.0446,high
+2026-12-22,all,all,all,3,333,engineering,3,0.0268,high
+2026-12-22,all,all,all,4,3331,international business,3,0.0833,early
+2026-12-22,all,all,all,4,3331,business administration,13,0.3611,early
+2026-12-22,all,all,all,4,3331,logistics,16,0.4444,early
+2026-12-22,all,all,all,4,3331,supply chain management,8,0.2222,early
+2026-12-22,all,all,all,4,3331,international trade,5,0.1389,early
+2026-12-22,all,all,all,4,3332,marketing,11,0.7857,early
+2026-12-22,all,all,all,4,3332,business administration,5,0.3571,early
+2026-12-22,all,all,all,4,3332,communications,5,0.3571,early
+2026-12-22,all,all,all,4,3332,event management,5,0.3571,early
+2026-12-22,all,all,all,4,3332,hospitality,3,0.2143,early
+2026-12-22,all,all,all,4,3334,sales,3,0.0545,medium
+2026-12-22,all,all,all,4,3334,marketing,15,0.2727,medium
+2026-12-22,all,all,all,4,3334,business administration,16,0.2909,medium
+2026-12-22,all,all,all,4,3334,management,5,0.0909,medium
+2026-12-22,all,all,all,4,3334,business,7,0.1273,medium
+2026-12-22,all,all,all,4,3334,real estate,10,0.1818,medium
+2026-12-22,all,all,all,4,3334,property management,4,0.0727,medium
+2026-12-22,all,all,all,4,3334,finance,4,0.0727,medium
+2026-12-22,all,all,all,3,334,management,32,0.4000,medium
+2026-12-22,all,all,all,3,334,marketing,3,0.0375,medium
+2026-12-22,all,all,all,3,334,business administration,50,0.6250,medium
+2026-12-22,all,all,all,3,334,public administration,4,0.0500,medium
+2026-12-22,all,all,all,3,334,communications,4,0.0500,medium
+2026-12-22,all,all,all,3,334,accounting,5,0.0625,medium
+2026-12-22,all,all,all,3,334,finance,5,0.0625,medium
+2026-12-22,all,all,all,3,334,social science,4,0.0500,medium
+2026-12-22,all,all,all,3,334,psychology,4,0.0500,medium
+2026-12-22,all,all,all,4,3341,business administration,14,0.6364,early
+2026-12-22,all,all,all,4,3341,management,15,0.6818,early
+2026-12-22,all,all,all,4,3341,social science,4,0.1818,early
+2026-12-22,all,all,all,4,3341,psychology,4,0.1818,early
+2026-12-22,all,all,all,4,3343,management,17,0.2931,medium
+2026-12-22,all,all,all,4,3343,business administration,36,0.6207,medium
+2026-12-22,all,all,all,4,3343,accounting,5,0.0862,medium
+2026-12-22,all,all,all,4,3343,finance,5,0.0862,medium
+2026-12-22,all,all,all,2,34,culinary arts,6,0.1364,medium
+2026-12-22,all,all,all,2,34,law,5,0.1136,medium
+2026-12-22,all,all,all,2,34,architecture,10,0.2273,medium
+2026-12-22,all,all,all,2,34,interior design,10,0.2273,medium
+2026-12-22,all,all,all,2,34,business administration,3,0.0682,medium
+2026-12-22,all,all,all,3,343,culinary arts,6,0.1875,early
+2026-12-22,all,all,all,3,343,architecture,10,0.3125,early
+2026-12-22,all,all,all,3,343,interior design,10,0.3125,early
+2026-12-22,all,all,all,4,3432,architecture,10,1.0000,early
+2026-12-22,all,all,all,4,3432,interior design,10,1.0000,early
+2026-12-22,all,all,all,4,3434,culinary arts,6,0.3750,early
+2026-12-22,all,all,all,2,35,information technology,19,0.5588,early
+2026-12-22,all,all,all,2,35,computer science,14,0.4118,early
+2026-12-22,all,all,all,2,35,business administration,3,0.0882,early
+2026-12-22,all,all,all,2,35,telecommunications,4,0.1176,early
+2026-12-22,all,all,all,3,351,information technology,19,0.7308,early
+2026-12-22,all,all,all,3,351,computer science,14,0.5385,early
+2026-12-22,all,all,all,3,351,business administration,3,0.1154,early
+2026-12-22,all,all,all,4,3512,information technology,13,0.6842,early
+2026-12-22,all,all,all,4,3512,computer science,11,0.5789,early
+2026-12-22,all,all,all,4,3512,business administration,3,0.1579,early
+2026-12-22,all,all,all,2,41,business administration,26,0.4407,medium
+2026-12-22,all,all,all,2,41,sales,5,0.0847,medium
+2026-12-22,all,all,all,2,41,marketing,12,0.2034,medium
+2026-12-22,all,all,all,2,41,management,8,0.1356,medium
+2026-12-22,all,all,all,3,411,business administration,25,0.4808,medium
+2026-12-22,all,all,all,3,411,sales,5,0.0962,medium
+2026-12-22,all,all,all,3,411,marketing,12,0.2308,medium
+2026-12-22,all,all,all,3,411,management,7,0.1346,medium
+2026-12-22,all,all,all,4,4110,business administration,25,0.4808,medium
+2026-12-22,all,all,all,4,4110,sales,5,0.0962,medium
+2026-12-22,all,all,all,4,4110,marketing,12,0.2308,medium
+2026-12-22,all,all,all,4,4110,management,7,0.1346,medium
+2026-12-22,all,all,all,2,42,business administration,31,0.2743,high
+2026-12-22,all,all,all,2,42,economics,4,0.0354,high
+2026-12-22,all,all,all,2,42,banking,15,0.1327,high
+2026-12-22,all,all,all,2,42,finance,24,0.2124,high
+2026-12-22,all,all,all,2,42,sales,4,0.0354,high
+2026-12-22,all,all,all,2,42,administration,3,0.0265,high
+2026-12-22,all,all,all,2,42,marketing,12,0.1062,high
+2026-12-22,all,all,all,2,42,accounting,13,0.1150,high
+2026-12-22,all,all,all,2,42,management,13,0.1150,high
+2026-12-22,all,all,all,2,42,business,8,0.0708,high
+2026-12-22,all,all,all,2,42,hospitality,5,0.0442,high
+2026-12-22,all,all,all,2,42,banking and finance,3,0.0265,high
+2026-12-22,all,all,all,2,42,communication,3,0.0265,high
+2026-12-22,all,all,all,2,42,tourism,3,0.0265,high
+2026-12-22,all,all,all,2,42,law,3,0.0265,high
+2026-12-22,all,all,all,3,421,economics,3,0.0882,early
+2026-12-22,all,all,all,3,421,banking,10,0.2941,early
+2026-12-22,all,all,all,3,421,business administration,9,0.2647,early
+2026-12-22,all,all,all,3,421,finance,16,0.4706,early
+2026-12-22,all,all,all,3,421,accounting,10,0.2941,early
+2026-12-22,all,all,all,3,421,marketing,5,0.1471,early
+2026-12-22,all,all,all,3,421,management,5,0.1471,early
+2026-12-22,all,all,all,3,421,law,3,0.0882,early
+2026-12-22,all,all,all,4,4211,accounting,5,0.4167,early
+2026-12-22,all,all,all,4,4211,finance,8,0.6667,early
+2026-12-22,all,all,all,4,4211,banking,5,0.4167,early
+2026-12-22,all,all,all,4,4214,economics,3,0.1364,early
+2026-12-22,all,all,all,4,4214,banking,5,0.2273,early
+2026-12-22,all,all,all,4,4214,business administration,7,0.3182,early
+2026-12-22,all,all,all,4,4214,finance,8,0.3636,early
+2026-12-22,all,all,all,4,4214,marketing,5,0.2273,early
+2026-12-22,all,all,all,4,4214,management,5,0.2273,early
+2026-12-22,all,all,all,4,4214,accounting,5,0.2273,early
+2026-12-22,all,all,all,4,4214,law,3,0.1364,early
+2026-12-22,all,all,all,3,422,business administration,22,0.2785,medium
+2026-12-22,all,all,all,3,422,marketing,7,0.0886,medium
+2026-12-22,all,all,all,3,422,management,8,0.1013,medium
+2026-12-22,all,all,all,3,422,business,7,0.0886,medium
+2026-12-22,all,all,all,3,422,finance,8,0.1013,medium
+2026-12-22,all,all,all,3,422,hospitality,5,0.0633,medium
+2026-12-22,all,all,all,3,422,banking,5,0.0633,medium
+2026-12-22,all,all,all,3,422,tourism,3,0.0380,medium
+2026-12-22,all,all,all,3,422,accounting,3,0.0380,medium
+2026-12-22,all,all,all,4,4222,business,4,0.1600,early
+2026-12-22,all,all,all,4,4222,finance,5,0.2000,early
+2026-12-22,all,all,all,4,4222,business administration,7,0.2800,early
+2026-12-22,all,all,all,4,4222,marketing,3,0.1200,early
+2026-12-22,all,all,all,4,4226,business administration,4,0.3333,early
+2026-12-22,all,all,all,4,4229,business administration,9,0.4091,early
+2026-12-22,all,all,all,4,4229,management,4,0.1818,early
+2026-12-22,all,all,all,2,43,business administration,35,0.2397,high
+2026-12-22,all,all,all,2,43,business,16,0.1096,high
+2026-12-22,all,all,all,2,43,supply chain,3,0.0205,high
+2026-12-22,all,all,all,2,43,accounting,38,0.2603,high
+2026-12-22,all,all,all,2,43,management,12,0.0822,high
+2026-12-22,all,all,all,2,43,finance,26,0.1781,high
+2026-12-22,all,all,all,2,43,logistics,29,0.1986,high
+2026-12-22,all,all,all,2,43,supply chain management,24,0.1644,high
+2026-12-22,all,all,all,2,43,human resources,3,0.0205,high
+2026-12-22,all,all,all,3,431,business administration,7,0.1842,early
+2026-12-22,all,all,all,3,431,business,6,0.1579,early
+2026-12-22,all,all,all,3,431,accounting,22,0.5789,early
+2026-12-22,all,all,all,3,431,finance,21,0.5526,early
+2026-12-22,all,all,all,4,4311,accounting,18,0.6923,early
+2026-12-22,all,all,all,4,4311,finance,19,0.7308,early
+2026-12-22,all,all,all,4,4311,business administration,4,0.1538,early
+2026-12-22,all,all,all,4,4311,business,5,0.1923,early
+2026-12-22,all,all,all,3,432,business,10,0.0926,high
+2026-12-22,all,all,all,3,432,supply chain,3,0.0278,high
+2026-12-22,all,all,all,3,432,management,11,0.1019,high
+2026-12-22,all,all,all,3,432,business administration,28,0.2593,high
+2026-12-22,all,all,all,3,432,accounting,16,0.1481,high
+2026-12-22,all,all,all,3,432,logistics,29,0.2685,high
+2026-12-22,all,all,all,3,432,supply chain management,24,0.2222,high
+2026-12-22,all,all,all,3,432,finance,5,0.0463,high
+2026-12-22,all,all,all,4,4321,management,8,0.1143,medium
+2026-12-22,all,all,all,4,4321,business administration,16,0.2286,medium
+2026-12-22,all,all,all,4,4321,business,5,0.0714,medium
+2026-12-22,all,all,all,4,4321,logistics,15,0.2143,medium
+2026-12-22,all,all,all,4,4321,supply chain management,11,0.1571,medium
+2026-12-22,all,all,all,4,4321,accounting,13,0.1857,medium
+2026-12-22,all,all,all,4,4321,finance,3,0.0429,medium
+2026-12-22,all,all,all,4,4322,business,3,0.3000,early
+2026-12-22,all,all,all,4,4322,supply chain management,3,0.3000,early
+2026-12-22,all,all,all,4,4323,supply chain management,10,0.3571,early
+2026-12-22,all,all,all,4,4323,business administration,9,0.3214,early
+2026-12-22,all,all,all,4,4323,logistics,12,0.4286,early
+2026-12-22,all,all,all,2,44,business administration,12,0.4615,early
+2026-12-22,all,all,all,2,44,human resource management,7,0.2692,early
+2026-12-22,all,all,all,2,44,management,5,0.1923,early
+2026-12-22,all,all,all,2,44,human resources,5,0.1923,early
+2026-12-22,all,all,all,3,441,business administration,12,0.4615,early
+2026-12-22,all,all,all,3,441,human resource management,7,0.2692,early
+2026-12-22,all,all,all,3,441,management,5,0.1923,early
+2026-12-22,all,all,all,3,441,human resources,5,0.1923,early
+2026-12-22,all,all,all,4,4416,business administration,11,0.4583,early
+2026-12-22,all,all,all,4,4416,human resource management,7,0.2917,early
+2026-12-22,all,all,all,4,4416,management,5,0.2083,early
+2026-12-22,all,all,all,4,4416,human resources,5,0.2083,early
+2026-12-22,all,all,all,2,52,business administration,14,0.1197,high
+2026-12-22,all,all,all,2,52,sales,11,0.0940,high
+2026-12-22,all,all,all,2,52,marketing,25,0.2137,high
+2026-12-22,all,all,all,2,52,business,7,0.0598,high
+2026-12-22,all,all,all,2,52,accounting,3,0.0256,high
+2026-12-22,all,all,all,2,52,finance,3,0.0256,high
+2026-12-22,all,all,all,3,522,business administration,10,0.1471,medium
+2026-12-22,all,all,all,3,522,sales,9,0.1324,medium
+2026-12-22,all,all,all,3,522,marketing,17,0.2500,medium
+2026-12-22,all,all,all,3,522,business,4,0.0588,medium
+2026-12-22,all,all,all,4,5222,marketing,3,0.1875,early
+2026-12-22,all,all,all,4,5222,business administration,4,0.2500,early
+2026-12-22,all,all,all,4,5223,business administration,6,0.1154,medium
+2026-12-22,all,all,all,4,5223,sales,8,0.1538,medium
+2026-12-22,all,all,all,4,5223,marketing,14,0.2692,medium
+2026-12-22,all,all,all,4,5223,business,3,0.0577,medium
+2026-12-22,all,all,all,3,524,marketing,7,0.1707,medium
+2026-12-22,all,all,all,2,53,education,4,0.2667,early
+2026-12-22,all,all,all,4,5312,education,4,0.4000,early
+2026-12-22,all,all,all,2,72,automotive engineering,4,0.1739,early
+2026-12-22,all,all,all,2,72,mechanical engineering,9,0.3913,early
+2026-12-22,all,all,all,2,72,electrical engineering,3,0.1304,early
+2026-12-22,all,all,all,3,723,automotive engineering,4,0.1739,early
+2026-12-22,all,all,all,3,723,mechanical engineering,9,0.3913,early
+2026-12-22,all,all,all,3,723,electrical engineering,3,0.1304,early
+2026-12-22,all,all,all,4,7231,automotive engineering,3,0.2500,early
+2026-12-22,all,all,all,4,7231,mechanical engineering,3,0.2500,early
+2026-12-22,all,all,all,4,7233,mechanical engineering,6,0.5455,early
+2026-12-22,all,all,all,4,7233,electrical engineering,3,0.2727,early
+2026-12-22,all,all,all,2,74,electrical engineering,5,0.4545,early
+2026-12-22,all,all,all,2,11,management,4,0.4000,early
+2026-12-22,all,all,all,2,11,business administration,5,0.5000,early
+2026-12-22,all,all,all,2,11,marketing,4,0.4000,early
+2026-12-22,all,all,all,3,112,management,4,0.4000,early
+2026-12-22,all,all,all,3,112,business administration,5,0.5000,early
+2026-12-22,all,all,all,3,112,marketing,4,0.4000,early
+2026-12-22,all,all,all,4,1120,management,4,0.4000,early
+2026-12-22,all,all,all,4,1120,business administration,5,0.5000,early
+2026-12-22,all,all,all,4,1120,marketing,4,0.4000,early
+2026-12-22,all,all,all,2,12,computer science,3,0.0077,high
+2026-12-22,all,all,all,2,12,information technology,5,0.0128,high
+2026-12-22,all,all,all,2,12,business administration,204,0.5217,high
+2026-12-22,all,all,all,2,12,finance,67,0.1714,high
+2026-12-22,all,all,all,2,12,banking,12,0.0307,high
+2026-12-22,all,all,all,2,12,sales,43,0.1100,high
+2026-12-22,all,all,all,2,12,marketing,187,0.4783,high
+2026-12-22,all,all,all,2,12,mechanical engineering,4,0.0102,high
+2026-12-22,all,all,all,2,12,electrical engineering,6,0.0153,high
+2026-12-22,all,all,all,2,12,business,49,0.1253,high
+2026-12-22,all,all,all,2,12,engineering,15,0.0384,high
+2026-12-22,all,all,all,2,12,business management,9,0.0230,high
+2026-12-22,all,all,all,2,12,communications,29,0.0742,high
+2026-12-22,all,all,all,2,12,economics,19,0.0486,high
+2026-12-22,all,all,all,2,12,management,33,0.0844,high
+2026-12-22,all,all,all,2,12,accounting,45,0.1151,high
+2026-12-22,all,all,all,2,12,digital marketing,6,0.0153,high
+2026-12-22,all,all,all,2,12,sales management,8,0.0205,high
+2026-12-22,all,all,all,2,12,human resources,16,0.0409,high
+2026-12-22,all,all,all,2,12,architecture,5,0.0128,high
+2026-12-22,all,all,all,2,12,pharmacy,4,0.0102,high
+2026-12-22,all,all,all,2,12,commerce,4,0.0102,high
+2026-12-22,all,all,all,2,12,human resource management,15,0.0384,high
+2026-12-22,all,all,all,2,12,law,5,0.0128,high
+2026-12-22,all,all,all,2,12,medicine,3,0.0077,high
+2026-12-22,all,all,all,2,12,real estate,6,0.0153,high
+2026-12-22,all,all,all,2,12,hospitality management,5,0.0128,high
+2026-12-22,all,all,all,2,12,sales and marketing,7,0.0179,high
+2026-12-22,all,all,all,2,12,logistics,7,0.0179,high
+2026-12-22,all,all,all,2,12,public relations,5,0.0128,high
+2026-12-22,all,all,all,2,12,journalism,3,0.0077,high
+2026-12-22,all,all,all,4,1211,business administration,9,0.1765,medium
+2026-12-22,all,all,all,4,1211,finance,46,0.9020,medium
+2026-12-22,all,all,all,4,1211,banking,6,0.1176,medium
+2026-12-22,all,all,all,4,1211,accounting,44,0.8627,medium
+2026-12-22,all,all,all,4,1211,economics,6,0.1176,medium
+2026-12-22,all,all,all,4,1212,business administration,31,0.8611,early
+2026-12-22,all,all,all,4,1212,human resources,16,0.4444,early
+2026-12-22,all,all,all,4,1212,human resource management,15,0.4167,early
+2026-12-22,all,all,all,4,1212,management,8,0.2222,early
+2026-12-22,all,all,all,4,1219,mechanical engineering,3,0.1000,early
+2026-12-22,all,all,all,4,1219,electrical engineering,3,0.1000,early
+2026-12-22,all,all,all,4,1219,business administration,17,0.5667,early
+2026-12-22,all,all,all,4,1219,engineering,3,0.1000,early
+2026-12-22,all,all,all,4,1219,finance,4,0.1333,early
+2026-12-22,all,all,all,4,1219,management,6,0.2000,early
+2026-12-22,all,all,all,4,1219,economics,3,0.1000,early
+2026-12-22,all,all,all,4,1219,business,3,0.1000,early
+2026-12-22,all,all,all,3,122,information technology,4,0.0147,high
+2026-12-22,all,all,all,3,122,business administration,145,0.5331,high
+2026-12-22,all,all,all,3,122,sales,42,0.1544,high
+2026-12-22,all,all,all,3,122,marketing,185,0.6801,high
+2026-12-22,all,all,all,3,122,business,43,0.1581,high
+2026-12-22,all,all,all,3,122,engineering,12,0.0441,high
+2026-12-22,all,all,all,3,122,communications,29,0.1066,high
+2026-12-22,all,all,all,3,122,economics,8,0.0294,high
+2026-12-22,all,all,all,3,122,management,19,0.0699,high
+2026-12-22,all,all,all,3,122,digital marketing,6,0.0221,high
+2026-12-22,all,all,all,3,122,business management,8,0.0294,high
+2026-12-22,all,all,all,3,122,finance,16,0.0588,high
+2026-12-22,all,all,all,3,122,banking,4,0.0147,high
+2026-12-22,all,all,all,3,122,architecture,5,0.0184,high
+2026-12-22,all,all,all,3,122,pharmacy,4,0.0147,high
+2026-12-22,all,all,all,3,122,commerce,3,0.0110,high
+2026-12-22,all,all,all,3,122,sales management,7,0.0257,high
+2026-12-22,all,all,all,3,122,medicine,3,0.0110,high
+2026-12-22,all,all,all,3,122,real estate,4,0.0147,high
+2026-12-22,all,all,all,3,122,sales and marketing,7,0.0257,high
+2026-12-22,all,all,all,3,122,logistics,6,0.0221,high
+2026-12-22,all,all,all,3,122,public relations,5,0.0184,high
+2026-12-22,all,all,all,3,122,journalism,3,0.0110,high
+2026-12-22,all,all,all,4,1221,information technology,4,0.0152,high
+2026-12-22,all,all,all,4,1221,business administration,144,0.5455,high
+2026-12-22,all,all,all,4,1221,sales,42,0.1591,high
+2026-12-22,all,all,all,4,1221,marketing,180,0.6818,high
+2026-12-22,all,all,all,4,1221,business,42,0.1591,high
+2026-12-22,all,all,all,4,1221,engineering,12,0.0455,high
+2026-12-22,all,all,all,4,1221,communications,24,0.0909,high
+2026-12-22,all,all,all,4,1221,economics,8,0.0303,high
+2026-12-22,all,all,all,4,1221,management,19,0.0720,high
+2026-12-22,all,all,all,4,1221,digital marketing,6,0.0227,high
+2026-12-22,all,all,all,4,1221,business management,8,0.0303,high
+2026-12-22,all,all,all,4,1221,finance,16,0.0606,high
+2026-12-22,all,all,all,4,1221,banking,4,0.0152,high
+2026-12-22,all,all,all,4,1221,architecture,5,0.0189,high
+2026-12-22,all,all,all,4,1221,pharmacy,4,0.0152,high
+2026-12-22,all,all,all,4,1221,commerce,3,0.0114,high
+2026-12-22,all,all,all,4,1221,sales management,7,0.0265,high
+2026-12-22,all,all,all,4,1221,medicine,3,0.0114,high
+2026-12-22,all,all,all,4,1221,real estate,4,0.0152,high
+2026-12-22,all,all,all,4,1221,sales and marketing,7,0.0265,high
+2026-12-22,all,all,all,4,1221,logistics,6,0.0227,high
+2026-12-22,all,all,all,2,13,finance,18,0.0865,high
+2026-12-22,all,all,all,2,13,banking,15,0.0721,high
+2026-12-22,all,all,all,2,13,supply chain management,31,0.1490,high
+2026-12-22,all,all,all,2,13,business administration,49,0.2356,high
+2026-12-22,all,all,all,2,13,logistics,22,0.1058,high
+2026-12-22,all,all,all,2,13,engineering,14,0.0673,high
+2026-12-22,all,all,all,2,13,economics,8,0.0385,high
+2026-12-22,all,all,all,2,13,accounting,12,0.0577,high
+2026-12-22,all,all,all,2,13,finance and banking,5,0.0240,high
+2026-12-22,all,all,all,2,13,education,24,0.1154,high
+2026-12-22,all,all,all,2,13,information technology,14,0.0673,high
+2026-12-22,all,all,all,2,13,business,16,0.0769,high
+2026-12-22,all,all,all,2,13,information systems,8,0.0385,high
+2026-12-22,all,all,all,2,13,computer science,20,0.0962,high
+2026-12-22,all,all,all,2,13,mechanical engineering,10,0.0481,high
+2026-12-22,all,all,all,2,13,agriculture,3,0.0144,high
+2026-12-22,all,all,all,2,13,procurement,4,0.0192,high
+2026-12-22,all,all,all,2,13,industrial engineering,10,0.0481,high
+2026-12-22,all,all,all,2,13,management,14,0.0673,high
+2026-12-22,all,all,all,2,13,construction management,9,0.0433,high
+2026-12-22,all,all,all,2,13,civil engineering,11,0.0529,high
+2026-12-22,all,all,all,2,13,business management,9,0.0433,high
+2026-12-22,all,all,all,2,13,healthcare management,3,0.0144,high
+2026-12-22,all,all,all,2,13,marketing,4,0.0192,high
+2026-12-22,all,all,all,2,13,logistics management,3,0.0144,high
+2026-12-22,all,all,all,2,13,supply chain,4,0.0192,high
+2026-12-22,all,all,all,2,13,educational leadership,4,0.0192,high
+2026-12-22,all,all,all,2,13,construction,3,0.0144,high
+2026-12-22,all,all,all,2,13,manufacturing,4,0.0192,high
+2026-12-22,all,all,all,3,132,supply chain management,31,0.2743,high
+2026-12-22,all,all,all,3,132,business administration,30,0.2655,high
+2026-12-22,all,all,all,3,132,logistics,22,0.1947,high
+2026-12-22,all,all,all,3,132,engineering,12,0.1062,high
+2026-12-22,all,all,all,3,132,mechanical engineering,10,0.0885,high
+2026-12-22,all,all,all,3,132,business,8,0.0708,high
+2026-12-22,all,all,all,3,132,procurement,4,0.0354,high
+2026-12-22,all,all,all,3,132,industrial engineering,10,0.0885,high
+2026-12-22,all,all,all,3,132,management,3,0.0265,high
+2026-12-22,all,all,all,3,132,construction management,9,0.0796,high
+2026-12-22,all,all,all,3,132,civil engineering,11,0.0973,high
+2026-12-22,all,all,all,3,132,business management,9,0.0796,high
+2026-12-22,all,all,all,3,132,accounting,4,0.0354,high
+2026-12-22,all,all,all,3,132,logistics management,3,0.0265,high
+2026-12-22,all,all,all,3,132,supply chain,4,0.0354,high
+2026-12-22,all,all,all,3,132,construction,3,0.0265,high
+2026-12-22,all,all,all,3,132,manufacturing,4,0.0354,high
+2026-12-22,all,all,all,4,1321,engineering,8,0.2963,early
+2026-12-22,all,all,all,4,1321,industrial engineering,9,0.3333,early
+2026-12-22,all,all,all,4,1321,mechanical engineering,7,0.2593,early
+2026-12-22,all,all,all,4,1321,manufacturing,4,0.1481,early
+2026-12-22,all,all,all,4,1321,business management,3,0.1111,early
+2026-12-22,all,all,all,4,1323,construction management,9,0.7500,early
+2026-12-22,all,all,all,4,1323,civil engineering,9,0.7500,early
+2026-12-22,all,all,all,4,1324,supply chain management,29,0.3919,medium
+2026-12-22,all,all,all,4,1324,business administration,26,0.3514,medium
+2026-12-22,all,all,all,4,1324,logistics,22,0.2973,medium
+2026-12-22,all,all,all,4,1324,engineering,3,0.0405,medium
+2026-12-22,all,all,all,4,1324,business,7,0.0946,medium
+2026-12-22,all,all,all,4,1324,procurement,4,0.0541,medium
+2026-12-22,all,all,all,4,1324,management,3,0.0405,medium
+2026-12-22,all,all,all,4,1324,business management,6,0.0811,medium
+2026-12-22,all,all,all,4,1324,accounting,4,0.0541,medium
+2026-12-22,all,all,all,4,1324,logistics management,3,0.0405,medium
+2026-12-22,all,all,all,4,1324,supply chain,3,0.0405,medium
+2026-12-22,all,all,all,3,133,information technology,14,0.5385,early
+2026-12-22,all,all,all,3,133,business,6,0.2308,early
+2026-12-22,all,all,all,3,133,information systems,8,0.3077,early
+2026-12-22,all,all,all,3,133,business administration,6,0.2308,early
+2026-12-22,all,all,all,3,133,computer science,20,0.7692,early
+2026-12-22,all,all,all,4,1330,information technology,14,0.5385,early
+2026-12-22,all,all,all,4,1330,business,6,0.2308,early
+2026-12-22,all,all,all,4,1330,information systems,8,0.3077,early
+2026-12-22,all,all,all,4,1330,business administration,6,0.2308,early
+2026-12-22,all,all,all,4,1330,computer science,20,0.7692,early
+2026-12-22,all,all,all,3,134,finance,15,0.2273,medium
+2026-12-22,all,all,all,3,134,banking,14,0.2121,medium
+2026-12-22,all,all,all,3,134,accounting,7,0.1061,medium
+2026-12-22,all,all,all,3,134,finance and banking,5,0.0758,medium
+2026-12-22,all,all,all,3,134,education,24,0.3636,medium
+2026-12-22,all,all,all,3,134,business administration,13,0.1970,medium
+2026-12-22,all,all,all,3,134,management,10,0.1515,medium
+2026-12-22,all,all,all,3,134,economics,3,0.0455,medium
+2026-12-22,all,all,all,3,134,healthcare management,3,0.0455,medium
+2026-12-22,all,all,all,3,134,marketing,4,0.0606,medium
+2026-12-22,all,all,all,3,134,educational leadership,4,0.0606,medium
+2026-12-22,all,all,all,4,1345,education,24,0.8276,early
+2026-12-22,all,all,all,4,1345,educational leadership,4,0.1379,early
+2026-12-22,all,all,all,4,1346,finance,15,0.4839,early
+2026-12-22,all,all,all,4,1346,banking,14,0.4516,early
+2026-12-22,all,all,all,4,1346,accounting,7,0.2258,early
+2026-12-22,all,all,all,4,1346,finance and banking,5,0.1613,early
+2026-12-22,all,all,all,4,1346,management,9,0.2903,early
+2026-12-22,all,all,all,4,1346,business administration,9,0.2903,early
+2026-12-22,all,all,all,4,1346,economics,3,0.0968,early
+2026-12-22,all,all,all,4,1346,marketing,4,0.1290,early
+2026-12-22,all,all,all,2,14,business administration,33,0.4125,medium
+2026-12-22,all,all,all,2,14,management,16,0.2000,medium
+2026-12-22,all,all,all,2,14,hospitality management,5,0.0625,medium
+2026-12-22,all,all,all,2,14,retail management,6,0.0750,medium
+2026-12-22,all,all,all,2,14,business,7,0.0875,medium
+2026-12-22,all,all,all,2,14,marketing,14,0.1750,medium
+2026-12-22,all,all,all,2,14,hospitality,7,0.0875,medium
+2026-12-22,all,all,all,2,14,economics,3,0.0375,medium
+2026-12-22,all,all,all,2,14,finance,3,0.0375,medium
+2026-12-22,all,all,all,3,141,hospitality management,4,0.1739,early
+2026-12-22,all,all,all,3,141,business administration,6,0.2609,early
+2026-12-22,all,all,all,4,1412,hospitality management,3,0.1500,early
+2026-12-22,all,all,all,4,1412,business administration,6,0.3000,early
+2026-12-22,all,all,all,3,142,business administration,16,0.5161,early
+2026-12-22,all,all,all,3,142,management,11,0.3548,early
+2026-12-22,all,all,all,3,142,retail management,6,0.1935,early
+2026-12-22,all,all,all,3,142,business,5,0.1613,early
+2026-12-22,all,all,all,3,142,marketing,14,0.4516,early
+2026-12-22,all,all,all,3,142,hospitality,3,0.0968,early
+2026-12-22,all,all,all,4,1420,business administration,16,0.5161,early
+2026-12-22,all,all,all,4,1420,management,11,0.3548,early
+2026-12-22,all,all,all,4,1420,retail management,6,0.1935,early
+2026-12-22,all,all,all,4,1420,business,5,0.1613,early
+2026-12-22,all,all,all,4,1420,marketing,14,0.4516,early
+2026-12-22,all,all,all,4,1420,hospitality,3,0.0968,early
+2026-12-22,all,all,all,3,143,business administration,11,0.4231,early
+2026-12-22,all,all,all,3,143,management,4,0.1538,early
+2026-12-22,all,all,all,4,1439,business administration,9,0.4500,early
+2026-12-22,all,all,all,4,1439,management,3,0.1500,early
+2026-12-22,all,all,all,2,21,engineering,9,0.0581,high
+2026-12-22,all,all,all,2,21,electrical engineering,15,0.0968,high
+2026-12-22,all,all,all,2,21,design,8,0.0516,high
+2026-12-22,all,all,all,2,21,marketing,17,0.1097,high
+2026-12-22,all,all,all,2,21,civil engineering,18,0.1161,high
+2026-12-22,all,all,all,2,21,telecommunications,6,0.0387,high
+2026-12-22,all,all,all,2,21,graphic design,29,0.1871,high
+2026-12-22,all,all,all,2,21,visual communication,7,0.0452,high
+2026-12-22,all,all,all,2,21,multimedia,8,0.0516,high
+2026-12-22,all,all,all,2,21,food technology,3,0.0194,high
+2026-12-22,all,all,all,2,21,food science,6,0.0387,high
+2026-12-22,all,all,all,2,21,information technology,10,0.0645,high
+2026-12-22,all,all,all,2,21,communications,7,0.0452,high
+2026-12-22,all,all,all,2,21,industrial engineering,5,0.0323,high
+2026-12-22,all,all,all,2,21,architecture,7,0.0452,high
+2026-12-22,all,all,all,2,21,mechanical engineering,8,0.0516,high
+2026-12-22,all,all,all,2,21,construction management,4,0.0258,high
+2026-12-22,all,all,all,2,21,quantity surveying,4,0.0258,high
+2026-12-22,all,all,all,2,21,media,8,0.0516,high
+2026-12-22,all,all,all,2,21,fine arts,4,0.0258,high
+2026-12-22,all,all,all,2,21,computer science,3,0.0194,high
+2026-12-22,all,all,all,2,21,communication,3,0.0194,high
+2026-12-22,all,all,all,2,21,digital marketing,5,0.0323,high
+2026-12-22,all,all,all,2,21,chemical engineering,3,0.0194,high
+2026-12-22,all,all,all,2,21,chemistry,4,0.0258,high
+2026-12-22,all,all,all,3,214,engineering,6,0.1250,medium
+2026-12-22,all,all,all,3,214,electrical engineering,4,0.0833,medium
+2026-12-22,all,all,all,3,214,civil engineering,17,0.3542,medium
+2026-12-22,all,all,all,3,214,food technology,3,0.0625,medium
+2026-12-22,all,all,all,3,214,food science,6,0.1250,medium
+2026-12-22,all,all,all,3,214,industrial engineering,4,0.0833,medium
+2026-12-22,all,all,all,3,214,mechanical engineering,7,0.1458,medium
+2026-12-22,all,all,all,3,214,construction management,4,0.0833,medium
+2026-12-22,all,all,all,3,214,quantity surveying,4,0.0833,medium
+2026-12-22,all,all,all,3,214,chemistry,3,0.0625,medium
+2026-12-22,all,all,all,4,2141,industrial engineering,4,0.3636,early
+2026-12-22,all,all,all,4,2141,engineering,3,0.2727,early
+2026-12-22,all,all,all,4,2142,civil engineering,9,0.7500,early
+2026-12-22,all,all,all,4,2149,civil engineering,5,0.5000,early
+2026-12-22,all,all,all,4,2149,construction management,4,0.4000,early
+2026-12-22,all,all,all,4,2149,quantity surveying,4,0.4000,early
+2026-12-22,all,all,all,3,215,electrical engineering,10,0.5556,early
+2026-12-22,all,all,all,3,215,telecommunications,5,0.2778,early
+2026-12-22,all,all,all,3,216,design,8,0.1000,medium
+2026-12-22,all,all,all,3,216,marketing,17,0.2125,medium
+2026-12-22,all,all,all,3,216,graphic design,29,0.3625,medium
+2026-12-22,all,all,all,3,216,visual communication,7,0.0875,medium
+2026-12-22,all,all,all,3,216,multimedia,8,0.1000,medium
+2026-12-22,all,all,all,3,216,communications,7,0.0875,medium
+2026-12-22,all,all,all,3,216,architecture,6,0.0750,medium
+2026-12-22,all,all,all,3,216,visual arts,5,0.0625,medium
+2026-12-22,all,all,all,3,216,media,8,0.1000,medium
+2026-12-22,all,all,all,3,216,fine arts,4,0.0500,medium
+2026-12-22,all,all,all,3,216,information technology,6,0.0750,medium
+2026-12-22,all,all,all,3,216,communication,3,0.0375,medium
+2026-12-22,all,all,all,3,216,digital marketing,5,0.0625,medium
+2026-12-22,all,all,all,4,2166,design,8,0.1194,medium
+2026-12-22,all,all,all,4,2166,marketing,16,0.2388,medium
+2026-12-22,all,all,all,4,2166,graphic design,28,0.4179,medium
+2026-12-22,all,all,all,4,2166,visual communication,7,0.1045,medium
+2026-12-22,all,all,all,4,2166,multimedia,8,0.1194,medium
+2026-12-22,all,all,all,4,2166,communications,7,0.1045,medium
+2026-12-22,all,all,all,4,2166,visual arts,5,0.0746,medium
+2026-12-22,all,all,all,4,2166,media,8,0.1194,medium
+2026-12-22,all,all,all,4,2166,fine arts,4,0.0597,medium
+2026-12-22,all,all,all,4,2166,information technology,6,0.0896,medium
+2026-12-22,all,all,all,4,2166,communication,3,0.0448,medium
+2026-12-22,all,all,all,4,2166,digital marketing,5,0.0746,medium
+2026-12-22,all,all,all,2,22,medicine,8,0.2857,early
+2026-12-22,all,all,all,2,22,nursing,4,0.1429,early
+2026-12-22,all,all,all,2,22,occupational health and safety,3,0.1071,early
+2026-12-22,all,all,all,2,22,engineering,3,0.1071,early
+2026-12-22,all,all,all,2,22,environmental science,3,0.1071,early
+2026-12-22,all,all,all,3,226,occupational health and safety,3,0.2308,early
+2026-12-22,all,all,all,3,226,engineering,3,0.2308,early
+2026-12-22,all,all,all,3,226,environmental science,3,0.2308,early
+2026-12-22,all,all,all,2,23,education,37,0.4512,medium
+2026-12-22,all,all,all,2,23,information technology,3,0.0366,medium
+2026-12-22,all,all,all,2,23,early childhood education,4,0.0488,medium
+2026-12-22,all,all,all,2,23,mathematics,8,0.0976,medium
+2026-12-22,all,all,all,2,23,science,4,0.0488,medium
+2026-12-22,all,all,all,2,23,biology,4,0.0488,medium
+2026-12-22,all,all,all,2,23,physics,3,0.0366,medium
+2026-12-22,all,all,all,2,23,english,9,0.1098,medium
+2026-12-22,all,all,all,2,23,tesol,5,0.0610,medium
+2026-12-22,all,all,all,2,23,physical education,3,0.0366,medium
+2026-12-22,all,all,all,3,233,mathematics,6,0.2400,early
+2026-12-22,all,all,all,3,233,science,4,0.1600,early
+2026-12-22,all,all,all,3,233,biology,4,0.1600,early
+2026-12-22,all,all,all,3,233,physics,3,0.1200,early
+2026-12-22,all,all,all,3,233,education,10,0.4000,early
+2026-12-22,all,all,all,4,2330,mathematics,6,0.2400,early
+2026-12-22,all,all,all,4,2330,science,4,0.1600,early
+2026-12-22,all,all,all,4,2330,biology,4,0.1600,early
+2026-12-22,all,all,all,4,2330,physics,3,0.1200,early
+2026-12-22,all,all,all,4,2330,education,10,0.4000,early
+2026-12-22,all,all,all,3,234,education,9,0.4737,early
+2026-12-22,all,all,all,3,234,early childhood education,4,0.2105,early
+2026-12-22,all,all,all,4,2341,education,7,0.5833,early
+2026-12-22,all,all,all,3,235,education,18,0.4737,early
+2026-12-22,all,all,all,3,235,english,8,0.2105,early
+2026-12-22,all,all,all,3,235,tesol,5,0.1316,early
+2026-12-22,all,all,all,4,2353,education,13,0.5909,early
+2026-12-22,all,all,all,4,2353,english,7,0.3182,early
+2026-12-22,all,all,all,4,2353,tesol,3,0.1364,early
+2026-12-22,all,all,all,2,24,information technology,27,0.0475,high
+2026-12-22,all,all,all,2,24,computer science,19,0.0335,high
+2026-12-22,all,all,all,2,24,engineering,14,0.0246,high
+2026-12-22,all,all,all,2,24,telecommunications,9,0.0158,high
+2026-12-22,all,all,all,2,24,business administration,174,0.3063,high
+2026-12-22,all,all,all,2,24,finance,183,0.3222,high
+2026-12-22,all,all,all,2,24,banking,37,0.0651,high
+2026-12-22,all,all,all,2,24,accounting,154,0.2711,high
+2026-12-22,all,all,all,2,24,business management,9,0.0158,high
+2026-12-22,all,all,all,2,24,marketing,174,0.3063,high
+2026-12-22,all,all,all,2,24,taxation,14,0.0246,high
+2026-12-22,all,all,all,2,24,law,13,0.0229,high
+2026-12-22,all,all,all,2,24,economics,31,0.0546,high
+2026-12-22,all,all,all,2,24,communications,57,0.1004,high
+2026-12-22,all,all,all,2,24,auditing,10,0.0176,high
+2026-12-22,all,all,all,2,24,business,55,0.0968,high
+2026-12-22,all,all,all,2,24,civil engineering,5,0.0088,high
+2026-12-22,all,all,all,2,24,international relations,3,0.0053,high
+2026-12-22,all,all,all,2,24,management,20,0.0352,high
+2026-12-22,all,all,all,2,24,human resources,35,0.0616,high
+2026-12-22,all,all,all,2,24,banking and finance,3,0.0053,high
+2026-12-22,all,all,all,2,24,media,16,0.0282,high
+2026-12-22,all,all,all,2,24,sales,7,0.0123,high
+2026-12-22,all,all,all,2,24,data analytics,5,0.0088,high
+2026-12-22,all,all,all,2,24,communication,9,0.0158,high
+2026-12-22,all,all,all,2,24,digital marketing,15,0.0264,high
+2026-12-22,all,all,all,2,24,human resource management,26,0.0458,high
+2026-12-22,all,all,all,2,24,pharmacy,10,0.0176,high
+2026-12-22,all,all,all,2,24,mechanical engineering,4,0.0070,high
+2026-12-22,all,all,all,2,24,electrical engineering,4,0.0070,high
+2026-12-22,all,all,all,2,24,digital media,5,0.0088,high
+2026-12-22,all,all,all,2,24,design,4,0.0070,high
+2026-12-22,all,all,all,2,24,education,11,0.0194,high
+2026-12-22,all,all,all,2,24,statistics,6,0.0106,high
+2026-12-22,all,all,all,2,24,project management,4,0.0070,high
+2026-12-22,all,all,all,2,24,public relations,4,0.0070,high
+2026-12-22,all,all,all,2,24,advertising,3,0.0053,high
+2026-12-22,all,all,all,2,24,medicine,6,0.0106,high
+2026-12-22,all,all,all,2,24,nursing,4,0.0070,high
+2026-12-22,all,all,all,3,241,accounting,152,0.7415,high
+2026-12-22,all,all,all,3,241,finance,154,0.7512,high
+2026-12-22,all,all,all,3,241,computer science,4,0.0195,high
+2026-12-22,all,all,all,3,241,banking,25,0.1220,high
+2026-12-22,all,all,all,3,241,taxation,14,0.0683,high
+2026-12-22,all,all,all,3,241,economics,10,0.0488,high
+2026-12-22,all,all,all,3,241,auditing,10,0.0488,high
+2026-12-22,all,all,all,3,241,business,8,0.0390,high
+2026-12-22,all,all,all,3,241,marketing,6,0.0293,high
+2026-12-22,all,all,all,3,241,business administration,17,0.0829,high
+2026-12-22,all,all,all,3,241,business management,3,0.0146,high
+2026-12-22,all,all,all,3,241,management,6,0.0293,high
+2026-12-22,all,all,all,4,2411,accounting,142,0.8712,high
+2026-12-22,all,all,all,4,2411,finance,134,0.8221,high
+2026-12-22,all,all,all,4,2411,computer science,3,0.0184,high
+2026-12-22,all,all,all,4,2411,banking,14,0.0859,high
+2026-12-22,all,all,all,4,2411,taxation,14,0.0859,high
+2026-12-22,all,all,all,4,2411,economics,4,0.0245,high
+2026-12-22,all,all,all,4,2411,auditing,10,0.0613,high
+2026-12-22,all,all,all,4,2411,business administration,13,0.0798,high
+2026-12-22,all,all,all,4,2412,finance,6,0.2727,early
+2026-12-22,all,all,all,4,2412,banking,7,0.3182,early
+2026-12-22,all,all,all,4,2412,marketing,5,0.2273,early
+2026-12-22,all,all,all,4,2412,business,3,0.1364,early
+2026-12-22,all,all,all,4,2412,management,3,0.1364,early
+2026-12-22,all,all,all,4,2413,business,3,0.1500,early
+2026-12-22,all,all,all,4,2413,finance,14,0.7000,early
+2026-12-22,all,all,all,4,2413,banking,4,0.2000,early
+2026-12-22,all,all,all,4,2413,accounting,8,0.4000,early
+2026-12-22,all,all,all,4,2413,economics,5,0.2500,early
+2026-12-22,all,all,all,3,242,business administration,76,0.6441,high
+2026-12-22,all,all,all,3,242,finance,22,0.1864,high
+2026-12-22,all,all,all,3,242,information technology,7,0.0593,high
+2026-12-22,all,all,all,3,242,banking,10,0.0847,high
+2026-12-22,all,all,all,3,242,business,9,0.0763,high
+2026-12-22,all,all,all,3,242,economics,9,0.0763,high
+2026-12-22,all,all,all,3,242,law,11,0.0932,high
+2026-12-22,all,all,all,3,242,human resources,35,0.2966,high
+2026-12-22,all,all,all,3,242,management,8,0.0678,high
+2026-12-22,all,all,all,3,242,human resource management,26,0.2203,high
+2026-12-22,all,all,all,3,242,education,11,0.0932,high
+2026-12-22,all,all,all,3,242,marketing,5,0.0424,high
+2026-12-22,all,all,all,3,242,project management,4,0.0339,high
+2026-12-22,all,all,all,4,2421,business administration,17,0.6538,early
+2026-12-22,all,all,all,4,2421,finance,12,0.4615,early
+2026-12-22,all,all,all,4,2421,information technology,7,0.2692,early
+2026-12-22,all,all,all,4,2421,banking,6,0.2308,early
+2026-12-22,all,all,all,4,2421,business,5,0.1923,early
+2026-12-22,all,all,all,4,2421,economics,7,0.2692,early
+2026-12-22,all,all,all,4,2421,project management,3,0.1154,early
+2026-12-22,all,all,all,4,2422,law,6,0.6000,early
+2026-12-22,all,all,all,4,2422,finance,6,0.6000,early
+2026-12-22,all,all,all,4,2422,banking,3,0.3000,early
+2026-12-22,all,all,all,4,2423,business administration,48,0.7164,medium
+2026-12-22,all,all,all,4,2423,human resources,31,0.4627,medium
+2026-12-22,all,all,all,4,2423,management,7,0.1045,medium
+2026-12-22,all,all,all,4,2423,human resource management,21,0.3134,medium
+2026-12-22,all,all,all,4,2423,law,5,0.0746,medium
+2026-12-22,all,all,all,4,2424,human resource management,5,0.3333,early
+2026-12-22,all,all,all,4,2424,business administration,8,0.5333,early
+2026-12-22,all,all,all,4,2424,education,9,0.6000,early
+2026-12-22,all,all,all,4,2424,human resources,4,0.2667,early
+2026-12-22,all,all,all,3,243,information technology,18,0.0735,high
+2026-12-22,all,all,all,3,243,computer science,14,0.0571,high
+2026-12-22,all,all,all,3,243,engineering,12,0.0490,high
+2026-12-22,all,all,all,3,243,telecommunications,8,0.0327,high
+2026-12-22,all,all,all,3,243,business administration,81,0.3306,high
+2026-12-22,all,all,all,3,243,business management,6,0.0245,high
+2026-12-22,all,all,all,3,243,marketing,163,0.6653,high
+2026-12-22,all,all,all,3,243,communications,57,0.2327,high
+2026-12-22,all,all,all,3,243,civil engineering,5,0.0204,high
+2026-12-22,all,all,all,3,243,business,38,0.1551,high
+2026-12-22,all,all,all,3,243,international relations,3,0.0122,high
+2026-12-22,all,all,all,3,243,management,6,0.0245,high
+2026-12-22,all,all,all,3,243,economics,12,0.0490,high
+2026-12-22,all,all,all,3,243,media,16,0.0653,high
+2026-12-22,all,all,all,3,243,sales,7,0.0286,high
+2026-12-22,all,all,all,3,243,communication,9,0.0367,high
+2026-12-22,all,all,all,3,243,digital marketing,15,0.0612,high
+2026-12-22,all,all,all,3,243,finance,7,0.0286,high
+2026-12-22,all,all,all,3,243,pharmacy,10,0.0408,high
+2026-12-22,all,all,all,3,243,mechanical engineering,4,0.0163,high
+2026-12-22,all,all,all,3,243,electrical engineering,4,0.0163,high
+2026-12-22,all,all,all,3,243,digital media,5,0.0204,high
+2026-12-22,sector,agri_mining_energy,all,2,33,business administration,6,0.3750,early
+2026-12-22,sector,agri_mining_energy,all,2,33,marketing,4,0.2500,early
+2026-12-22,sector,agri_mining_energy,all,2,33,agriculture,4,0.2500,early
+2026-12-22,sector,agri_mining_energy,all,2,12,finance,3,0.2727,early
+2026-12-22,sector,agri_mining_energy,all,2,12,accounting,3,0.2727,early
+2026-12-22,sector,agri_mining_energy,all,2,12,management,4,0.3636,early
+2026-12-22,sector,agri_mining_energy,all,2,12,business administration,8,0.7273,early
+2026-12-22,sector,business_services,all,3,241,taxation,4,0.2667,early
+2026-12-22,sector,business_services,all,3,241,accounting,14,0.9333,early
+2026-12-22,sector,business_services,all,3,241,finance,14,0.9333,early
+2026-12-22,sector,business_services,all,2,24,taxation,4,0.1667,early
+2026-12-22,sector,business_services,all,2,33,marketing,4,0.2857,early
+2026-12-22,sector,business_services,all,2,24,accounting,14,0.5833,early
+2026-12-22,sector,business_services,all,2,24,finance,14,0.5833,early
+2026-12-22,sector,business_services,all,2,24,marketing,6,0.2500,early
+2026-12-22,sector,business_services,all,2,24,business,3,0.1250,early
+2026-12-22,sector,business_services,all,2,24,business administration,3,0.1250,early
+2026-12-22,sector,business_services,all,2,33,business administration,6,0.4286,early
+2026-12-22,sector,business_services,all,2,33,finance,5,0.3571,early
+2026-12-22,sector,business_services,all,2,33,accounting,5,0.3571,early
+2026-12-22,sector,business_services,all,4,2411,taxation,4,0.2667,early
+2026-12-22,sector,business_services,all,4,2411,accounting,14,0.9333,early
+2026-12-22,sector,business_services,all,4,2411,finance,14,0.9333,early
+2026-12-22,sector,construction_real_estate,all,2,33,marketing,23,0.2371,medium
+2026-12-22,sector,construction_real_estate,all,4,3322,marketing,9,0.7500,early
+2026-12-22,sector,construction_real_estate,all,4,3322,business administration,6,0.5000,early
+2026-12-22,sector,construction_real_estate,all,3,332,sales,5,0.2381,early
+2026-12-22,sector,construction_real_estate,all,3,332,supply chain management,5,0.2381,early
+2026-12-22,sector,construction_real_estate,all,3,332,accounting,3,0.1429,early
+2026-12-22,sector,construction_real_estate,all,3,332,marketing,10,0.4762,early
+2026-12-22,sector,construction_real_estate,all,3,332,business administration,10,0.4762,early
+2026-12-22,sector,construction_real_estate,all,4,3313,banking,3,0.2143,early
+2026-12-22,sector,construction_real_estate,all,4,3313,finance,11,0.7857,early
+2026-12-22,sector,construction_real_estate,all,4,3313,accounting,12,0.8571,early
+2026-12-22,sector,construction_real_estate,all,2,33,banking,3,0.0309,medium
+2026-12-22,sector,construction_real_estate,all,2,33,engineering,3,0.0309,medium
+2026-12-22,sector,construction_real_estate,all,2,33,international business,6,0.0619,medium
+2026-12-22,sector,construction_real_estate,all,2,33,logistics,3,0.0309,medium
+2026-12-22,sector,construction_real_estate,all,2,33,supply chain management,6,0.0619,medium
+2026-12-22,sector,construction_real_estate,all,2,33,property management,3,0.0309,medium
+2026-12-22,sector,construction_real_estate,all,2,33,communications,4,0.0412,medium
+2026-12-22,sector,construction_real_estate,all,2,33,real estate,6,0.0619,medium
+2026-12-22,sector,construction_real_estate,all,2,33,business,8,0.0825,medium
+2026-12-22,sector,construction_real_estate,all,2,33,hospitality,3,0.0309,medium
+2026-12-22,sector,construction_real_estate,all,2,33,finance,16,0.1649,medium
+2026-12-22,sector,construction_real_estate,all,2,33,accounting,18,0.1856,medium
+2026-12-22,sector,construction_real_estate,all,3,122,communications,6,0.1765,early
+2026-12-22,sector,construction_real_estate,all,4,1221,business management,3,0.0882,early
+2026-12-22,sector,construction_real_estate,all,4,1221,business administration,15,0.4412,early
+2026-12-22,sector,construction_real_estate,all,4,1221,marketing,29,0.8529,early
+2026-12-22,sector,construction_real_estate,all,4,1221,business,4,0.1176,early
+2026-12-22,sector,construction_real_estate,all,4,1221,sales,4,0.1176,early
+2026-12-22,sector,construction_real_estate,all,4,1221,real estate,4,0.1176,early
+2026-12-22,sector,construction_real_estate,all,3,333,business administration,16,0.3556,medium
+2026-12-22,sector,construction_real_estate,all,4,1221,communications,6,0.1765,early
+2026-12-22,sector,construction_real_estate,all,2,13,supply chain management,3,0.2000,early
+2026-12-22,sector,construction_real_estate,all,2,13,business administration,4,0.2667,early
+2026-12-22,sector,construction_real_estate,all,3,132,supply chain management,3,0.2500,early
+2026-12-22,sector,construction_real_estate,all,3,214,construction management,3,0.1579,early
+2026-12-22,sector,construction_real_estate,all,3,214,quantity surveying,3,0.1579,early
+2026-12-22,sector,construction_real_estate,all,3,214,civil engineering,10,0.5263,early
+2026-12-22,sector,construction_real_estate,all,3,214,engineering,3,0.1579,early
+2026-12-22,sector,construction_real_estate,all,3,216,graphic design,4,0.3333,early
+2026-12-22,sector,construction_real_estate,all,3,216,architecture,4,0.3333,early
+2026-12-22,sector,construction_real_estate,all,2,24,communications,6,0.1154,medium
+2026-12-22,sector,construction_real_estate,all,2,24,business administration,14,0.2692,medium
+2026-12-22,sector,construction_real_estate,all,2,24,marketing,13,0.2500,medium
+2026-12-22,sector,construction_real_estate,all,2,24,accounting,17,0.3269,medium
+2026-12-22,sector,construction_real_estate,all,2,24,finance,18,0.3462,medium
+2026-12-22,sector,construction_real_estate,all,2,24,human resource management,3,0.0577,medium
+2026-12-22,sector,construction_real_estate,all,2,24,business,5,0.0962,medium
+2026-12-22,sector,construction_real_estate,all,4,2411,accounting,17,0.8500,early
+2026-12-22,sector,construction_real_estate,all,4,2411,finance,16,0.8000,early
+2026-12-22,sector,construction_real_estate,all,3,242,business administration,4,0.4000,early
+2026-12-22,sector,construction_real_estate,all,3,242,human resource management,3,0.3000,early
+2026-12-22,sector,construction_real_estate,all,3,243,communications,6,0.2857,early
+2026-12-22,sector,construction_real_estate,all,3,243,business administration,9,0.4286,early
+2026-12-22,sector,construction_real_estate,all,3,243,marketing,13,0.6190,early
+2026-12-22,sector,construction_real_estate,all,3,243,business,3,0.1429,early
+2026-12-22,sector,construction_real_estate,all,4,2431,communications,6,0.4000,early
+2026-12-22,sector,construction_real_estate,all,4,2431,business administration,8,0.5333,early
+2026-12-22,sector,construction_real_estate,all,4,2431,marketing,12,0.8000,early
+2026-12-22,sector,construction_real_estate,all,2,31,civil engineering,3,0.2727,early
+2026-12-22,sector,construction_real_estate,all,2,31,mechanical engineering,3,0.2727,early
+2026-12-22,sector,construction_real_estate,all,2,33,business administration,37,0.3814,medium
+2026-12-22,sector,construction_real_estate,all,2,33,management,9,0.0928,medium
+2026-12-22,sector,construction_real_estate,all,4,3322,sales,5,0.4167,early
+2026-12-22,sector,construction_real_estate,all,4,3343,business administration,9,0.6923,early
+2026-12-22,sector,construction_real_estate,all,4,3334,property management,3,0.0769,early
+2026-12-22,sector,construction_real_estate,all,4,3334,real estate,5,0.1282,early
+2026-12-22,sector,construction_real_estate,all,4,3334,marketing,9,0.2308,early
+2026-12-22,sector,construction_real_estate,all,2,33,sales,6,0.0619,medium
+2026-12-22,sector,construction_real_estate,all,4,3334,management,5,0.1282,early
+2026-12-22,sector,construction_real_estate,all,4,3334,business administration,12,0.3077,early
+2026-12-22,sector,construction_real_estate,all,3,333,property management,3,0.0667,medium
+2026-12-22,sector,construction_real_estate,all,3,333,real estate,6,0.1333,medium
+2026-12-22,sector,construction_real_estate,all,3,333,business,4,0.0889,medium
+2026-12-22,sector,construction_real_estate,all,3,333,hospitality,3,0.0667,medium
+2026-12-22,sector,construction_real_estate,all,3,333,marketing,12,0.2667,medium
+2026-12-22,sector,construction_real_estate,all,3,333,management,5,0.1111,medium
+2026-12-22,sector,construction_real_estate,all,2,12,business management,3,0.0667,medium
+2026-12-22,sector,construction_real_estate,all,2,12,business administration,19,0.4222,medium
+2026-12-22,sector,construction_real_estate,all,2,12,marketing,29,0.6444,medium
+2026-12-22,sector,construction_real_estate,all,2,12,business,5,0.1111,medium
+2026-12-22,sector,construction_real_estate,all,2,12,sales,4,0.0889,medium
+2026-12-22,sector,construction_real_estate,all,2,12,real estate,5,0.1111,medium
+2026-12-22,sector,construction_real_estate,all,2,12,accounting,4,0.0889,medium
+2026-12-22,sector,construction_real_estate,all,2,12,finance,4,0.0889,medium
+2026-12-22,sector,construction_real_estate,all,2,12,management,3,0.0667,medium
+2026-12-22,sector,construction_real_estate,all,2,12,economics,3,0.0667,medium
+2026-12-22,sector,construction_real_estate,all,2,12,communications,6,0.1333,medium
+2026-12-22,sector,construction_real_estate,all,3,121,business administration,4,0.3636,early
+2026-12-22,sector,construction_real_estate,all,3,121,accounting,4,0.3636,early
+2026-12-22,sector,construction_real_estate,all,3,121,finance,4,0.3636,early
+2026-12-22,sector,construction_real_estate,all,3,122,business management,3,0.0882,early
+2026-12-22,sector,construction_real_estate,all,3,122,business administration,15,0.4412,early
+2026-12-22,sector,construction_real_estate,all,3,122,marketing,29,0.8529,early
+2026-12-22,sector,construction_real_estate,all,3,122,business,4,0.1176,early
+2026-12-22,sector,construction_real_estate,all,3,122,sales,4,0.1176,early
+2026-12-22,sector,construction_real_estate,all,3,122,real estate,4,0.1176,early
+2026-12-22,sector,education,all,2,33,accounting,4,0.3333,early
+2026-12-22,sector,education,all,2,33,management,3,0.2500,early
+2026-12-22,sector,education,all,3,531,education,4,0.3077,early
+2026-12-22,sector,education,all,2,23,tesol,5,0.0641,medium
+2026-12-22,sector,education,all,2,23,english,9,0.1154,medium
+2026-12-22,sector,education,all,2,23,physics,3,0.0385,medium
+2026-12-22,sector,education,all,2,23,biology,4,0.0513,medium
+2026-12-22,sector,education,all,2,23,science,4,0.0513,medium
+2026-12-22,sector,education,all,2,23,mathematics,8,0.1026,medium
+2026-12-22,sector,education,all,2,23,early childhood education,4,0.0513,medium
+2026-12-22,sector,education,all,2,23,education,36,0.4615,medium
+2026-12-22,sector,education,all,4,1345,educational leadership,4,0.1429,early
+2026-12-22,sector,education,all,4,1345,education,23,0.8214,early
+2026-12-22,sector,education,all,3,134,educational leadership,4,0.1429,early
+2026-12-22,sector,education,all,3,134,education,23,0.8214,early
+2026-12-22,sector,education,all,2,13,educational leadership,4,0.1212,early
+2026-12-22,sector,education,all,2,13,business administration,5,0.1515,early
+2026-12-22,sector,education,all,2,13,education,23,0.6970,early
+2026-12-22,sector,education,all,3,233,science,4,0.1600,early
+2026-12-22,sector,education,all,3,233,biology,4,0.1600,early
+2026-12-22,sector,education,all,3,233,physics,3,0.1200,early
+2026-12-22,sector,education,all,3,233,education,10,0.4000,early
+2026-12-22,sector,education,all,4,2330,mathematics,6,0.2400,early
+2026-12-22,sector,education,all,4,2330,science,4,0.1600,early
+2026-12-22,sector,education,all,4,2330,biology,4,0.1600,early
+2026-12-22,sector,education,all,4,2330,physics,3,0.1200,early
+2026-12-22,sector,education,all,4,2330,education,10,0.4000,early
+2026-12-22,sector,education,all,3,234,education,9,0.5000,early
+2026-12-22,sector,education,all,3,234,early childhood education,4,0.2222,early
+2026-12-22,sector,education,all,4,2341,education,7,0.5833,early
+2026-12-22,sector,education,all,3,235,education,17,0.4857,early
+2026-12-22,sector,education,all,2,33,business administration,5,0.4167,early
+2026-12-22,sector,education,all,2,24,human resource management,3,0.1500,early
+2026-12-22,sector,education,all,2,24,marketing,6,0.3000,early
+2026-12-22,sector,education,all,2,24,accounting,4,0.2000,early
+2026-12-22,sector,education,all,2,24,business administration,12,0.6000,early
+2026-12-22,sector,education,all,2,24,finance,6,0.3000,early
+2026-12-22,sector,education,all,3,235,tesol,5,0.1429,early
+2026-12-22,sector,education,all,3,235,english,8,0.2286,early
+2026-12-22,sector,education,all,2,23,physical education,3,0.0385,medium
+2026-12-22,sector,education,all,3,233,mathematics,6,0.2400,early
+2026-12-22,sector,finance,all,3,331,management,11,0.0940,medium
+2026-12-22,sector,finance,all,3,331,business administration,19,0.1624,medium
+2026-12-22,sector,finance,all,3,331,economics,15,0.1282,medium
+2026-12-22,sector,finance,all,3,331,business management,16,0.1368,medium
+2026-12-22,sector,finance,all,3,331,marketing,5,0.0427,medium
+2026-12-22,sector,finance,all,4,3312,accounting,11,0.1000,medium
+2026-12-22,sector,finance,all,4,3312,finance,61,0.5545,medium
+2026-12-22,sector,finance,all,4,3312,banking,53,0.4818,medium
+2026-12-22,sector,finance,all,4,3312,business,8,0.0727,medium
+2026-12-22,sector,finance,all,4,3312,management,11,0.1000,medium
+2026-12-22,sector,finance,all,4,3312,business administration,19,0.1727,medium
+2026-12-22,sector,finance,all,4,3312,economics,15,0.1364,medium
+2026-12-22,sector,finance,all,4,3312,business management,15,0.1364,medium
+2026-12-22,sector,finance,all,4,3312,marketing,5,0.0455,medium
+2026-12-22,sector,finance,all,3,332,business administration,14,0.2456,medium
+2026-12-22,sector,finance,all,3,332,finance,29,0.5088,medium
+2026-12-22,sector,finance,all,3,332,business management,5,0.0877,medium
+2026-12-22,sector,finance,all,3,332,marketing,19,0.3333,medium
+2026-12-22,sector,finance,all,3,332,banking,20,0.3509,medium
+2026-12-22,sector,finance,all,3,332,economics,7,0.1228,medium
+2026-12-22,sector,finance,all,4,3321,business administration,4,0.3636,early
+2026-12-22,sector,finance,all,4,3321,finance,7,0.6364,early
+2026-12-22,sector,finance,all,4,3322,business administration,9,0.2045,medium
+2026-12-22,sector,finance,all,4,3322,finance,21,0.4773,medium
+2026-12-22,sector,finance,all,4,3322,business management,5,0.1136,medium
+2026-12-22,sector,finance,all,4,3322,marketing,12,0.2727,medium
+2026-12-22,sector,finance,all,4,3322,banking,19,0.4318,medium
+2026-12-22,sector,finance,all,4,3322,economics,5,0.1136,medium
+2026-12-22,sector,finance,all,2,35,computer science,6,0.6000,early
+2026-12-22,sector,finance,all,3,351,information technology,9,0.9000,early
+2026-12-22,sector,finance,all,3,351,computer science,6,0.6000,early
+2026-12-22,sector,finance,all,2,42,economics,4,0.1176,early
+2026-12-22,sector,finance,all,2,42,banking,14,0.4118,early
+2026-12-22,sector,finance,all,2,42,business administration,7,0.2059,early
+2026-12-22,sector,finance,all,2,42,finance,15,0.4412,early
+2026-12-22,sector,finance,all,2,42,accounting,5,0.1471,early
+2026-12-22,sector,finance,all,2,42,management,6,0.1765,early
+2026-12-22,sector,finance,all,2,35,information technology,9,0.9000,early
+2026-12-22,sector,finance,all,3,422,banking,4,0.3333,early
+2026-12-22,sector,finance,all,3,422,finance,5,0.4167,early
+2026-12-22,sector,finance,all,3,422,business administration,3,0.2500,early
+2026-12-22,sector,finance,all,4,4214,finance,4,0.3333,early
+2026-12-22,sector,finance,all,4,4214,business administration,4,0.3333,early
+2026-12-22,sector,finance,all,4,4214,banking,5,0.4167,early
+2026-12-22,sector,finance,all,4,4214,economics,3,0.2500,early
+2026-12-22,sector,finance,all,4,4211,banking,5,0.5000,early
+2026-12-22,sector,finance,all,4,4211,finance,6,0.6000,early
+2026-12-22,sector,finance,all,4,4211,accounting,3,0.3000,early
+2026-12-22,sector,finance,all,3,421,accounting,4,0.1818,early
+2026-12-22,sector,finance,all,3,421,finance,10,0.4545,early
+2026-12-22,sector,finance,all,3,421,business administration,4,0.1818,early
+2026-12-22,sector,finance,all,3,421,banking,10,0.4545,early
+2026-12-22,sector,finance,all,3,421,economics,3,0.1364,early
+2026-12-22,sector,finance,all,2,12,business administration,20,0.6250,early
+2026-12-22,sector,finance,all,2,12,finance,23,0.7188,early
+2026-12-22,sector,finance,all,2,12,banking,10,0.3125,early
+2026-12-22,sector,finance,all,2,12,accounting,5,0.1562,early
+2026-12-22,sector,finance,all,2,12,economics,7,0.2188,early
+2026-12-22,sector,finance,all,2,12,marketing,13,0.4062,early
+2026-12-22,sector,finance,all,2,12,communications,3,0.0938,early
+2026-12-22,sector,finance,all,3,121,business administration,9,0.6000,early
+2026-12-22,sector,finance,all,3,121,finance,10,0.6667,early
+2026-12-22,sector,finance,all,3,121,banking,6,0.4000,early
+2026-12-22,sector,finance,all,3,121,accounting,4,0.2667,early
+2026-12-22,sector,finance,all,3,121,economics,6,0.4000,early
+2026-12-22,sector,finance,all,4,1221,business administration,11,0.7333,early
+2026-12-22,sector,finance,all,4,1221,finance,13,0.8667,early
+2026-12-22,sector,finance,all,4,1221,banking,4,0.2667,early
+2026-12-22,sector,finance,all,4,1221,marketing,10,0.6667,early
+2026-12-22,sector,finance,all,2,13,finance,16,0.4103,early
+2026-12-22,sector,finance,all,2,13,banking,15,0.3846,early
+2026-12-22,sector,finance,all,2,13,accounting,8,0.2051,early
+2026-12-22,sector,finance,all,2,13,finance and banking,5,0.1282,early
+2026-12-22,sector,finance,all,2,13,information technology,5,0.1282,early
+2026-12-22,sector,finance,all,2,13,business,4,0.1026,early
+2026-12-22,sector,finance,all,2,13,information systems,4,0.1026,early
+2026-12-22,sector,finance,all,2,13,management,9,0.2308,early
+2026-12-22,sector,finance,all,2,13,business administration,10,0.2564,early
+2026-12-22,sector,finance,all,2,13,economics,3,0.0769,early
+2026-12-22,sector,finance,all,2,13,computer science,6,0.1538,early
+2026-12-22,sector,finance,all,2,13,marketing,4,0.1026,early
+2026-12-22,sector,finance,all,3,134,finance,15,0.4839,early
+2026-12-22,sector,finance,all,3,134,banking,14,0.4516,early
+2026-12-22,sector,finance,all,3,134,accounting,7,0.2258,early
+2026-12-22,sector,finance,all,3,134,finance and banking,5,0.1613,early
+2026-12-22,sector,finance,all,3,134,management,9,0.2903,early
+2026-12-22,sector,finance,all,3,134,business administration,9,0.2903,early
+2026-12-22,sector,finance,all,3,134,economics,3,0.0968,early
+2026-12-22,sector,finance,all,3,134,marketing,4,0.1290,early
+2026-12-22,sector,finance,all,4,1346,finance,15,0.4839,early
+2026-12-22,sector,finance,all,4,1346,banking,14,0.4516,early
+2026-12-22,sector,finance,all,4,1346,accounting,7,0.2258,early
+2026-12-22,sector,finance,all,4,1346,finance and banking,5,0.1613,early
+2026-12-22,sector,finance,all,4,1346,management,9,0.2903,early
+2026-12-22,sector,finance,all,4,1346,business administration,9,0.2903,early
+2026-12-22,sector,finance,all,4,1346,economics,3,0.0968,early
+2026-12-22,sector,finance,all,4,1346,marketing,4,0.1290,early
+2026-12-22,sector,finance,all,2,24,business administration,28,0.2828,medium
+2026-12-22,sector,finance,all,2,24,finance,46,0.4646,medium
+2026-12-22,sector,finance,all,2,24,information technology,6,0.0606,medium
+2026-12-22,sector,finance,all,2,24,banking,28,0.2828,medium
+2026-12-22,sector,finance,all,2,24,accounting,23,0.2323,medium
+2026-12-22,sector,finance,all,2,24,computer science,4,0.0404,medium
+2026-12-22,sector,finance,all,2,24,business,15,0.1515,medium
+2026-12-22,sector,finance,all,2,24,economics,14,0.1414,medium
+2026-12-22,sector,finance,all,2,24,banking and finance,3,0.0303,medium
+2026-12-22,sector,finance,all,2,24,marketing,23,0.2323,medium
+2026-12-22,sector,finance,all,2,24,communications,9,0.0909,medium
+2026-12-22,sector,finance,all,2,24,media,3,0.0303,medium
+2026-12-22,sector,finance,all,2,24,law,4,0.0404,medium
+2026-12-22,sector,finance,all,2,24,management,6,0.0606,medium
+2026-12-22,sector,finance,all,2,24,human resource management,4,0.0404,medium
+2026-12-22,sector,finance,all,3,241,accounting,21,0.4038,medium
+2026-12-22,sector,finance,all,3,241,finance,29,0.5577,medium
+2026-12-22,sector,finance,all,3,241,computer science,3,0.0577,medium
+2026-12-22,sector,finance,all,3,241,banking,16,0.3077,medium
+2026-12-22,sector,finance,all,3,241,business administration,5,0.0962,medium
+2026-12-22,sector,finance,all,3,241,marketing,5,0.0962,medium
+2026-12-22,sector,finance,all,3,241,economics,6,0.1154,medium
+2026-12-22,sector,finance,all,3,241,business,5,0.0962,medium
+2026-12-22,sector,finance,all,3,241,management,4,0.0769,medium
+2026-12-22,sector,finance,all,4,2411,accounting,14,0.8235,early
+2026-12-22,sector,finance,all,4,2411,finance,15,0.8824,early
+2026-12-22,sector,finance,all,4,2411,computer science,3,0.1765,early
+2026-12-22,sector,finance,all,4,2411,banking,5,0.2941,early
+2026-12-22,sector,finance,all,4,2412,finance,6,0.2727,early
+2026-12-22,sector,finance,all,4,2412,banking,7,0.3182,early
+2026-12-22,sector,finance,all,4,2412,marketing,5,0.2273,early
+2026-12-22,sector,finance,all,4,2412,business,3,0.1364,early
+2026-12-22,sector,finance,all,4,2412,management,3,0.1364,early
+2026-12-22,sector,finance,all,4,2413,finance,8,0.6154,early
+2026-12-22,sector,finance,all,4,2413,banking,4,0.3077,early
+2026-12-22,sector,finance,all,4,2413,accounting,5,0.3846,early
+2026-12-22,sector,finance,all,4,2413,economics,4,0.3077,early
+2026-12-22,sector,finance,all,3,242,business administration,15,0.6250,early
+2026-12-22,sector,finance,all,3,242,finance,14,0.5833,early
+2026-12-22,sector,finance,all,3,242,information technology,5,0.2083,early
+2026-12-22,sector,finance,all,3,242,banking,10,0.4167,early
+2026-12-22,sector,finance,all,3,242,business,4,0.1667,early
+2026-12-22,sector,finance,all,3,242,economics,5,0.2083,early
+2026-12-22,sector,finance,all,3,242,law,4,0.1667,early
+2026-12-22,sector,finance,all,3,242,human resource management,4,0.1667,early
+2026-12-22,sector,finance,all,4,2421,business administration,7,0.7000,early
+2026-12-22,sector,finance,all,4,2421,finance,8,0.8000,early
+2026-12-22,sector,finance,all,4,2421,information technology,5,0.5000,early
+2026-12-22,sector,finance,all,4,2421,banking,6,0.6000,early
+2026-12-22,sector,finance,all,4,2421,economics,3,0.3000,early
+2026-12-22,sector,finance,all,3,243,communications,9,0.3913,early
+2026-12-22,sector,finance,all,3,243,media,3,0.1304,early
+2026-12-22,sector,finance,all,3,243,marketing,17,0.7391,early
+2026-12-22,sector,finance,all,3,243,business administration,8,0.3478,early
+2026-12-22,sector,finance,all,3,243,finance,3,0.1304,early
+2026-12-22,sector,finance,all,3,243,economics,3,0.1304,early
+2026-12-22,sector,finance,all,3,243,business,6,0.2609,early
+2026-12-22,sector,finance,all,4,2431,business administration,8,0.4000,early
+2026-12-22,sector,finance,all,4,2431,finance,3,0.1500,early
+2026-12-22,sector,finance,all,4,2431,marketing,15,0.7500,early
+2026-12-22,sector,finance,all,4,2431,economics,3,0.1500,early
+2026-12-22,sector,finance,all,4,2431,communications,7,0.3500,early
+2026-12-22,sector,finance,all,4,2431,business,6,0.3000,early
+2026-12-22,sector,finance,all,2,25,computer science,38,0.6441,medium
+2026-12-22,sector,finance,all,2,25,management information systems,9,0.1525,medium
+2026-12-22,sector,finance,all,2,25,information technology,38,0.6441,medium
+2026-12-22,sector,finance,all,2,25,information systems,7,0.1186,medium
+2026-12-22,sector,finance,all,2,25,engineering,3,0.0508,medium
+2026-12-22,sector,finance,all,2,25,business administration,3,0.0508,medium
+2026-12-22,sector,finance,all,2,25,cybersecurity,6,0.1017,medium
+2026-12-22,sector,finance,all,3,251,computer science,18,0.6207,early
+2026-12-22,sector,finance,all,3,251,management information systems,8,0.2759,early
+2026-12-22,sector,finance,all,3,251,information technology,19,0.6552,early
+2026-12-22,sector,finance,all,3,251,business administration,3,0.1034,early
+2026-12-22,sector,finance,all,4,2511,computer science,7,0.7000,early
+2026-12-22,sector,finance,all,4,2511,management information systems,4,0.4000,early
+2026-12-22,sector,finance,all,4,2511,information technology,5,0.5000,early
+2026-12-22,sector,finance,all,4,2511,business administration,3,0.3000,early
+2026-12-22,sector,finance,all,4,2512,computer science,4,0.4000,early
+2026-12-22,sector,finance,all,4,2512,information technology,8,0.8000,early
+2026-12-22,sector,finance,all,3,252,information technology,19,0.6333,early
+2026-12-22,sector,finance,all,3,252,computer science,20,0.6667,early
+2026-12-22,sector,finance,all,3,252,information systems,5,0.1667,early
+2026-12-22,sector,finance,all,3,252,cybersecurity,6,0.2000,early
+2026-12-22,sector,finance,all,4,2529,computer science,8,0.5714,early
+2026-12-22,sector,finance,all,4,2529,information technology,10,0.7143,early
+2026-12-22,sector,finance,all,4,2529,cybersecurity,6,0.4286,early
+2026-12-22,sector,finance,all,2,33,business administration,36,0.1989,medium
+2026-12-22,sector,finance,all,2,33,finance,96,0.5304,medium
+2026-12-22,sector,finance,all,2,33,business management,21,0.1160,medium
+2026-12-22,sector,finance,all,2,33,accounting,19,0.1050,medium
+2026-12-22,sector,finance,all,2,33,marketing,25,0.1381,medium
+2026-12-22,sector,finance,all,2,33,banking,75,0.4144,medium
+2026-12-22,sector,finance,all,2,33,business,14,0.0773,medium
+2026-12-22,sector,finance,all,2,33,management,22,0.1215,medium
+2026-12-22,sector,finance,all,2,33,finance and banking,9,0.0497,medium
+2026-12-22,sector,finance,all,2,33,economics,22,0.1215,medium
+2026-12-22,sector,finance,all,3,331,accounting,16,0.1368,medium
+2026-12-22,sector,finance,all,3,331,finance,67,0.5726,medium
+2026-12-22,sector,finance,all,3,331,banking,55,0.4701,medium
+2026-12-22,sector,finance,all,3,331,business,8,0.0684,medium
+2026-12-22,sector,hospitality,all,4,1412,hospitality management,3,0.2308,early
+2026-12-22,sector,hospitality,all,4,1412,business administration,5,0.3846,early
+2026-12-22,sector,hospitality,all,2,24,accounting,8,0.4706,early
+2026-12-22,sector,hospitality,all,2,24,finance,8,0.4706,early
+2026-12-22,sector,hospitality,all,2,24,business administration,5,0.2941,early
+2026-12-22,sector,hospitality,all,2,24,communications,3,0.1765,early
+2026-12-22,sector,hospitality,all,2,24,marketing,4,0.2353,early
+2026-12-22,sector,hospitality,all,2,33,business administration,9,0.4737,early
+2026-12-22,sector,hospitality,all,2,33,accounting,10,0.5263,early
+2026-12-22,sector,hospitality,all,2,33,finance,10,0.5263,early
+2026-12-22,sector,hospitality,all,2,33,marketing,3,0.1579,early
+2026-12-22,sector,hospitality,all,2,33,procurement,3,0.1579,early
+2026-12-22,sector,hospitality,all,3,331,accounting,9,0.9000,early
+2026-12-22,sector,hospitality,all,3,331,finance,7,0.7000,early
+2026-12-22,sector,hospitality,all,4,3313,accounting,9,0.9000,early
+2026-12-22,sector,hospitality,all,4,3313,finance,7,0.7000,early
+2026-12-22,sector,hospitality,all,2,34,culinary arts,5,0.3125,early
+2026-12-22,sector,hospitality,all,4,3434,culinary arts,5,0.3846,early
+2026-12-22,sector,hospitality,all,2,12,business administration,13,0.5909,early
+2026-12-22,sector,hospitality,all,2,12,communications,3,0.1364,early
+2026-12-22,sector,hospitality,all,2,12,marketing,6,0.2727,early
+2026-12-22,sector,hospitality,all,2,12,finance,7,0.3182,early
+2026-12-22,sector,hospitality,all,2,12,accounting,6,0.2727,early
+2026-12-22,sector,hospitality,all,3,121,business administration,7,0.5000,early
+2026-12-22,sector,hospitality,all,3,121,accounting,6,0.4286,early
+2026-12-22,sector,hospitality,all,3,121,finance,6,0.4286,early
+2026-12-22,sector,hospitality,all,2,14,hospitality management,4,0.2222,early
+2026-12-22,sector,hospitality,all,2,14,business administration,5,0.2778,early
+2026-12-22,sector,ict_media,all,4,2434,computer science,5,0.2500,early
+2026-12-22,sector,ict_media,all,4,2434,telecommunications,7,0.3500,early
+2026-12-22,sector,ict_media,all,4,2434,marketing,8,0.4000,early
+2026-12-22,sector,ict_media,all,4,2434,business,6,0.3000,early
+2026-12-22,sector,ict_media,all,3,252,information technology,8,0.8000,early
+2026-12-22,sector,ict_media,all,3,252,computer science,4,0.4000,early
+2026-12-22,sector,ict_media,all,2,33,business administration,17,0.5862,early
+2026-12-22,sector,ict_media,all,2,33,business,4,0.1379,early
+2026-12-22,sector,ict_media,all,2,33,marketing,10,0.3448,early
+2026-12-22,sector,ict_media,all,3,332,business administration,15,0.5556,early
+2026-12-22,sector,ict_media,all,3,332,marketing,9,0.3333,early
+2026-12-22,sector,ict_media,all,3,332,business,4,0.1481,early
+2026-12-22,sector,ict_media,all,2,12,business administration,9,0.6000,early
+2026-12-22,sector,ict_media,all,2,12,marketing,7,0.4667,early
+2026-12-22,sector,ict_media,all,2,12,sales,3,0.2000,early
+2026-12-22,sector,ict_media,all,3,122,business administration,8,0.7273,early
+2026-12-22,sector,ict_media,all,3,122,marketing,7,0.6364,early
+2026-12-22,sector,ict_media,all,3,122,sales,3,0.2727,early
+2026-12-22,sector,ict_media,all,4,1221,business administration,8,0.7273,early
+2026-12-22,sector,ict_media,all,4,1221,marketing,7,0.6364,early
+2026-12-22,sector,ict_media,all,4,1221,sales,3,0.2727,early
+2026-12-22,sector,ict_media,all,2,24,information technology,12,0.2500,early
+2026-12-22,sector,ict_media,all,2,24,computer science,9,0.1875,early
+2026-12-22,sector,ict_media,all,2,24,telecommunications,9,0.1875,early
+2026-12-22,sector,ict_media,all,2,24,business administration,11,0.2292,early
+2026-12-22,sector,ict_media,all,2,24,marketing,19,0.3958,early
+2026-12-22,sector,ict_media,all,2,24,business,11,0.2292,early
+2026-12-22,sector,ict_media,all,2,24,finance,6,0.1250,early
+2026-12-22,sector,ict_media,all,2,24,communications,5,0.1042,early
+2026-12-22,sector,ict_media,all,3,243,information technology,10,0.2632,early
+2026-12-22,sector,ict_media,all,3,243,computer science,8,0.2105,early
+2026-12-22,sector,ict_media,all,3,243,telecommunications,8,0.2105,early
+2026-12-22,sector,ict_media,all,3,243,business administration,6,0.1579,early
+2026-12-22,sector,ict_media,all,3,243,marketing,19,0.5000,early
+2026-12-22,sector,ict_media,all,3,243,business,10,0.2632,early
+2026-12-22,sector,ict_media,all,3,243,communications,5,0.1316,early
+2026-12-22,sector,ict_media,all,4,2431,marketing,8,0.6667,early
+2026-12-22,sector,ict_media,all,4,2431,communications,3,0.2500,early
+2026-12-22,sector,ict_media,all,4,2434,information technology,5,0.2500,early
+2026-12-22,sector,manufacturing,all,4,2411,accounting,19,0.8261,early
+2026-12-22,sector,manufacturing,all,2,12,business administration,26,0.4906,medium
+2026-12-22,sector,manufacturing,all,2,12,sales,8,0.1509,medium
+2026-12-22,sector,manufacturing,all,2,12,marketing,25,0.4717,medium
+2026-12-22,sector,manufacturing,all,2,12,economics,3,0.0566,medium
+2026-12-22,sector,manufacturing,all,2,12,business,6,0.1132,medium
+2026-12-22,sector,manufacturing,all,2,12,engineering,4,0.0755,medium
+2026-12-22,sector,manufacturing,all,2,12,communications,3,0.0566,medium
+2026-12-22,sector,manufacturing,all,2,12,accounting,7,0.1321,medium
+2026-12-22,sector,manufacturing,all,2,12,finance,7,0.1321,medium
+2026-12-22,sector,manufacturing,all,2,12,management,3,0.0566,medium
+2026-12-22,sector,manufacturing,all,3,121,business administration,4,0.3636,early
+2026-12-22,sector,manufacturing,all,3,121,accounting,7,0.6364,early
+2026-12-22,sector,manufacturing,all,3,121,finance,7,0.6364,early
+2026-12-22,sector,manufacturing,all,3,122,business administration,22,0.5238,medium
+2026-12-22,sector,manufacturing,all,3,122,sales,8,0.1905,medium
+2026-12-22,sector,manufacturing,all,3,122,marketing,25,0.5952,medium
+2026-12-22,sector,manufacturing,all,3,122,business,6,0.1429,medium
+2026-12-22,sector,manufacturing,all,3,122,engineering,4,0.0952,medium
+2026-12-22,sector,manufacturing,all,3,122,communications,3,0.0714,medium
+2026-12-22,sector,manufacturing,all,4,1221,business administration,22,0.5641,early
+2026-12-22,sector,manufacturing,all,4,1221,sales,8,0.2051,early
+2026-12-22,sector,manufacturing,all,4,1221,marketing,24,0.6154,early
+2026-12-22,sector,manufacturing,all,4,1221,business,6,0.1538,early
+2026-12-22,sector,manufacturing,all,4,1221,engineering,4,0.1026,early
+2026-12-22,sector,manufacturing,all,3,132,industrial engineering,6,0.3158,early
+2026-12-22,sector,manufacturing,all,3,132,logistics,3,0.1579,early
+2026-12-22,sector,manufacturing,all,3,132,engineering,5,0.2632,early
+2026-12-22,sector,manufacturing,all,3,132,supply chain management,3,0.1579,early
+2026-12-22,sector,manufacturing,all,3,132,manufacturing,4,0.2105,early
+2026-12-22,sector,manufacturing,all,4,1321,industrial engineering,5,0.3571,early
+2026-12-22,sector,manufacturing,all,4,1321,engineering,5,0.3571,early
+2026-12-22,sector,manufacturing,all,4,1321,manufacturing,4,0.2857,early
+2026-12-22,sector,manufacturing,all,2,21,food science,3,0.1250,early
+2026-12-22,sector,manufacturing,all,2,21,mechanical engineering,4,0.1667,early
+2026-12-22,sector,manufacturing,all,2,21,electrical engineering,4,0.1667,early
+2026-12-22,sector,manufacturing,all,2,21,graphic design,3,0.1250,early
+2026-12-22,sector,manufacturing,all,2,21,civil engineering,3,0.1250,early
+2026-12-22,sector,manufacturing,all,3,214,food science,3,0.3000,early
+2026-12-22,sector,manufacturing,all,3,214,mechanical engineering,4,0.4000,early
+2026-12-22,sector,manufacturing,all,3,214,civil engineering,3,0.3000,early
+2026-12-22,sector,manufacturing,all,3,216,graphic design,3,0.3000,early
+2026-12-22,sector,manufacturing,all,2,24,marketing,20,0.3636,medium
+2026-12-22,sector,manufacturing,all,2,24,business,3,0.0545,medium
+2026-12-22,sector,manufacturing,all,2,24,economics,3,0.0545,medium
+2026-12-22,sector,manufacturing,all,2,24,finance,19,0.3455,medium
+2026-12-22,sector,manufacturing,all,2,24,accounting,19,0.3455,medium
+2026-12-22,sector,manufacturing,all,2,24,business administration,16,0.2909,medium
+2026-12-22,sector,manufacturing,all,2,24,human resources,5,0.0909,medium
+2026-12-22,sector,manufacturing,all,2,24,auditing,4,0.0727,medium
+2026-12-22,sector,manufacturing,all,2,24,communications,5,0.0909,medium
+2026-12-22,sector,manufacturing,all,3,241,finance,19,0.8261,early
+2026-12-22,sector,manufacturing,all,3,241,accounting,19,0.8261,early
+2026-12-22,sector,manufacturing,all,3,241,auditing,4,0.1739,early
+2026-12-22,sector,manufacturing,all,3,241,business administration,3,0.1304,early
+2026-12-22,sector,manufacturing,all,4,2411,finance,19,0.8261,early
+2026-12-22,sector,manufacturing,all,4,2411,auditing,4,0.1739,early
+2026-12-22,sector,manufacturing,all,4,2411,business administration,3,0.1304,early
+2026-12-22,sector,manufacturing,all,4,2431,marketing,16,0.8421,early
+2026-12-22,sector,manufacturing,all,4,2431,business,3,0.1579,early
+2026-12-22,sector,manufacturing,all,4,2431,economics,3,0.1579,early
+2026-12-22,sector,manufacturing,all,4,2431,business administration,8,0.4211,early
+2026-12-22,sector,manufacturing,all,4,2431,communications,5,0.2632,early
+2026-12-22,sector,manufacturing,all,2,31,animal science,6,0.2400,early
+2026-12-22,sector,manufacturing,all,2,31,mechanical engineering,4,0.1600,early
+2026-12-22,sector,manufacturing,all,2,31,chemical engineering,3,0.1200,early
+2026-12-22,sector,manufacturing,all,2,31,food technology,4,0.1600,early
+2026-12-22,sector,manufacturing,all,2,31,chemistry,5,0.2000,early
+2026-12-22,sector,manufacturing,all,3,311,chemical engineering,3,0.2727,early
+2026-12-22,sector,manufacturing,all,3,311,chemistry,5,0.4545,early
+2026-12-22,sector,manufacturing,all,2,33,business administration,34,0.2656,high
+2026-12-22,sector,manufacturing,all,2,33,supply chain management,10,0.0781,high
+2026-12-22,sector,manufacturing,all,2,33,procurement,5,0.0391,high
+2026-12-22,sector,manufacturing,all,2,33,finance,10,0.0781,high
+2026-12-22,sector,manufacturing,all,2,33,marketing,37,0.2891,high
+2026-12-22,sector,manufacturing,all,2,33,business,14,0.1094,high
+2026-12-22,sector,manufacturing,all,2,33,sales,8,0.0625,high
+2026-12-22,sector,manufacturing,all,2,33,management,9,0.0703,high
+2026-12-22,sector,manufacturing,all,2,33,economics,5,0.0391,high
+2026-12-22,sector,manufacturing,all,2,33,banking,3,0.0234,high
+2026-12-22,sector,manufacturing,all,2,33,logistics,7,0.0547,high
+2026-12-22,sector,manufacturing,all,2,33,accounting,9,0.0703,high
+2026-12-22,sector,manufacturing,all,2,33,engineering,3,0.0234,high
+2026-12-22,sector,manufacturing,all,3,331,finance,8,0.7273,early
+2026-12-22,sector,manufacturing,all,3,331,banking,3,0.2727,early
+2026-12-22,sector,manufacturing,all,3,331,accounting,8,0.7273,early
+2026-12-22,sector,manufacturing,all,4,3313,finance,8,0.7273,early
+2026-12-22,sector,manufacturing,all,4,3313,banking,3,0.2727,early
+2026-12-22,sector,manufacturing,all,4,3313,accounting,8,0.7273,early
+2026-12-22,sector,manufacturing,all,3,332,supply chain management,8,0.0816,medium
+2026-12-22,sector,manufacturing,all,3,332,business administration,26,0.2653,medium
+2026-12-22,sector,manufacturing,all,3,332,procurement,5,0.0510,medium
+2026-12-22,sector,manufacturing,all,3,332,marketing,34,0.3469,medium
+2026-12-22,sector,manufacturing,all,3,332,business,13,0.1327,medium
+2026-12-22,sector,manufacturing,all,3,332,sales,8,0.0816,medium
+2026-12-22,sector,manufacturing,all,3,332,management,6,0.0612,medium
+2026-12-22,sector,manufacturing,all,3,332,economics,4,0.0408,medium
+2026-12-22,sector,manufacturing,all,3,332,logistics,4,0.0408,medium
+2026-12-22,sector,manufacturing,all,3,332,engineering,3,0.0306,medium
+2026-12-22,sector,manufacturing,all,4,3322,marketing,33,0.4231,medium
+2026-12-22,sector,manufacturing,all,4,3322,business,8,0.1026,medium
+2026-12-22,sector,manufacturing,all,4,3322,sales,8,0.1026,medium
+2026-12-22,sector,manufacturing,all,4,3322,business administration,18,0.2308,medium
+2026-12-22,sector,manufacturing,all,4,3322,management,5,0.0641,medium
+2026-12-22,sector,manufacturing,all,4,3323,supply chain management,8,0.4000,early
+2026-12-22,sector,manufacturing,all,4,3323,business administration,8,0.4000,early
+2026-12-22,sector,manufacturing,all,4,3323,procurement,5,0.2500,early
+2026-12-22,sector,manufacturing,all,4,3323,logistics,3,0.1500,early
+2026-12-22,sector,manufacturing,all,4,3323,business,5,0.2500,early
+2026-12-22,sector,manufacturing,all,3,334,business administration,7,0.6364,early
+2026-12-22,sector,manufacturing,all,3,334,management,3,0.2727,early
+2026-12-22,sector,manufacturing,all,2,41,business administration,5,0.4167,early
+2026-12-22,sector,manufacturing,all,2,43,business administration,12,0.4000,early
+2026-12-22,sector,manufacturing,all,2,43,accounting,13,0.4333,early
+2026-12-22,sector,manufacturing,all,2,43,supply chain management,6,0.2000,early
+2026-12-22,sector,manufacturing,all,2,43,finance,8,0.2667,early
+2026-12-22,sector,manufacturing,all,2,43,logistics,5,0.1667,early
+2026-12-22,sector,manufacturing,all,2,43,business,5,0.1667,early
+2026-12-22,sector,manufacturing,all,3,432,business administration,11,0.4783,early
+2026-12-22,sector,manufacturing,all,3,432,accounting,7,0.3043,early
+2026-12-22,sector,manufacturing,all,3,432,supply chain management,6,0.2609,early
+2026-12-22,sector,manufacturing,all,3,432,logistics,5,0.2174,early
+2026-12-22,sector,manufacturing,all,4,4321,business administration,7,0.4667,early
+2026-12-22,sector,manufacturing,all,4,4321,supply chain management,3,0.2000,early
+2026-12-22,sector,manufacturing,all,4,4321,logistics,3,0.2000,early
+2026-12-22,sector,manufacturing,all,4,4321,accounting,5,0.3333,early
+2026-12-22,sector,trade,all,3,411,sales,3,0.2143,early
+2026-12-22,sector,trade,all,3,243,pharmacy,8,0.1067,medium
+2026-12-22,sector,trade,all,3,243,digital media,3,0.0400,medium
+2026-12-22,sector,trade,all,3,243,medicine,4,0.0533,medium
+2026-12-22,sector,trade,all,3,243,digital marketing,5,0.0667,medium
+2026-12-22,sector,trade,all,3,243,media,4,0.0533,medium
+2026-12-22,sector,trade,all,3,243,economics,3,0.0400,medium
+2026-12-22,sector,trade,all,4,2431,business,10,0.1754,medium
+2026-12-22,sector,trade,all,4,2431,marketing,49,0.8596,medium
+2026-12-22,sector,trade,all,4,2431,business administration,29,0.5088,medium
+2026-12-22,sector,trade,all,4,2431,communication,4,0.0702,medium
+2026-12-22,sector,trade,all,4,2431,communications,14,0.2456,medium
+2026-12-22,sector,trade,all,4,2431,digital media,3,0.0526,medium
+2026-12-22,sector,trade,all,4,2431,digital marketing,5,0.0877,medium
+2026-12-22,sector,trade,all,4,2431,media,4,0.0702,medium
+2026-12-22,sector,trade,all,4,2431,economics,3,0.0526,medium
+2026-12-22,sector,trade,all,4,2433,pharmacy,7,0.3889,early
+2026-12-22,sector,trade,all,4,2433,medicine,4,0.2222,early
+2026-12-22,sector,trade,all,2,33,sales,37,0.1263,high
+2026-12-22,sector,trade,all,2,33,marketing,88,0.3003,high
+2026-12-22,sector,trade,all,2,33,business management,10,0.0341,high
+2026-12-22,sector,trade,all,2,33,finance,19,0.0648,high
+2026-12-22,sector,trade,all,2,33,banking,4,0.0137,high
+2026-12-22,sector,trade,all,2,33,business administration,81,0.2765,high
+2026-12-22,sector,trade,all,2,33,business,24,0.0819,high
+2026-12-22,sector,trade,all,2,33,logistics,12,0.0410,high
+2026-12-22,sector,trade,all,2,33,management,16,0.0546,high
+2026-12-22,sector,trade,all,2,33,commerce,3,0.0102,high
+2026-12-22,sector,trade,all,2,33,accounting,18,0.0614,high
+2026-12-22,sector,trade,all,2,33,supply chain management,16,0.0546,high
+2026-12-22,sector,trade,all,2,33,sales and marketing,4,0.0137,high
+2026-12-22,sector,trade,all,2,33,engineering,3,0.0102,high
+2026-12-22,sector,trade,all,3,331,finance,15,0.6818,early
+2026-12-22,sector,trade,all,3,331,banking,4,0.1818,early
+2026-12-22,sector,trade,all,3,331,accounting,15,0.6818,early
+2026-12-22,sector,trade,all,3,331,business administration,4,0.1818,early
+2026-12-22,sector,trade,all,4,3313,accounting,15,0.8333,early
+2026-12-22,sector,trade,all,4,3313,finance,14,0.7778,early
+2026-12-22,sector,trade,all,4,3313,banking,3,0.1667,early
+2026-12-22,sector,trade,all,4,3313,business administration,4,0.2222,early
+2026-12-22,sector,trade,all,3,332,business administration,60,0.2500,high
+2026-12-22,sector,trade,all,3,332,marketing,81,0.3375,high
+2026-12-22,sector,trade,all,3,332,business,21,0.0875,high
+2026-12-22,sector,trade,all,3,332,sales,34,0.1417,high
+2026-12-22,sector,trade,all,3,332,management,7,0.0292,high
+2026-12-22,sector,trade,all,3,332,commerce,3,0.0125,high
+2026-12-22,sector,trade,all,3,332,business management,7,0.0292,high
+2026-12-22,sector,trade,all,3,332,supply chain management,12,0.0500,high
+2026-12-22,sector,trade,all,3,332,logistics,5,0.0208,high
+2026-12-22,sector,trade,all,3,332,sales and marketing,4,0.0167,high
+2026-12-22,sector,trade,all,3,332,engineering,3,0.0125,high
+2026-12-22,sector,trade,all,4,3322,business administration,50,0.2294,high
+2026-12-22,sector,trade,all,4,3322,marketing,79,0.3624,high
+2026-12-22,sector,trade,all,4,3322,business,18,0.0826,high
+2026-12-22,sector,trade,all,4,3322,sales,34,0.1560,high
+2026-12-22,sector,trade,all,4,3322,management,7,0.0321,high
+2026-12-22,sector,trade,all,4,3322,commerce,3,0.0138,high
+2026-12-22,sector,trade,all,4,3322,business management,6,0.0275,high
+2026-12-22,sector,trade,all,4,3322,sales and marketing,4,0.0183,high
+2026-12-22,sector,trade,all,4,3323,business,3,0.1364,early
+2026-12-22,sector,trade,all,4,3323,supply chain management,12,0.5455,early
+2026-12-22,sector,trade,all,4,3323,business administration,10,0.4545,early
+2026-12-22,sector,trade,all,4,3323,logistics,5,0.2273,early
+2026-12-22,sector,trade,all,3,333,sales,3,0.1875,early
+2026-12-22,sector,trade,all,3,333,marketing,4,0.2500,early
+2026-12-22,sector,trade,all,3,333,business administration,6,0.3750,early
+2026-12-22,sector,trade,all,3,333,logistics,6,0.3750,early
+2026-12-22,sector,trade,all,3,333,supply chain management,3,0.1875,early
+2026-12-22,sector,trade,all,3,333,business,3,0.1875,early
+2026-12-22,sector,trade,all,3,334,business administration,11,0.7333,early
+2026-12-22,sector,trade,all,3,334,management,8,0.5333,early
+2026-12-22,sector,trade,all,4,3343,business administration,8,0.7273,early
+2026-12-22,sector,trade,all,4,3343,management,5,0.4545,early
+2026-12-22,sector,trade,all,3,343,architecture,7,0.6364,early
+2026-12-22,sector,trade,all,3,343,interior design,7,0.6364,early
+2026-12-22,sector,trade,all,3,411,business administration,8,0.5714,early
+2026-12-22,sector,trade,all,3,411,marketing,7,0.5000,early
+2026-12-22,sector,trade,all,4,4110,business administration,8,0.5714,early
+2026-12-22,sector,trade,all,4,4110,sales,3,0.2143,early
+2026-12-22,sector,trade,all,4,4110,marketing,7,0.5000,early
+2026-12-22,sector,trade,all,2,42,business administration,8,0.3636,early
+2026-12-22,sector,trade,all,2,42,management,3,0.1364,early
+2026-12-22,sector,trade,all,2,42,accounting,6,0.2727,early
+2026-12-22,sector,trade,all,2,42,finance,6,0.2727,early
+2026-12-22,sector,trade,all,3,422,business administration,4,0.2857,early
+2026-12-22,sector,trade,all,2,43,business,6,0.1304,medium
+2026-12-22,sector,trade,all,2,43,accounting,9,0.1957,medium
+2026-12-22,sector,trade,all,2,43,management,6,0.1304,medium
+2026-12-22,sector,trade,all,2,43,business administration,9,0.1957,medium
+2026-12-22,sector,trade,all,2,43,logistics,11,0.2391,medium
+2026-12-22,sector,trade,all,2,43,supply chain management,8,0.1739,medium
+2026-12-22,sector,trade,all,2,43,finance,6,0.1304,medium
+2026-12-22,sector,trade,all,3,432,business,4,0.1053,early
+2026-12-22,sector,trade,all,3,432,management,6,0.1579,early
+2026-12-22,sector,trade,all,3,432,business administration,8,0.2105,early
+2026-12-22,sector,trade,all,3,432,logistics,11,0.2895,early
+2026-12-22,sector,trade,all,3,432,supply chain management,8,0.2105,early
+2026-12-22,sector,trade,all,3,432,accounting,4,0.1053,early
+2026-12-22,sector,trade,all,4,4321,management,6,0.1875,early
+2026-12-22,sector,trade,all,4,4321,business administration,5,0.1562,early
+2026-12-22,sector,trade,all,4,4321,logistics,7,0.2188,early
+2026-12-22,sector,trade,all,4,4321,supply chain management,4,0.1250,early
+2026-12-22,sector,trade,all,4,4321,accounting,4,0.1250,early
+2026-12-22,sector,trade,all,2,52,business administration,12,0.1600,medium
+2026-12-22,sector,trade,all,2,52,sales,11,0.1467,medium
+2026-12-22,sector,trade,all,2,52,marketing,21,0.2800,medium
+2026-12-22,sector,trade,all,2,52,business,6,0.0800,medium
+2026-12-22,sector,trade,all,2,52,accounting,3,0.0400,medium
+2026-12-22,sector,trade,all,3,522,business administration,9,0.1698,medium
+2026-12-22,sector,trade,all,3,522,sales,9,0.1698,medium
+2026-12-22,sector,trade,all,3,522,marketing,15,0.2830,medium
+2026-12-22,sector,trade,all,3,522,business,4,0.0755,medium
+2026-12-22,sector,trade,all,4,5222,marketing,3,0.2727,early
+2026-12-22,sector,trade,all,4,5223,business administration,6,0.1429,medium
+2026-12-22,sector,trade,all,4,5223,sales,8,0.1905,medium
+2026-12-22,sector,trade,all,4,5223,marketing,12,0.2857,medium
+2026-12-22,sector,trade,all,4,5223,business,3,0.0714,medium
+2026-12-22,sector,trade,all,3,524,marketing,5,0.3333,early
+2026-12-22,sector,trade,all,2,72,automotive engineering,4,0.2857,early
+2026-12-22,sector,trade,all,2,72,mechanical engineering,5,0.3571,early
+2026-12-22,sector,trade,all,3,723,automotive engineering,4,0.2857,early
+2026-12-22,sector,trade,all,3,723,mechanical engineering,5,0.3571,early
+2026-12-22,sector,trade,all,2,12,business administration,63,0.5431,high
+2026-12-22,sector,trade,all,2,12,sales,17,0.1466,high
+2026-12-22,sector,trade,all,2,12,marketing,63,0.5431,high
+2026-12-22,sector,trade,all,2,12,electrical engineering,4,0.0345,high
+2026-12-22,sector,trade,all,2,12,business,15,0.1293,high
+2026-12-22,sector,trade,all,2,12,engineering,5,0.0431,high
+2026-12-22,sector,trade,all,2,12,business management,4,0.0345,high
+2026-12-22,sector,trade,all,2,12,management,9,0.0776,high
+2026-12-22,sector,trade,all,2,12,accounting,7,0.0603,high
+2026-12-22,sector,trade,all,2,12,finance,10,0.0862,high
+2026-12-22,sector,trade,all,2,12,communications,5,0.0431,high
+2026-12-22,sector,trade,all,2,12,economics,4,0.0345,high
+2026-12-22,sector,trade,all,2,12,human resources,5,0.0431,high
+2026-12-22,sector,trade,all,2,12,sales management,4,0.0345,high
+2026-12-22,sector,trade,all,3,121,accounting,7,0.3500,early
+2026-12-22,sector,trade,all,3,121,finance,9,0.4500,early
+2026-12-22,sector,trade,all,3,121,business administration,8,0.4000,early
+2026-12-22,sector,trade,all,3,121,human resources,5,0.2500,early
+2026-12-22,sector,trade,all,4,1221,business administration,55,0.5789,medium
+2026-12-22,sector,trade,all,4,1221,sales,17,0.1789,medium
+2026-12-22,sector,trade,all,4,1221,marketing,63,0.6632,medium
+2026-12-22,sector,trade,all,4,1221,business,13,0.1368,medium
+2026-12-22,sector,trade,all,4,1221,engineering,4,0.0421,medium
+2026-12-22,sector,trade,all,4,1221,management,7,0.0737,medium
+2026-12-22,sector,trade,all,4,1221,communications,5,0.0526,medium
+2026-12-22,sector,trade,all,4,1221,sales management,4,0.0421,medium
+2026-12-22,sector,trade,all,4,1221,business management,3,0.0316,medium
+2026-12-22,sector,trade,all,4,1221,economics,3,0.0316,medium
+2026-12-22,sector,trade,all,3,132,supply chain management,10,0.3571,early
+2026-12-22,sector,trade,all,3,132,business administration,9,0.3214,early
+2026-12-22,sector,trade,all,3,132,logistics,8,0.2857,early
+2026-12-22,sector,trade,all,4,1324,supply chain management,10,0.4762,early
+2026-12-22,sector,trade,all,4,1324,business administration,9,0.4286,early
+2026-12-22,sector,trade,all,4,1324,logistics,8,0.3810,early
+2026-12-22,sector,trade,all,2,14,business administration,19,0.5758,early
+2026-12-22,sector,trade,all,2,14,management,10,0.3030,early
+2026-12-22,sector,trade,all,2,14,retail management,3,0.0909,early
+2026-12-22,sector,trade,all,2,14,marketing,9,0.2727,early
+2026-12-22,sector,trade,all,3,142,business administration,13,0.5909,early
+2026-12-22,sector,trade,all,3,142,management,10,0.4545,early
+2026-12-22,sector,trade,all,3,142,retail management,3,0.1364,early
+2026-12-22,sector,trade,all,3,142,marketing,9,0.4091,early
+2026-12-22,sector,trade,all,4,1420,business administration,13,0.5909,early
+2026-12-22,sector,trade,all,4,1420,management,10,0.4545,early
+2026-12-22,sector,trade,all,4,1420,retail management,3,0.1364,early
+2026-12-22,sector,trade,all,4,1420,marketing,9,0.4091,early
+2026-12-22,sector,trade,all,4,1439,business administration,5,0.5000,early
+2026-12-22,sector,trade,all,3,214,civil engineering,3,0.2727,early
+2026-12-22,sector,trade,all,3,216,design,6,0.2609,early
+2026-12-22,sector,trade,all,3,216,marketing,5,0.2174,early
+2026-12-22,sector,trade,all,3,216,graphic design,10,0.4348,early
+2026-12-22,sector,trade,all,3,216,multimedia,3,0.1304,early
+2026-12-22,sector,trade,all,3,216,information technology,3,0.1304,early
+2026-12-22,sector,trade,all,4,2166,design,6,0.3000,early
+2026-12-22,sector,trade,all,4,2166,marketing,4,0.2000,early
+2026-12-22,sector,trade,all,4,2166,graphic design,9,0.4500,early
+2026-12-22,sector,trade,all,4,2166,multimedia,3,0.1500,early
+2026-12-22,sector,trade,all,4,2166,information technology,3,0.1500,early
+2026-12-22,sector,trade,all,2,24,taxation,6,0.0429,high
+2026-12-22,sector,trade,all,2,24,accounting,35,0.2500,high
+2026-12-22,sector,trade,all,2,24,law,3,0.0214,high
+2026-12-22,sector,trade,all,2,24,economics,6,0.0429,high
+2026-12-22,sector,trade,all,2,24,business,11,0.0786,high
+2026-12-22,sector,trade,all,2,24,information technology,3,0.0214,high
+2026-12-22,sector,trade,all,2,24,marketing,55,0.3929,high
+2026-12-22,sector,trade,all,2,24,business administration,53,0.3786,high
+2026-12-22,sector,trade,all,2,24,human resources,8,0.0571,high
+2026-12-22,sector,trade,all,2,24,finance,31,0.2214,high
+2026-12-22,sector,trade,all,2,24,sales,4,0.0286,high
+2026-12-22,sector,trade,all,2,24,communication,4,0.0286,high
+2026-12-22,sector,trade,all,2,24,communications,14,0.1000,high
+2026-12-22,sector,trade,all,2,24,pharmacy,8,0.0571,high
+2026-12-22,sector,trade,all,2,24,digital media,3,0.0214,high
+2026-12-22,sector,trade,all,2,24,education,5,0.0357,high
+2026-12-22,sector,trade,all,2,24,human resource management,7,0.0500,high
+2026-12-22,sector,trade,all,2,24,project management,3,0.0214,high
+2026-12-22,sector,trade,all,2,24,medicine,4,0.0286,high
+2026-12-22,sector,trade,all,2,24,digital marketing,5,0.0357,high
+2026-12-22,sector,trade,all,2,24,media,4,0.0286,high
+2026-12-22,sector,trade,all,2,24,management,3,0.0214,high
+2026-12-22,sector,trade,all,4,2411,taxation,6,0.1667,early
+2026-12-22,sector,trade,all,4,2411,accounting,34,0.9444,early
+2026-12-22,sector,trade,all,4,2411,finance,27,0.7500,early
+2026-12-22,sector,trade,all,3,242,business administration,20,0.7407,early
+2026-12-22,sector,trade,all,3,242,human resources,8,0.2963,early
+2026-12-22,sector,trade,all,3,242,education,5,0.1852,early
+2026-12-22,sector,trade,all,3,242,human resource management,7,0.2593,early
+2026-12-22,sector,trade,all,3,242,project management,3,0.1111,early
+2026-12-22,sector,trade,all,4,2423,business administration,10,0.6667,early
+2026-12-22,sector,trade,all,4,2423,human resources,6,0.4000,early
+2026-12-22,sector,trade,all,4,2423,human resource management,5,0.3333,early
+2026-12-22,sector,trade,all,3,243,business,10,0.1333,medium
+2026-12-22,sector,trade,all,3,243,marketing,51,0.6800,medium
+2026-12-22,sector,trade,all,3,243,sales,4,0.0533,medium
+2026-12-22,sector,trade,all,3,243,business administration,31,0.4133,medium
+2026-12-22,sector,trade,all,3,243,communication,4,0.0533,medium
+2026-12-22,sector,trade,all,3,243,communications,14,0.1867,medium
+2026-12-22,sector,transport,all,3,122,marketing,17,0.8500,early
+2026-12-22,sector,transport,all,2,33,accounting,8,0.0988,medium
+2026-12-22,sector,transport,all,2,33,sales,6,0.0741,medium
+2026-12-22,sector,transport,all,2,33,supply chain management,5,0.0617,medium
+2026-12-22,sector,transport,all,2,33,business,9,0.1111,medium
+2026-12-22,sector,transport,all,2,33,management,7,0.0864,medium
+2026-12-22,sector,transport,all,2,33,marketing,20,0.2469,medium
+2026-12-22,sector,transport,all,2,33,logistics,15,0.1852,medium
+2026-12-22,sector,transport,all,2,33,business administration,28,0.3457,medium
+2026-12-22,sector,transport,all,4,2431,communications,4,0.4000,early
+2026-12-22,sector,transport,all,4,2431,marketing,9,0.9000,early
+2026-12-22,sector,transport,all,4,2411,finance,12,1.0000,early
+2026-12-22,sector,transport,all,4,2411,accounting,12,1.0000,early
+2026-12-22,sector,transport,all,3,122,business,8,0.4000,early
+2026-12-22,sector,transport,all,3,122,logistics,6,0.3000,early
+2026-12-22,sector,transport,all,3,122,sales,3,0.1500,early
+2026-12-22,sector,transport,all,4,1221,communications,3,0.1500,early
+2026-12-22,sector,transport,all,4,1221,business administration,11,0.5500,early
+2026-12-22,sector,transport,all,4,1221,marketing,17,0.8500,early
+2026-12-22,sector,transport,all,4,1221,business,8,0.4000,early
+2026-12-22,sector,transport,all,4,1221,logistics,6,0.3000,early
+2026-12-22,sector,transport,all,4,1221,sales,3,0.1500,early
+2026-12-22,sector,transport,all,2,13,supply chain management,7,0.4118,early
+2026-12-22,sector,transport,all,2,13,business administration,4,0.2353,early
+2026-12-22,sector,transport,all,2,13,logistics,7,0.4118,early
+2026-12-22,sector,transport,all,2,13,computer science,3,0.1765,early
+2026-12-22,sector,transport,all,3,132,supply chain management,7,0.5000,early
+2026-12-22,sector,transport,all,3,132,business administration,4,0.2857,early
+2026-12-22,sector,transport,all,3,132,logistics,7,0.5000,early
+2026-12-22,sector,transport,all,2,24,communications,5,0.1562,early
+2026-12-22,sector,transport,all,4,1324,supply chain management,7,0.5000,early
+2026-12-22,sector,transport,all,4,1324,business administration,4,0.2857,early
+2026-12-22,sector,transport,all,4,1324,logistics,7,0.5000,early
+2026-12-22,sector,transport,all,2,24,business,3,0.0938,early
+2026-12-22,sector,transport,all,2,24,marketing,11,0.3438,early
+2026-12-22,sector,transport,all,2,24,finance,14,0.4375,early
+2026-12-22,sector,transport,all,2,24,business administration,8,0.2500,early
+2026-12-22,sector,transport,all,2,24,accounting,12,0.3750,early
+2026-12-22,sector,transport,all,2,12,communications,3,0.0857,early
+2026-12-22,sector,transport,all,2,12,business administration,17,0.4857,early
+2026-12-22,sector,transport,all,2,12,marketing,18,0.5143,early
+2026-12-22,sector,transport,all,2,12,accounting,7,0.2000,early
+2026-12-22,sector,transport,all,2,12,finance,6,0.1714,early
+2026-12-22,sector,transport,all,2,12,business,9,0.2571,early
+2026-12-22,sector,transport,all,2,12,logistics,7,0.2000,early
+2026-12-22,sector,transport,all,2,12,sales,3,0.0857,early
+2026-12-22,sector,transport,all,3,121,accounting,7,0.4667,early
+2026-12-22,sector,transport,all,3,121,finance,6,0.4000,early
+2026-12-22,sector,transport,all,3,121,business administration,6,0.4000,early
+2026-12-22,sector,transport,all,3,122,communications,3,0.1500,early
+2026-12-22,sector,transport,all,3,122,business administration,11,0.5500,early
+2026-12-22,sector,transport,all,4,4323,logistics,4,0.2500,early
+2026-12-22,sector,transport,all,3,432,logistics,4,0.2105,early
+2026-12-22,sector,transport,all,2,43,logistics,4,0.1818,early
+2026-12-22,sector,transport,all,2,43,finance,3,0.1364,early
+2026-12-22,sector,transport,all,2,43,accounting,3,0.1364,early
+2026-12-22,sector,transport,all,4,3331,logistics,6,0.2727,early
+2026-12-22,sector,transport,all,4,3331,business administration,8,0.3636,early
+2026-12-22,sector,transport,all,4,3322,business,6,0.1622,early
+2026-12-22,sector,transport,all,4,3322,sales,6,0.1622,early
+2026-12-22,sector,transport,all,4,3322,marketing,16,0.4324,early
+2026-12-22,sector,transport,all,4,3322,logistics,8,0.2162,early
+2026-12-22,sector,transport,all,4,3322,business administration,13,0.3514,early
+2026-12-22,sector,transport,all,3,332,management,4,0.0889,medium
+2026-12-22,sector,transport,all,3,332,sales,6,0.1333,medium
+2026-12-22,sector,transport,all,3,332,business,9,0.2000,medium
+2026-12-22,sector,transport,all,3,332,marketing,18,0.4000,medium
+2026-12-22,sector,transport,all,3,332,logistics,9,0.2000,medium
+2026-12-22,sector,transport,all,3,332,business administration,14,0.3111,medium
+2026-12-22,sector,transport,all,2,33,international trade,3,0.0370,medium
+2026-12-22,sector,transport,all,2,33,finance,7,0.0864,medium
+2026-12-22,sector_x_size,business_services,small,4,2411,accounting,10,1.0000,early
+2026-12-22,sector_x_size,business_services,small,2,24,business,3,0.2000,early
+2026-12-22,sector_x_size,business_services,small,2,24,marketing,5,0.3333,early
+2026-12-22,sector_x_size,business_services,small,2,24,finance,10,0.6667,early
+2026-12-22,sector_x_size,business_services,small,2,24,accounting,10,0.6667,early
+2026-12-22,sector_x_size,business_services,small,3,241,finance,10,1.0000,early
+2026-12-22,sector_x_size,business_services,small,3,241,accounting,10,1.0000,early
+2026-12-22,sector_x_size,business_services,small,4,2411,finance,10,1.0000,early
+2026-12-22,sector_x_size,construction_real_estate,large,3,122,communications,3,0.1429,early
+2026-12-22,sector_x_size,construction_real_estate,large,2,33,business administration,19,0.4634,early
+2026-12-22,sector_x_size,construction_real_estate,large,2,24,marketing,6,0.2727,early
+2026-12-22,sector_x_size,construction_real_estate,large,2,24,communications,5,0.2273,early
+2026-12-22,sector_x_size,construction_real_estate,large,2,24,finance,7,0.3182,early
+2026-12-22,sector_x_size,construction_real_estate,large,2,24,accounting,7,0.3182,early
+2026-12-22,sector_x_size,construction_real_estate,large,4,1221,communications,3,0.1429,early
+2026-12-22,sector_x_size,construction_real_estate,large,4,1221,sales,4,0.1905,early
+2026-12-22,sector_x_size,construction_real_estate,large,4,1221,marketing,21,1.0000,early
+2026-12-22,sector_x_size,construction_real_estate,large,4,1221,business administration,11,0.5238,early
+2026-12-22,sector_x_size,construction_real_estate,large,3,122,sales,4,0.1905,early
+2026-12-22,sector_x_size,construction_real_estate,large,3,122,marketing,21,1.0000,early
+2026-12-22,sector_x_size,construction_real_estate,large,3,122,business administration,11,0.5238,early
+2026-12-22,sector_x_size,construction_real_estate,small,2,24,business administration,3,0.2727,early
+2026-12-22,sector_x_size,construction_real_estate,medium,2,33,accounting,4,0.2105,early
+2026-12-22,sector_x_size,construction_real_estate,medium,2,33,business administration,5,0.2632,early
+2026-12-22,sector_x_size,construction_real_estate,medium,2,33,marketing,5,0.2632,early
+2026-12-22,sector_x_size,construction_real_estate,large,3,333,business,3,0.1579,early
+2026-12-22,sector_x_size,construction_real_estate,large,3,333,hospitality,3,0.1579,early
+2026-12-22,sector_x_size,construction_real_estate,large,3,333,marketing,5,0.2632,early
+2026-12-22,sector_x_size,construction_real_estate,large,3,333,business administration,10,0.5263,early
+2026-12-22,sector_x_size,construction_real_estate,large,2,33,banking,3,0.0732,early
+2026-12-22,sector_x_size,construction_real_estate,large,2,33,engineering,3,0.0732,early
+2026-12-22,sector_x_size,construction_real_estate,large,2,33,supply chain management,3,0.0732,early
+2026-12-22,sector_x_size,construction_real_estate,large,2,33,business,5,0.1220,early
+2026-12-22,sector_x_size,construction_real_estate,large,2,33,hospitality,3,0.0732,early
+2026-12-22,sector_x_size,construction_real_estate,large,2,33,finance,9,0.2195,early
+2026-12-22,sector_x_size,construction_real_estate,large,2,33,accounting,9,0.2195,early
+2026-12-22,sector_x_size,construction_real_estate,large,2,33,marketing,8,0.1951,early
+2026-12-22,sector_x_size,construction_real_estate,large,2,33,management,4,0.0976,early
+2026-12-22,sector_x_size,education,large,2,13,business administration,3,0.1667,early
+2026-12-22,sector_x_size,education,large,2,13,education,14,0.7778,early
+2026-12-22,sector_x_size,education,large,3,134,education,14,1.0000,early
+2026-12-22,sector_x_size,education,large,4,1345,education,14,1.0000,early
+2026-12-22,sector_x_size,education,large,2,23,education,18,0.3913,early
+2026-12-22,sector_x_size,education,large,2,23,physical education,3,0.0652,early
+2026-12-22,sector_x_size,education,large,3,235,education,6,0.3529,early
+2026-12-22,sector_x_size,education,small,2,23,early childhood education,3,0.1765,early
+2026-12-22,sector_x_size,education,small,2,23,science,3,0.1765,early
+2026-12-22,sector_x_size,education,small,2,23,education,7,0.4118,early
+2026-12-22,sector_x_size,education,small,2,23,mathematics,5,0.2941,early
+2026-12-22,sector_x_size,education,small,2,23,english,3,0.1765,early
+2026-12-22,sector_x_size,finance,medium,2,33,finance,4,0.4000,early
+2026-12-22,sector_x_size,finance,large,3,241,accounting,16,0.3404,medium
+2026-12-22,sector_x_size,finance,large,3,241,finance,24,0.5106,medium
+2026-12-22,sector_x_size,finance,large,3,241,computer science,3,0.0638,medium
+2026-12-22,sector_x_size,finance,large,3,241,banking,16,0.3404,medium
+2026-12-22,sector_x_size,finance,large,3,241,business administration,4,0.0851,medium
+2026-12-22,sector_x_size,finance,large,3,241,marketing,5,0.1064,medium
+2026-12-22,sector_x_size,finance,large,3,241,economics,5,0.1064,medium
+2026-12-22,sector_x_size,finance,large,3,241,business,5,0.1064,medium
+2026-12-22,sector_x_size,finance,large,3,241,management,4,0.0851,medium
+2026-12-22,sector_x_size,finance,large,4,2411,accounting,10,0.7692,early
+2026-12-22,sector_x_size,finance,large,4,2411,finance,11,0.8462,early
+2026-12-22,sector_x_size,finance,large,4,2411,computer science,3,0.2308,early
+2026-12-22,sector_x_size,finance,large,4,2411,banking,5,0.3846,early
+2026-12-22,sector_x_size,finance,large,4,2412,finance,6,0.2727,early
+2026-12-22,sector_x_size,finance,large,4,2412,banking,7,0.3182,early
+2026-12-22,sector_x_size,finance,large,4,2412,marketing,5,0.2273,early
+2026-12-22,sector_x_size,finance,large,4,2412,business,3,0.1364,early
+2026-12-22,sector_x_size,finance,large,4,2412,management,3,0.1364,early
+2026-12-22,sector_x_size,finance,large,3,242,business administration,13,0.5909,early
+2026-12-22,sector_x_size,finance,large,3,242,finance,13,0.5909,early
+2026-12-22,sector_x_size,finance,large,3,242,information technology,5,0.2273,early
+2026-12-22,sector_x_size,finance,large,3,242,banking,9,0.4091,early
+2026-12-22,sector_x_size,finance,large,3,242,business,4,0.1818,early
+2026-12-22,sector_x_size,finance,large,3,242,economics,5,0.2273,early
+2026-12-22,sector_x_size,finance,large,3,242,law,4,0.1818,early
+2026-12-22,sector_x_size,finance,large,3,242,human resource management,4,0.1818,early
+2026-12-22,sector_x_size,finance,large,4,2421,business administration,7,0.7000,early
+2026-12-22,sector_x_size,finance,large,4,2421,finance,8,0.8000,early
+2026-12-22,sector_x_size,finance,large,4,2421,information technology,5,0.5000,early
+2026-12-22,sector_x_size,finance,large,4,2421,banking,6,0.6000,early
+2026-12-22,sector_x_size,finance,large,4,2421,economics,3,0.3000,early
+2026-12-22,sector_x_size,finance,large,3,243,communications,5,0.3333,early
+2026-12-22,sector_x_size,finance,large,3,243,marketing,9,0.6000,early
+2026-12-22,sector_x_size,finance,large,3,243,business administration,6,0.4000,early
+2026-12-22,sector_x_size,finance,large,4,2431,business administration,6,0.5000,early
+2026-12-22,sector_x_size,finance,large,4,2431,marketing,7,0.5833,early
+2026-12-22,sector_x_size,finance,large,2,25,computer science,34,0.6296,medium
+2026-12-22,sector_x_size,finance,large,2,25,management information systems,7,0.1296,medium
+2026-12-22,sector_x_size,finance,large,2,25,information technology,37,0.6852,medium
+2026-12-22,sector_x_size,finance,large,2,25,information systems,5,0.0926,medium
+2026-12-22,sector_x_size,finance,large,2,25,cybersecurity,6,0.1111,medium
+2026-12-22,sector_x_size,finance,large,3,251,computer science,16,0.6154,early
+2026-12-22,sector_x_size,finance,large,3,251,management information systems,6,0.2308,early
+2026-12-22,sector_x_size,finance,large,3,251,information technology,18,0.6923,early
+2026-12-22,sector_x_size,finance,large,4,2512,computer science,4,0.4000,early
+2026-12-22,sector_x_size,finance,large,4,2512,information technology,8,0.8000,early
+2026-12-22,sector_x_size,finance,large,4,2529,computer science,8,0.5714,early
+2026-12-22,sector_x_size,finance,large,4,2529,information technology,10,0.7143,early
+2026-12-22,sector_x_size,finance,large,4,2529,cybersecurity,6,0.4286,early
+2026-12-22,sector_x_size,finance,large,2,33,business administration,23,0.1544,medium
+2026-12-22,sector_x_size,finance,large,2,33,finance,88,0.5906,medium
+2026-12-22,sector_x_size,finance,large,2,33,business management,21,0.1409,medium
+2026-12-22,sector_x_size,finance,large,2,33,accounting,18,0.1208,medium
+2026-12-22,sector_x_size,finance,large,2,33,marketing,20,0.1342,medium
+2026-12-22,sector_x_size,finance,large,2,33,banking,72,0.4832,medium
+2026-12-22,sector_x_size,finance,large,2,33,business,13,0.0872,medium
+2026-12-22,sector_x_size,finance,large,2,33,management,19,0.1275,medium
+2026-12-22,sector_x_size,finance,large,2,33,economics,18,0.1208,medium
+2026-12-22,sector_x_size,finance,large,3,331,accounting,15,0.1485,medium
+2026-12-22,sector_x_size,finance,large,3,331,finance,62,0.6139,medium
+2026-12-22,sector_x_size,finance,large,3,331,banking,52,0.5149,medium
+2026-12-22,sector_x_size,finance,large,3,331,business,7,0.0693,medium
+2026-12-22,sector_x_size,finance,large,3,331,management,11,0.1089,medium
+2026-12-22,sector_x_size,finance,large,3,331,business administration,14,0.1386,medium
+2026-12-22,sector_x_size,finance,large,3,331,economics,12,0.1188,medium
+2026-12-22,sector_x_size,finance,large,3,331,business management,16,0.1584,medium
+2026-12-22,sector_x_size,finance,large,4,3322,business administration,8,0.2051,early
+2026-12-22,sector_x_size,finance,large,4,3322,finance,20,0.5128,early
+2026-12-22,sector_x_size,finance,large,4,3322,business management,5,0.1282,early
+2026-12-22,sector_x_size,finance,large,4,3322,marketing,10,0.2564,early
+2026-12-22,sector_x_size,finance,large,4,3322,banking,19,0.4872,early
+2026-12-22,sector_x_size,finance,large,4,3322,economics,5,0.1282,early
+2026-12-22,sector_x_size,finance,large,2,42,economics,3,0.1071,early
+2026-12-22,sector_x_size,finance,large,2,42,banking,13,0.4643,early
+2026-12-22,sector_x_size,finance,large,2,42,business administration,5,0.1786,early
+2026-12-22,sector_x_size,finance,large,2,42,finance,14,0.5000,early
+2026-12-22,sector_x_size,finance,large,2,42,accounting,4,0.1429,early
+2026-12-22,sector_x_size,finance,large,4,4211,accounting,3,0.3000,early
+2026-12-22,sector_x_size,finance,large,4,4211,finance,6,0.6000,early
+2026-12-22,sector_x_size,finance,large,4,4211,banking,5,0.5000,early
+2026-12-22,sector_x_size,finance,medium,2,33,business administration,5,0.5000,early
+2026-12-22,sector_x_size,finance,small,2,33,business administration,6,0.3333,early
+2026-12-22,sector_x_size,finance,large,2,12,business administration,10,0.5263,early
+2026-12-22,sector_x_size,finance,large,2,12,finance,14,0.7368,early
+2026-12-22,sector_x_size,finance,large,2,12,banking,8,0.4211,early
+2026-12-22,sector_x_size,finance,large,2,12,economics,5,0.2632,early
+2026-12-22,sector_x_size,finance,large,2,12,marketing,6,0.3158,early
+2026-12-22,sector_x_size,finance,large,3,121,business administration,6,0.6000,early
+2026-12-22,sector_x_size,finance,large,3,121,finance,6,0.6000,early
+2026-12-22,sector_x_size,finance,large,3,121,banking,4,0.4000,early
+2026-12-22,sector_x_size,finance,large,3,121,economics,4,0.4000,early
+2026-12-22,sector_x_size,finance,large,2,13,finance,14,0.4516,early
+2026-12-22,sector_x_size,finance,large,2,13,banking,13,0.4194,early
+2026-12-22,sector_x_size,finance,large,2,13,accounting,7,0.2258,early
+2026-12-22,sector_x_size,finance,large,2,13,finance and banking,5,0.1613,early
+2026-12-22,sector_x_size,finance,large,2,13,information technology,4,0.1290,early
+2026-12-22,sector_x_size,finance,large,2,13,business administration,9,0.2903,early
+2026-12-22,sector_x_size,finance,large,2,13,economics,3,0.0968,early
+2026-12-22,sector_x_size,finance,large,2,13,marketing,3,0.0968,early
+2026-12-22,sector_x_size,finance,large,2,13,management,8,0.2581,early
+2026-12-22,sector_x_size,finance,large,2,13,computer science,5,0.1613,early
+2026-12-22,sector_x_size,finance,large,3,134,finance,13,0.5200,early
+2026-12-22,sector_x_size,finance,large,3,134,banking,12,0.4800,early
+2026-12-22,sector_x_size,finance,large,3,134,accounting,6,0.2400,early
+2026-12-22,sector_x_size,finance,large,3,134,finance and banking,5,0.2000,early
+2026-12-22,sector_x_size,finance,large,3,134,business administration,8,0.3200,early
+2026-12-22,sector_x_size,finance,large,3,134,economics,3,0.1200,early
+2026-12-22,sector_x_size,finance,large,3,134,marketing,3,0.1200,early
+2026-12-22,sector_x_size,finance,large,3,134,management,8,0.3200,early
+2026-12-22,sector_x_size,finance,large,4,1346,finance,13,0.5200,early
+2026-12-22,sector_x_size,finance,large,4,1346,banking,12,0.4800,early
+2026-12-22,sector_x_size,finance,large,4,1346,accounting,6,0.2400,early
+2026-12-22,sector_x_size,finance,large,4,1346,finance and banking,5,0.2000,early
+2026-12-22,sector_x_size,finance,large,4,1346,business administration,8,0.3200,early
+2026-12-22,sector_x_size,finance,large,4,1346,economics,3,0.1200,early
+2026-12-22,sector_x_size,finance,large,4,1346,marketing,3,0.1200,early
+2026-12-22,sector_x_size,finance,large,4,1346,management,8,0.3200,early
+2026-12-22,sector_x_size,finance,large,2,24,business administration,23,0.2738,medium
+2026-12-22,sector_x_size,finance,large,2,24,finance,39,0.4643,medium
+2026-12-22,sector_x_size,finance,large,2,24,information technology,6,0.0714,medium
+2026-12-22,sector_x_size,finance,large,2,24,banking,27,0.3214,medium
+2026-12-22,sector_x_size,finance,large,2,24,accounting,17,0.2024,medium
+2026-12-22,sector_x_size,finance,large,2,24,computer science,4,0.0476,medium
+2026-12-22,sector_x_size,finance,large,2,24,business,11,0.1310,medium
+2026-12-22,sector_x_size,finance,large,2,24,economics,11,0.1310,medium
+2026-12-22,sector_x_size,finance,large,2,24,banking and finance,3,0.0357,medium
+2026-12-22,sector_x_size,finance,large,2,24,marketing,15,0.1786,medium
+2026-12-22,sector_x_size,finance,large,2,24,communications,5,0.0595,medium
+2026-12-22,sector_x_size,finance,large,2,24,law,4,0.0476,medium
+2026-12-22,sector_x_size,finance,large,2,24,management,6,0.0714,medium
+2026-12-22,sector_x_size,finance,large,2,24,human resource management,4,0.0476,medium
+2026-12-22,sector_x_size,hospitality,large,2,12,business administration,8,0.5000,early
+2026-12-22,sector_x_size,hospitality,large,2,12,marketing,4,0.2500,early
+2026-12-22,sector_x_size,hospitality,large,2,12,finance,5,0.3125,early
+2026-12-22,sector_x_size,ict_media,large,3,122,business administration,7,0.7000,early
+2026-12-22,sector_x_size,ict_media,large,3,122,marketing,6,0.6000,early
+2026-12-22,sector_x_size,ict_media,large,4,1221,business administration,7,0.7000,early
+2026-12-22,sector_x_size,ict_media,large,4,1221,marketing,6,0.6000,early
+2026-12-22,sector_x_size,ict_media,large,2,24,information technology,8,0.2222,early
+2026-12-22,sector_x_size,ict_media,large,2,24,computer science,9,0.2500,early
+2026-12-22,sector_x_size,ict_media,large,2,24,telecommunications,9,0.2500,early
+2026-12-22,sector_x_size,ict_media,large,2,24,business administration,9,0.2500,early
+2026-12-22,sector_x_size,ict_media,large,2,24,marketing,12,0.3333,early
+2026-12-22,sector_x_size,ict_media,large,3,243,information technology,7,0.2500,early
+2026-12-22,sector_x_size,ict_media,large,3,243,computer science,8,0.2857,early
+2026-12-22,sector_x_size,ict_media,large,3,243,telecommunications,8,0.2857,early
+2026-12-22,sector_x_size,ict_media,large,3,243,business administration,5,0.1786,early
+2026-12-22,sector_x_size,ict_media,large,3,243,marketing,12,0.4286,early
+2026-12-22,sector_x_size,ict_media,large,3,332,business administration,13,0.5417,early
+2026-12-22,sector_x_size,ict_media,large,3,332,business,4,0.1667,early
+2026-12-22,sector_x_size,ict_media,large,3,332,marketing,7,0.2917,early
+2026-12-22,sector_x_size,manufacturing,large,2,12,business administration,12,0.5217,early
+2026-12-22,sector_x_size,manufacturing,large,2,12,marketing,8,0.3478,early
+2026-12-22,sector_x_size,manufacturing,large,2,12,accounting,4,0.1739,early
+2026-12-22,sector_x_size,manufacturing,large,2,12,finance,4,0.1739,early
+2026-12-22,sector_x_size,manufacturing,large,4,1221,marketing,7,0.4667,early
+2026-12-22,sector_x_size,manufacturing,large,4,1221,business administration,8,0.5333,early
+2026-12-22,sector_x_size,manufacturing,large,2,21,electrical engineering,4,0.2667,early
+2026-12-22,sector_x_size,manufacturing,large,2,21,graphic design,3,0.2000,early
+2026-12-22,sector_x_size,manufacturing,large,2,24,marketing,9,0.3462,early
+2026-12-22,sector_x_size,manufacturing,large,2,24,business,3,0.1154,early
+2026-12-22,sector_x_size,manufacturing,large,2,24,finance,6,0.2308,early
+2026-12-22,sector_x_size,manufacturing,large,2,24,accounting,6,0.2308,early
+2026-12-22,sector_x_size,manufacturing,large,2,24,business administration,8,0.3077,early
+2026-12-22,sector_x_size,manufacturing,large,2,24,human resources,4,0.1538,early
+2026-12-22,sector_x_size,manufacturing,large,3,243,marketing,9,0.7500,early
+2026-12-22,sector_x_size,manufacturing,large,3,243,business,3,0.2500,early
+2026-12-22,sector_x_size,manufacturing,large,3,243,business administration,3,0.2500,early
+2026-12-22,sector_x_size,manufacturing,large,4,2431,marketing,9,0.7500,early
+2026-12-22,sector_x_size,manufacturing,large,4,2431,business,3,0.2500,early
+2026-12-22,sector_x_size,manufacturing,large,4,2431,business administration,3,0.2500,early
+2026-12-22,sector_x_size,manufacturing,large,2,31,chemistry,3,0.1667,early
+2026-12-22,sector_x_size,manufacturing,large,2,33,business administration,12,0.1765,medium
+2026-12-22,sector_x_size,manufacturing,large,2,33,supply chain management,5,0.0735,medium
+2026-12-22,sector_x_size,manufacturing,large,2,33,procurement,4,0.0588,medium
+2026-12-22,sector_x_size,manufacturing,large,2,33,finance,5,0.0735,medium
+2026-12-22,sector_x_size,manufacturing,large,2,33,marketing,23,0.3382,medium
+2026-12-22,sector_x_size,manufacturing,large,2,33,management,5,0.0735,medium
+2026-12-22,sector_x_size,manufacturing,large,2,33,business,8,0.1176,medium
+2026-12-22,sector_x_size,manufacturing,large,2,33,logistics,3,0.0441,medium
+2026-12-22,sector_x_size,manufacturing,large,2,33,accounting,5,0.0735,medium
+2026-12-22,sector_x_size,manufacturing,large,3,332,supply chain management,4,0.0741,medium
+2026-12-22,sector_x_size,manufacturing,large,3,332,business administration,8,0.1481,medium
+2026-12-22,sector_x_size,manufacturing,large,3,332,procurement,4,0.0741,medium
+2026-12-22,sector_x_size,manufacturing,large,3,332,marketing,20,0.3704,medium
+2026-12-22,sector_x_size,manufacturing,large,3,332,business,8,0.1481,medium
+2026-12-22,sector_x_size,manufacturing,large,4,3322,marketing,19,0.4419,early
+2026-12-22,sector_x_size,manufacturing,large,4,3322,business administration,3,0.0698,early
+2026-12-22,sector_x_size,manufacturing,large,4,3323,supply chain management,4,0.3636,early
+2026-12-22,sector_x_size,manufacturing,large,4,3323,business administration,5,0.4545,early
+2026-12-22,sector_x_size,manufacturing,large,4,3323,procurement,4,0.3636,early
+2026-12-22,sector_x_size,manufacturing,large,2,43,business administration,4,0.3333,early
+2026-12-22,sector_x_size,manufacturing,large,2,43,accounting,4,0.3333,early
+2026-12-22,sector_x_size,manufacturing,large,2,43,finance,4,0.3333,early
+2026-12-22,sector_x_size,manufacturing,large,2,43,business,4,0.3333,early
+2026-12-22,sector_x_size,manufacturing,medium,2,12,business administration,8,0.4211,early
+2026-12-22,sector_x_size,manufacturing,medium,2,12,marketing,8,0.4211,early
+2026-12-22,sector_x_size,manufacturing,medium,4,1221,business administration,8,0.6154,early
+2026-12-22,sector_x_size,manufacturing,medium,4,1221,marketing,8,0.6154,early
+2026-12-22,sector_x_size,manufacturing,medium,3,243,marketing,10,0.9091,early
+2026-12-22,sector_x_size,manufacturing,medium,3,243,business administration,5,0.4545,early
+2026-12-22,sector_x_size,manufacturing,medium,3,243,communications,4,0.3636,early
+2026-12-22,sector_x_size,manufacturing,medium,2,33,business administration,10,0.6667,early
+2026-12-22,sector_x_size,manufacturing,medium,2,33,marketing,4,0.2667,early
+2026-12-22,sector_x_size,manufacturing,medium,3,332,business administration,9,0.9000,early
+2026-12-22,sector_x_size,manufacturing,medium,3,332,marketing,4,0.4000,early
+2026-12-22,sector_x_size,manufacturing,small,2,24,accounting,8,0.8000,early
+2026-12-22,sector_x_size,manufacturing,small,2,24,finance,8,0.8000,early
+2026-12-22,sector_x_size,manufacturing,small,2,33,business,5,0.2000,early
+2026-12-22,sector_x_size,manufacturing,small,2,33,sales,5,0.2000,early
+2026-12-22,sector_x_size,manufacturing,small,2,33,marketing,7,0.2800,early
+2026-12-22,sector_x_size,manufacturing,small,4,3322,sales,5,0.3846,early
+2026-12-22,sector_x_size,manufacturing,small,4,3322,marketing,7,0.5385,early
+2026-12-22,sector_x_size,trade,medium,4,1221,business,3,0.1200,early
+2026-12-22,sector_x_size,trade,large,2,12,business administration,16,0.3636,medium
+2026-12-22,sector_x_size,trade,large,2,12,sales,6,0.1364,medium
+2026-12-22,sector_x_size,trade,large,2,12,marketing,18,0.4091,medium
+2026-12-22,sector_x_size,trade,large,2,12,business,8,0.1818,medium
+2026-12-22,sector_x_size,trade,large,2,12,engineering,4,0.0909,medium
+2026-12-22,sector_x_size,trade,large,2,12,business management,3,0.0682,medium
+2026-12-22,sector_x_size,trade,large,2,12,management,3,0.0682,medium
+2026-12-22,sector_x_size,trade,large,2,12,accounting,4,0.0909,medium
+2026-12-22,sector_x_size,trade,large,2,12,finance,6,0.1364,medium
+2026-12-22,sector_x_size,trade,large,3,121,accounting,4,0.4000,early
+2026-12-22,sector_x_size,trade,large,3,121,finance,5,0.5000,early
+2026-12-22,sector_x_size,trade,large,4,1221,business administration,14,0.4242,early
+2026-12-22,sector_x_size,trade,large,4,1221,sales,6,0.1818,early
+2026-12-22,sector_x_size,trade,large,4,1221,marketing,18,0.5455,early
+2026-12-22,sector_x_size,trade,large,4,1221,business,6,0.1818,early
+2026-12-22,sector_x_size,trade,large,4,1221,engineering,4,0.1212,early
+2026-12-22,sector_x_size,trade,large,4,1221,management,3,0.0909,early
+2026-12-22,sector_x_size,trade,large,2,13,supply chain management,4,0.3077,early
+2026-12-22,sector_x_size,trade,large,2,13,business administration,3,0.2308,early
+2026-12-22,sector_x_size,trade,large,2,13,logistics,3,0.2308,early
+2026-12-22,sector_x_size,trade,large,3,132,supply chain management,4,0.3077,early
+2026-12-22,sector_x_size,trade,large,3,132,business administration,3,0.2308,early
+2026-12-22,sector_x_size,trade,large,3,132,logistics,3,0.2308,early
+2026-12-22,sector_x_size,trade,large,4,1324,supply chain management,4,0.4000,early
+2026-12-22,sector_x_size,trade,large,4,1324,business administration,3,0.3000,early
+2026-12-22,sector_x_size,trade,large,4,1324,logistics,3,0.3000,early
+2026-12-22,sector_x_size,trade,large,2,14,business administration,6,0.5455,early
+2026-12-22,sector_x_size,trade,large,2,14,marketing,3,0.2727,early
+2026-12-22,sector_x_size,trade,large,2,21,design,3,0.1667,early
+2026-12-22,sector_x_size,trade,large,2,21,graphic design,4,0.2222,early
+2026-12-22,sector_x_size,trade,large,3,216,design,3,0.3000,early
+2026-12-22,sector_x_size,trade,large,3,216,graphic design,4,0.4000,early
+2026-12-22,sector_x_size,trade,large,2,24,business administration,17,0.3617,medium
+2026-12-22,sector_x_size,trade,large,2,24,accounting,9,0.1915,medium
+2026-12-22,sector_x_size,trade,large,2,24,marketing,19,0.4043,medium
+2026-12-22,sector_x_size,trade,large,2,24,communications,6,0.1277,medium
+2026-12-22,sector_x_size,trade,large,2,24,pharmacy,4,0.0851,medium
+2026-12-22,sector_x_size,trade,large,2,24,human resource management,4,0.0851,medium
+2026-12-22,sector_x_size,trade,large,2,24,finance,7,0.1489,medium
+2026-12-22,sector_x_size,trade,large,2,24,taxation,3,0.0638,medium
+2026-12-22,sector_x_size,trade,large,3,243,marketing,19,0.6333,early
+2026-12-22,sector_x_size,trade,large,3,243,business administration,11,0.3667,early
+2026-12-22,sector_x_size,trade,large,3,243,communications,6,0.2000,early
+2026-12-22,sector_x_size,trade,large,3,243,pharmacy,4,0.1333,early
+2026-12-22,sector_x_size,trade,large,4,2431,business administration,11,0.5500,early
+2026-12-22,sector_x_size,trade,large,4,2431,marketing,18,0.9000,early
+2026-12-22,sector_x_size,trade,large,4,2431,communications,6,0.3000,early
+2026-12-22,sector_x_size,trade,large,4,2433,pharmacy,4,0.4000,early
+2026-12-22,sector_x_size,trade,large,2,33,business management,9,0.0769,medium
+2026-12-22,sector_x_size,trade,large,2,33,finance,7,0.0598,medium
+2026-12-22,sector_x_size,trade,large,2,33,business administration,31,0.2650,medium
+2026-12-22,sector_x_size,trade,large,2,33,marketing,44,0.3761,medium
+2026-12-22,sector_x_size,trade,large,2,33,business,8,0.0684,medium
+2026-12-22,sector_x_size,trade,large,2,33,sales,14,0.1197,medium
+2026-12-22,sector_x_size,trade,large,2,33,logistics,7,0.0598,medium
+2026-12-22,sector_x_size,trade,large,2,33,management,8,0.0684,medium
+2026-12-22,sector_x_size,trade,large,2,33,supply chain management,8,0.0684,medium
+2026-12-22,sector_x_size,trade,large,2,33,accounting,5,0.0427,medium
+2026-12-22,sector_x_size,trade,large,3,332,business administration,24,0.2553,medium
+2026-12-22,sector_x_size,trade,large,3,332,marketing,39,0.4149,medium
+2026-12-22,sector_x_size,trade,large,3,332,business,6,0.0638,medium
+2026-12-22,sector_x_size,trade,large,3,332,sales,12,0.1277,medium
+2026-12-22,sector_x_size,trade,large,3,332,management,4,0.0426,medium
+2026-12-22,sector_x_size,trade,large,3,332,business management,6,0.0638,medium
+2026-12-22,sector_x_size,trade,large,3,332,supply chain management,5,0.0532,medium
+2026-12-22,sector_x_size,trade,large,3,332,logistics,4,0.0426,medium
+2026-12-22,sector_x_size,trade,large,4,3322,business administration,20,0.2469,medium
+2026-12-22,sector_x_size,trade,large,4,3322,marketing,37,0.4568,medium
+2026-12-22,sector_x_size,trade,large,4,3322,business,4,0.0494,medium
+2026-12-22,sector_x_size,trade,large,4,3322,sales,12,0.1481,medium
+2026-12-22,sector_x_size,trade,large,4,3322,management,4,0.0494,medium
+2026-12-22,sector_x_size,trade,large,4,3323,supply chain management,5,0.3846,early
+2026-12-22,sector_x_size,trade,large,4,3323,logistics,4,0.3077,early
+2026-12-22,sector_x_size,trade,large,2,42,business administration,4,0.3077,early
+2026-12-22,sector_x_size,trade,large,2,42,accounting,5,0.3846,early
+2026-12-22,sector_x_size,trade,large,2,42,finance,5,0.3846,early
+2026-12-22,sector_x_size,trade,large,2,43,business,4,0.2500,early
+2026-12-22,sector_x_size,trade,large,2,43,accounting,3,0.1875,early
+2026-12-22,sector_x_size,trade,large,2,43,supply chain management,4,0.2500,early
+2026-12-22,sector_x_size,trade,large,2,43,business administration,4,0.2500,early
+2026-12-22,sector_x_size,trade,large,2,43,logistics,5,0.3125,early
+2026-12-22,sector_x_size,trade,large,3,432,business,3,0.2500,early
+2026-12-22,sector_x_size,trade,large,3,432,supply chain management,4,0.3333,early
+2026-12-22,sector_x_size,trade,large,3,432,business administration,3,0.2500,early
+2026-12-22,sector_x_size,trade,large,3,432,logistics,5,0.4167,early
+2026-12-22,sector_x_size,trade,large,2,52,marketing,10,0.4167,early
+2026-12-22,sector_x_size,trade,medium,3,122,business administration,15,0.6000,early
+2026-12-22,sector_x_size,trade,medium,3,122,marketing,14,0.5600,early
+2026-12-22,sector_x_size,trade,medium,3,122,business,3,0.1200,early
+2026-12-22,sector_x_size,trade,medium,4,1221,business administration,15,0.6000,early
+2026-12-22,sector_x_size,trade,medium,4,1221,marketing,14,0.5600,early
+2026-12-22,sector_x_size,trade,medium,2,24,accounting,3,0.1765,early
+2026-12-22,sector_x_size,trade,medium,2,24,economics,3,0.1765,early
+2026-12-22,sector_x_size,trade,medium,2,24,business administration,6,0.3529,early
+2026-12-22,sector_x_size,trade,medium,2,24,marketing,6,0.3529,early
+2026-12-22,sector_x_size,trade,medium,2,24,education,3,0.1765,early
+2026-12-22,sector_x_size,trade,medium,2,24,business,4,0.2353,early
+2026-12-22,sector_x_size,trade,medium,2,33,sales,4,0.1111,early
+2026-12-22,sector_x_size,trade,medium,2,33,marketing,9,0.2500,early
+2026-12-22,sector_x_size,trade,medium,2,33,finance,3,0.0833,early
+2026-12-22,sector_x_size,trade,medium,2,33,accounting,3,0.0833,early
+2026-12-22,sector_x_size,trade,medium,2,33,business administration,14,0.3889,early
+2026-12-22,sector_x_size,trade,medium,2,33,business,3,0.0833,early
+2026-12-22,sector_x_size,trade,medium,4,3322,business,3,0.1200,early
+2026-12-22,sector_x_size,trade,medium,4,3322,marketing,8,0.3200,early
+2026-12-22,sector_x_size,trade,medium,4,3322,business administration,8,0.3200,early
+2026-12-22,sector_x_size,trade,small,3,122,business administration,11,0.6471,early
+2026-12-22,sector_x_size,trade,small,3,122,marketing,15,0.8824,early
+2026-12-22,sector_x_size,trade,small,3,122,business,3,0.1765,early
+2026-12-22,sector_x_size,trade,small,3,122,sales,4,0.2353,early
+2026-12-22,sector_x_size,trade,small,4,1221,business administration,11,0.6471,early
+2026-12-22,sector_x_size,trade,small,4,1221,marketing,15,0.8824,early
+2026-12-22,sector_x_size,trade,small,4,1221,business,3,0.1765,early
+2026-12-22,sector_x_size,trade,small,4,1221,sales,4,0.2353,early
+2026-12-22,sector_x_size,trade,small,2,24,marketing,11,0.4074,early
+2026-12-22,sector_x_size,trade,small,2,24,business administration,12,0.4444,early
+2026-12-22,sector_x_size,trade,small,2,24,communication,3,0.1111,early
+2026-12-22,sector_x_size,trade,small,2,24,accounting,5,0.1852,early
+2026-12-22,sector_x_size,trade,small,2,24,finance,6,0.2222,early
+2026-12-22,sector_x_size,trade,small,2,24,communications,3,0.1111,early
+2026-12-22,sector_x_size,trade,small,2,24,human resource management,3,0.1111,early
+2026-12-22,sector_x_size,trade,small,3,243,marketing,11,0.7333,early
+2026-12-22,sector_x_size,trade,small,3,243,business administration,6,0.4000,early
+2026-12-22,sector_x_size,trade,small,3,243,communication,3,0.2000,early
+2026-12-22,sector_x_size,trade,small,3,243,communications,3,0.2000,early
+2026-12-22,sector_x_size,trade,small,4,2431,marketing,11,1.0000,early
+2026-12-22,sector_x_size,trade,small,4,2431,business administration,6,0.5455,early
+2026-12-22,sector_x_size,trade,small,4,2431,communication,3,0.2727,early
+2026-12-22,sector_x_size,trade,small,4,2431,communications,3,0.2727,early
+2026-12-22,sector_x_size,trade,small,2,33,sales,10,0.2326,medium
+2026-12-22,sector_x_size,trade,small,2,33,marketing,16,0.3721,medium
+2026-12-22,sector_x_size,trade,small,2,33,business,7,0.1628,medium
+2026-12-22,sector_x_size,trade,small,2,33,business administration,13,0.3023,medium
+2026-12-22,sector_x_size,trade,small,2,33,accounting,3,0.0698,medium
+2026-12-22,sector_x_size,trade,small,4,3322,sales,10,0.2941,early
+2026-12-22,sector_x_size,trade,small,4,3322,marketing,15,0.4412,early
+2026-12-22,sector_x_size,trade,small,4,3322,business,7,0.2059,early
+2026-12-22,sector_x_size,trade,small,4,3322,business administration,8,0.2353,early
+2026-12-22,sector_x_size,trade,small,2,52,marketing,5,0.5000,early
+2026-12-22,sector_x_size,transport,small,2,33,logistics,6,0.2222,early
+2026-12-22,sector_x_size,transport,small,2,33,business administration,6,0.2222,early
+2026-12-22,sector_x_size,transport,small,2,33,marketing,4,0.1481,early
+2026-12-22,sector_x_size,transport,small,4,3322,business administration,3,0.2000,early
+2026-12-22,sector_x_size,transport,small,4,3322,logistics,3,0.2000,early
+2026-12-22,sector_x_size,transport,small,4,3322,marketing,4,0.2667,early
+2026-12-22,sector_x_size,transport,small,3,333,business administration,3,0.3000,early
+2026-12-22,size,all,small,3,235,education,4,0.4000,early
+2026-12-22,size,all,small,2,23,english,3,0.1500,early
+2026-12-22,size,all,small,2,23,science,3,0.1500,early
+2026-12-22,size,all,small,2,23,mathematics,5,0.2500,early
+2026-12-22,size,all,small,2,23,education,8,0.4000,early
+2026-12-22,size,all,small,2,23,early childhood education,3,0.1500,early
+2026-12-22,size,all,small,4,2166,graphic design,6,0.4615,early
+2026-12-22,size,all,small,4,2166,communications,3,0.2308,early
+2026-12-22,size,all,small,3,216,graphic design,6,0.4000,early
+2026-12-22,size,all,small,3,216,communications,3,0.2000,early
+2026-12-22,size,all,small,2,21,graphic design,6,0.2500,early
+2026-12-22,size,all,small,2,21,communications,3,0.1250,early
+2026-12-22,size,all,small,2,21,civil engineering,3,0.1250,early
+2026-12-22,size,all,small,2,14,business administration,3,0.3000,early
+2026-12-22,size,all,small,2,14,management,3,0.3000,early
+2026-12-22,size,all,small,4,1324,logistics,3,0.2308,early
+2026-12-22,size,all,small,4,1324,business administration,3,0.2308,early
+2026-12-22,size,all,small,4,1324,supply chain management,4,0.3077,early
+2026-12-22,size,all,small,3,132,logistics,3,0.1500,early
+2026-12-22,size,all,small,3,132,business administration,3,0.1500,early
+2026-12-22,size,all,small,3,132,supply chain management,4,0.2000,early
+2026-12-22,size,all,small,2,13,logistics,3,0.0938,early
+2026-12-22,size,all,small,2,13,business administration,4,0.1250,early
+2026-12-22,size,all,small,2,13,supply chain management,4,0.1250,early
+2026-12-22,size,all,small,2,13,information technology,3,0.0938,early
+2026-12-22,size,all,small,2,13,business,4,0.1250,early
+2026-12-22,size,all,small,4,1221,communications,4,0.1111,early
+2026-12-22,size,all,medium,3,334,management,6,0.6000,early
+2026-12-22,size,all,small,4,1221,sales,6,0.1667,early
+2026-12-22,size,all,small,4,1221,management,3,0.0833,early
+2026-12-22,size,all,small,4,1221,business,7,0.1944,early
+2026-12-22,size,all,small,4,1221,engineering,3,0.0833,early
+2026-12-22,size,all,small,4,1221,marketing,31,0.8611,early
+2026-12-22,size,all,medium,2,24,education,3,0.0508,medium
+2026-12-22,size,all,medium,2,24,communications,9,0.1525,medium
+2026-12-22,size,all,medium,2,24,business,9,0.1525,medium
+2026-12-22,size,all,medium,4,2411,taxation,3,0.1875,early
+2026-12-22,size,all,medium,4,2411,accounting,15,0.9375,early
+2026-12-22,size,all,medium,4,2411,finance,14,0.8750,early
+2026-12-22,size,all,medium,3,243,marketing,26,0.7879,early
+2026-12-22,size,all,medium,3,243,business administration,11,0.3333,early
+2026-12-22,size,all,medium,3,243,communications,9,0.2727,early
+2026-12-22,size,all,medium,3,243,business,7,0.2121,early
+2026-12-22,size,all,medium,3,243,economics,3,0.0909,early
+2026-12-22,size,all,medium,4,2431,business administration,10,0.4348,early
+2026-12-22,size,all,medium,4,2431,marketing,21,0.9130,early
+2026-12-22,size,all,medium,4,2431,communications,9,0.3913,early
+2026-12-22,size,all,medium,4,2431,business,6,0.2609,early
+2026-12-22,size,all,medium,4,2431,economics,3,0.1304,early
+2026-12-22,size,all,medium,2,31,engineering,4,0.3077,early
+2026-12-22,size,all,medium,2,33,sales,10,0.0877,high
+2026-12-22,size,all,medium,2,33,marketing,27,0.2368,high
+2026-12-22,size,all,medium,2,33,business administration,48,0.4211,high
+2026-12-22,size,all,medium,2,33,accounting,18,0.1579,high
+2026-12-22,size,all,medium,2,33,management,8,0.0702,high
+2026-12-22,size,all,medium,2,33,economics,4,0.0351,high
+2026-12-22,size,all,medium,2,33,business,9,0.0789,high
+2026-12-22,size,all,medium,2,33,supply chain management,9,0.0789,high
+2026-12-22,size,all,medium,2,33,finance,19,0.1667,high
+2026-12-22,size,all,medium,2,33,banking,4,0.0351,high
+2026-12-22,size,all,medium,2,33,logistics,6,0.0526,high
+2026-12-22,size,all,medium,2,33,procurement,3,0.0263,high
+2026-12-22,size,all,medium,4,3313,business administration,5,0.2941,early
+2026-12-22,size,all,medium,4,3313,accounting,15,0.8824,early
+2026-12-22,size,all,medium,4,3313,finance,12,0.7059,early
+2026-12-22,size,all,medium,4,3322,business administration,21,0.4286,medium
+2026-12-22,size,all,medium,4,3322,marketing,21,0.4286,medium
+2026-12-22,size,all,medium,4,3322,business,6,0.1224,medium
+2026-12-22,size,all,medium,4,3322,sales,9,0.1837,medium
+2026-12-22,size,all,medium,4,3323,business,3,0.2000,early
+2026-12-22,size,all,medium,4,3323,supply chain management,8,0.5333,early
+2026-12-22,size,all,medium,4,3323,business administration,8,0.5333,early
+2026-12-22,size,all,medium,4,3323,accounting,3,0.2000,early
+2026-12-22,size,all,medium,4,3323,finance,3,0.2000,early
+2026-12-22,size,all,medium,3,333,marketing,4,0.2105,early
+2026-12-22,size,all,medium,3,334,business administration,8,0.8000,early
+2026-12-22,size,all,large,2,12,information technology,4,0.0229,high
+2026-12-22,size,all,large,2,12,business administration,85,0.4857,high
+2026-12-22,size,all,large,2,12,finance,36,0.2057,high
+2026-12-22,size,all,large,2,12,banking,9,0.0514,high
+2026-12-22,size,all,large,2,12,sales,17,0.0971,high
+2026-12-22,size,all,large,2,12,marketing,78,0.4457,high
+2026-12-22,size,all,large,2,12,mechanical engineering,4,0.0229,high
+2026-12-22,size,all,large,2,12,electrical engineering,4,0.0229,high
+2026-12-22,size,all,large,2,12,business,21,0.1200,high
+2026-12-22,size,all,large,2,12,engineering,11,0.0629,high
+2026-12-22,size,all,large,2,12,business management,5,0.0286,high
+2026-12-22,size,all,large,2,12,management,14,0.0800,high
+2026-12-22,size,all,large,2,12,accounting,20,0.1143,high
+2026-12-22,size,all,large,2,12,economics,11,0.0629,high
+2026-12-22,size,all,large,2,12,sales management,3,0.0171,high
+2026-12-22,size,all,large,2,12,human resources,5,0.0286,high
+2026-12-22,size,all,large,2,12,commerce,3,0.0171,high
+2026-12-22,size,all,large,2,12,human resource management,9,0.0514,high
+2026-12-22,size,all,large,2,12,hospitality management,4,0.0229,high
+2026-12-22,size,all,large,2,12,communications,10,0.0571,high
+2026-12-22,size,all,large,2,12,public relations,4,0.0229,high
+2026-12-22,size,all,large,4,1211,business administration,4,0.1739,early
+2026-12-22,size,all,large,4,1211,finance,22,0.9565,early
+2026-12-22,size,all,large,4,1211,banking,4,0.1739,early
+2026-12-22,size,all,large,4,1211,accounting,19,0.8261,early
+2026-12-22,size,all,large,4,1211,economics,3,0.1304,early
+2026-12-22,size,all,large,4,1212,business administration,15,0.9375,early
+2026-12-22,size,all,large,4,1212,human resources,5,0.3125,early
+2026-12-22,size,all,large,4,1212,human resource management,9,0.5625,early
+2026-12-22,size,all,large,4,1219,mechanical engineering,3,0.1765,early
+2026-12-22,size,all,large,4,1219,electrical engineering,3,0.1765,early
+2026-12-22,size,all,large,4,1219,business administration,7,0.4118,early
+2026-12-22,size,all,large,3,122,information technology,3,0.0256,high
+2026-12-22,size,all,large,3,122,business administration,57,0.4872,high
+2026-12-22,size,all,large,3,122,sales,17,0.1453,high
+2026-12-22,size,all,large,3,122,marketing,77,0.6581,high
+2026-12-22,size,all,large,3,122,business,17,0.1453,high
+2026-12-22,size,all,large,3,122,engineering,9,0.0769,high
+2026-12-22,size,all,large,3,122,management,10,0.0855,high
+2026-12-22,size,all,large,3,122,business management,4,0.0342,high
+2026-12-22,size,all,large,3,122,finance,11,0.0940,high
+2026-12-22,size,all,large,3,122,banking,4,0.0342,high
+2026-12-22,size,all,large,3,122,economics,5,0.0427,high
+2026-12-22,size,all,large,3,122,communications,10,0.0855,high
+2026-12-22,size,all,large,3,122,public relations,4,0.0342,high
+2026-12-22,size,all,large,4,1221,information technology,3,0.0268,high
+2026-12-22,size,all,large,4,1221,business administration,56,0.5000,high
+2026-12-22,size,all,large,4,1221,sales,17,0.1518,high
+2026-12-22,size,all,large,4,1221,marketing,73,0.6518,high
+2026-12-22,size,all,large,4,1221,business,17,0.1518,high
+2026-12-22,size,all,large,4,1221,engineering,9,0.0804,high
+2026-12-22,size,all,large,4,1221,management,10,0.0893,high
+2026-12-22,size,all,large,4,1221,business management,4,0.0357,high
+2026-12-22,size,all,large,4,1221,finance,11,0.0982,high
+2026-12-22,size,all,large,4,1221,banking,4,0.0357,high
+2026-12-22,size,all,large,4,1221,economics,5,0.0446,high
+2026-12-22,size,all,large,4,1221,communications,6,0.0536,high
+2026-12-22,size,all,large,2,13,finance,16,0.1356,high
+2026-12-22,size,all,large,2,13,banking,13,0.1102,high
+2026-12-22,size,all,large,2,13,supply chain management,14,0.1186,high
+2026-12-22,size,all,large,2,13,business administration,31,0.2627,high
+2026-12-22,size,all,large,2,13,logistics,9,0.0763,high
+2026-12-22,size,all,large,2,13,engineering,9,0.0763,high
+2026-12-22,size,all,large,2,13,economics,8,0.0678,high
+2026-12-22,size,all,large,2,13,accounting,9,0.0763,high
+2026-12-22,size,all,large,2,13,finance and banking,5,0.0424,high
+2026-12-22,size,all,large,2,13,education,15,0.1271,high
+2026-12-22,size,all,large,2,13,information technology,11,0.0932,high
+2026-12-22,size,all,large,2,13,business,9,0.0763,high
+2026-12-22,size,all,large,2,13,computer science,18,0.1525,high
+2026-12-22,size,all,large,2,13,mechanical engineering,4,0.0339,high
+2026-12-22,size,all,large,2,13,industrial engineering,4,0.0339,high
+2026-12-22,size,all,large,2,13,management,10,0.0847,high
+2026-12-22,size,all,large,2,13,business management,7,0.0593,high
+2026-12-22,size,all,large,2,13,construction management,4,0.0339,high
+2026-12-22,size,all,large,2,13,civil engineering,4,0.0339,high
+2026-12-22,size,all,large,2,13,marketing,3,0.0254,high
+2026-12-22,size,all,large,2,13,information systems,7,0.0593,high
+2026-12-22,size,all,large,3,132,supply chain management,14,0.2642,medium
+2026-12-22,size,all,large,3,132,business administration,15,0.2830,medium
+2026-12-22,size,all,large,3,132,logistics,9,0.1698,medium
+2026-12-22,size,all,large,3,132,engineering,7,0.1321,medium
+2026-12-22,size,all,large,3,132,mechanical engineering,4,0.0755,medium
+2026-12-22,size,all,large,3,132,business,5,0.0943,medium
+2026-12-22,size,all,large,3,132,industrial engineering,4,0.0755,medium
+2026-12-22,size,all,large,3,132,business management,7,0.1321,medium
+2026-12-22,size,all,large,3,132,construction management,4,0.0755,medium
+2026-12-22,size,all,large,3,132,civil engineering,4,0.0755,medium
+2026-12-22,size,all,large,4,1321,engineering,4,0.3333,early
+2026-12-22,size,all,large,4,1321,industrial engineering,4,0.3333,early
+2026-12-22,size,all,large,4,1321,mechanical engineering,3,0.2500,early
+2026-12-22,size,all,large,4,1324,supply chain management,14,0.3784,early
+2026-12-22,size,all,large,4,1324,business administration,15,0.4054,early
+2026-12-22,size,all,large,4,1324,logistics,9,0.2432,early
+2026-12-22,size,all,large,4,1324,engineering,3,0.0811,early
+2026-12-22,size,all,large,4,1324,business,4,0.1081,early
+2026-12-22,size,all,large,4,1324,business management,6,0.1622,early
+2026-12-22,size,all,large,3,133,information technology,11,0.5000,early
+2026-12-22,size,all,large,3,133,business administration,6,0.2727,early
+2026-12-22,size,all,large,3,133,computer science,18,0.8182,early
+2026-12-22,size,all,large,3,133,information systems,7,0.3182,early
+2026-12-22,size,all,large,4,1330,information technology,11,0.5000,early
+2026-12-22,size,all,large,4,1330,business administration,6,0.2727,early
+2026-12-22,size,all,large,4,1330,computer science,18,0.8182,early
+2026-12-22,size,all,large,4,1330,information systems,7,0.3182,early
+2026-12-22,size,all,large,4,1345,education,15,1.0000,early
+2026-12-22,size,all,large,4,1346,finance,13,0.5200,early
+2026-12-22,size,all,large,4,1346,banking,12,0.4800,early
+2026-12-22,size,all,large,4,1346,accounting,6,0.2400,early
+2026-12-22,size,all,large,4,1346,finance and banking,5,0.2000,early
+2026-12-22,size,all,large,4,1346,business administration,8,0.3200,early
+2026-12-22,size,all,large,4,1346,economics,3,0.1200,early
+2026-12-22,size,all,large,4,1346,marketing,3,0.1200,early
+2026-12-22,size,all,large,4,1346,management,8,0.3200,early
+2026-12-22,size,all,large,2,14,business administration,14,0.4667,early
+2026-12-22,size,all,large,2,14,retail management,3,0.1000,early
+2026-12-22,size,all,large,2,14,marketing,6,0.2000,early
+2026-12-22,size,all,large,2,14,finance,3,0.1000,early
+2026-12-22,size,all,large,3,142,business administration,6,0.5000,early
+2026-12-22,size,all,large,3,142,retail management,3,0.2500,early
+2026-12-22,size,all,large,3,142,marketing,6,0.5000,early
+2026-12-22,size,all,large,4,1420,business administration,6,0.5000,early
+2026-12-22,size,all,large,4,1420,retail management,3,0.2500,early
+2026-12-22,size,all,large,4,1420,marketing,6,0.5000,early
+2026-12-22,size,all,large,3,143,business administration,5,0.5000,early
+2026-12-22,size,all,large,2,21,engineering,7,0.0897,medium
+2026-12-22,size,all,large,2,21,electrical engineering,12,0.1538,medium
+2026-12-22,size,all,large,2,21,design,4,0.0513,medium
+2026-12-22,size,all,large,2,21,marketing,8,0.1026,medium
+2026-12-22,size,all,large,2,21,civil engineering,7,0.0897,medium
+2026-12-22,size,all,large,2,21,graphic design,14,0.1795,medium
+2026-12-22,size,all,large,2,21,visual communication,5,0.0641,medium
+2026-12-22,size,all,large,2,21,multimedia,3,0.0385,medium
+2026-12-22,size,all,large,2,21,food science,3,0.0385,medium
+2026-12-22,size,all,large,2,21,information technology,9,0.1154,medium
+2026-12-22,size,all,large,2,21,communications,3,0.0385,medium
+2026-12-22,size,all,large,2,21,industrial engineering,5,0.0641,medium
+2026-12-22,size,all,large,2,21,mechanical engineering,4,0.0513,medium
+2026-12-22,size,all,large,2,21,visual arts,3,0.0385,medium
+2026-12-22,size,all,large,2,21,architecture,4,0.0513,medium
+2026-12-22,size,all,large,2,21,fine arts,3,0.0385,medium
+2026-12-22,size,all,large,3,214,engineering,4,0.1667,early
+2026-12-22,size,all,large,3,214,electrical engineering,3,0.1250,early
+2026-12-22,size,all,large,3,214,civil engineering,7,0.2917,early
+2026-12-22,size,all,large,3,214,food science,3,0.1250,early
+2026-12-22,size,all,large,3,214,industrial engineering,4,0.1667,early
+2026-12-22,size,all,large,3,214,mechanical engineering,3,0.1250,early
+2026-12-22,size,all,large,3,215,electrical engineering,8,0.5333,early
+2026-12-22,size,all,large,3,216,design,4,0.1212,early
+2026-12-22,size,all,large,3,216,marketing,8,0.2424,early
+2026-12-22,size,all,large,3,216,graphic design,14,0.4242,early
+2026-12-22,size,all,large,3,216,visual communication,5,0.1515,early
+2026-12-22,size,all,large,3,216,multimedia,3,0.0909,early
+2026-12-22,size,all,large,3,216,communications,3,0.0909,early
+2026-12-22,size,all,large,3,216,visual arts,3,0.0909,early
+2026-12-22,size,all,large,3,216,information technology,5,0.1515,early
+2026-12-22,size,all,large,3,216,fine arts,3,0.0909,early
+2026-12-22,size,all,large,3,216,architecture,3,0.0909,early
+2026-12-22,size,all,large,4,2166,design,4,0.1429,early
+2026-12-22,size,all,large,4,2166,marketing,7,0.2500,early
+2026-12-22,size,all,large,4,2166,graphic design,13,0.4643,early
+2026-12-22,size,all,large,4,2166,visual communication,5,0.1786,early
+2026-12-22,size,all,large,4,2166,multimedia,3,0.1071,early
+2026-12-22,size,all,large,4,2166,communications,3,0.1071,early
+2026-12-22,size,all,large,4,2166,visual arts,3,0.1071,early
+2026-12-22,size,all,large,4,2166,information technology,5,0.1786,early
+2026-12-22,size,all,large,4,2166,fine arts,3,0.1071,early
+2026-12-22,size,all,large,2,22,medicine,3,0.3000,early
+2026-12-22,size,all,large,2,23,education,18,0.3913,early
+2026-12-22,size,all,large,2,23,physical education,3,0.0652,early
+2026-12-22,size,all,large,3,235,education,6,0.3529,early
+2026-12-22,size,all,large,2,24,information technology,16,0.0590,high
+2026-12-22,size,all,large,2,24,computer science,13,0.0480,high
+2026-12-22,size,all,large,2,24,engineering,8,0.0295,high
+2026-12-22,size,all,large,2,24,telecommunications,9,0.0332,high
+2026-12-22,size,all,large,2,24,business administration,82,0.3026,high
+2026-12-22,size,all,large,2,24,finance,87,0.3210,high
+2026-12-22,size,all,large,2,24,banking,30,0.1107,high
+2026-12-22,size,all,large,2,24,accounting,59,0.2177,high
+2026-12-22,size,all,large,2,24,business management,8,0.0295,high
+2026-12-22,size,all,large,2,24,marketing,75,0.2768,high
+2026-12-22,size,all,large,2,24,business,30,0.1107,high
+2026-12-22,size,all,large,2,24,economics,20,0.0738,high
+2026-12-22,size,all,large,2,24,law,7,0.0258,high
+2026-12-22,size,all,large,2,24,international relations,3,0.0111,high
+2026-12-22,size,all,large,2,24,human resources,18,0.0664,high
+2026-12-22,size,all,large,2,24,banking and finance,3,0.0111,high
+2026-12-22,size,all,large,2,24,communications,23,0.0849,high
+2026-12-22,size,all,large,2,24,media,6,0.0221,high
+2026-12-22,size,all,large,2,24,sales,3,0.0111,high
+2026-12-22,size,all,large,2,24,management,9,0.0332,high
+2026-12-22,size,all,large,2,24,digital marketing,3,0.0111,high
+2026-12-22,size,all,large,2,24,pharmacy,4,0.0148,high
+2026-12-22,size,all,large,2,24,taxation,6,0.0221,high
+2026-12-22,size,all,large,2,24,education,7,0.0258,high
+2026-12-22,size,all,large,2,24,human resource management,14,0.0517,high
+2026-12-22,size,all,large,2,24,communication,3,0.0111,high
+2026-12-22,size,all,large,2,24,design,3,0.0111,high
+2026-12-22,size,all,large,2,24,auditing,3,0.0111,high
+2026-12-22,size,all,large,2,24,public relations,3,0.0111,high
+2026-12-22,size,all,large,3,241,accounting,58,0.6170,medium
+2026-12-22,size,all,large,3,241,finance,63,0.6702,medium
+2026-12-22,size,all,large,3,241,computer science,4,0.0426,medium
+2026-12-22,size,all,large,3,241,banking,19,0.2021,medium
+2026-12-22,size,all,large,3,241,business,6,0.0638,medium
+2026-12-22,size,all,large,3,241,marketing,6,0.0638,medium
+2026-12-22,size,all,large,3,241,business administration,9,0.0957,medium
+2026-12-22,size,all,large,3,241,economics,5,0.0532,medium
+2026-12-22,size,all,large,3,241,taxation,6,0.0638,medium
+2026-12-22,size,all,large,3,241,management,4,0.0426,medium
+2026-12-22,size,all,large,3,241,auditing,3,0.0319,medium
+2026-12-22,size,all,large,4,2411,accounting,51,0.8947,medium
+2026-12-22,size,all,large,4,2411,finance,47,0.8246,medium
+2026-12-22,size,all,large,4,2411,computer science,3,0.0526,medium
+2026-12-22,size,all,large,4,2411,banking,8,0.1404,medium
+2026-12-22,size,all,large,4,2411,business administration,6,0.1053,medium
+2026-12-22,size,all,large,4,2411,taxation,6,0.1053,medium
+2026-12-22,size,all,large,4,2411,auditing,3,0.0526,medium
+2026-12-22,size,all,large,4,2412,finance,6,0.2727,early
+2026-12-22,size,all,large,4,2412,banking,7,0.3182,early
+2026-12-22,size,all,large,4,2412,marketing,5,0.2273,early
+2026-12-22,size,all,large,4,2412,business,3,0.1364,early
+2026-12-22,size,all,large,4,2412,management,3,0.1364,early
+2026-12-22,size,all,large,4,2413,finance,10,0.6667,early
+2026-12-22,size,all,large,4,2413,banking,4,0.2667,early
+2026-12-22,size,all,large,4,2413,accounting,5,0.3333,early
+2026-12-22,size,all,large,3,242,business administration,41,0.6212,medium
+2026-12-22,size,all,large,3,242,finance,19,0.2879,medium
+2026-12-22,size,all,large,3,242,information technology,6,0.0909,medium
+2026-12-22,size,all,large,3,242,banking,9,0.1364,medium
+2026-12-22,size,all,large,3,242,business,7,0.1061,medium
+2026-12-22,size,all,large,3,242,economics,8,0.1212,medium
+2026-12-22,size,all,large,3,242,law,7,0.1061,medium
+2026-12-22,size,all,large,3,242,human resources,18,0.2727,medium
+2026-12-22,size,all,large,3,242,education,7,0.1061,medium
+2026-12-22,size,all,large,3,242,human resource management,14,0.2121,medium
+2026-12-22,size,all,large,4,2421,business administration,10,0.6250,early
+2026-12-22,size,all,large,4,2421,finance,11,0.6875,early
+2026-12-22,size,all,large,4,2421,information technology,6,0.3750,early
+2026-12-22,size,all,large,4,2421,banking,6,0.3750,early
+2026-12-22,size,all,large,4,2421,business,4,0.2500,early
+2026-12-22,size,all,large,4,2421,economics,6,0.3750,early
+2026-12-22,size,all,large,4,2423,business administration,22,0.6875,early
+2026-12-22,size,all,large,4,2423,human resources,16,0.5000,early
+2026-12-22,size,all,large,4,2423,human resource management,10,0.3125,early
+2026-12-22,size,all,large,3,243,information technology,8,0.0721,high
+2026-12-22,size,all,large,3,243,computer science,8,0.0721,high
+2026-12-22,size,all,large,3,243,engineering,7,0.0631,high
+2026-12-22,size,all,large,3,243,telecommunications,8,0.0721,high
+2026-12-22,size,all,large,3,243,business administration,32,0.2883,high
+2026-12-22,size,all,large,3,243,business management,6,0.0541,high
+2026-12-22,size,all,large,3,243,marketing,68,0.6126,high
+2026-12-22,size,all,large,3,243,business,17,0.1532,high
+2026-12-22,size,all,large,3,243,international relations,3,0.0270,high
+2026-12-22,size,all,large,3,243,economics,7,0.0631,high
+2026-12-22,size,all,large,3,243,communications,23,0.2072,high
+2026-12-22,size,all,large,3,243,media,6,0.0541,high
+2026-12-22,size,all,large,3,243,sales,3,0.0270,high
+2026-12-22,size,all,large,3,243,digital marketing,3,0.0270,high
+2026-12-22,size,all,large,3,243,pharmacy,4,0.0360,high
+2026-12-22,size,all,large,3,243,communication,3,0.0270,high
+2026-12-22,size,all,large,3,243,design,3,0.0270,high
+2026-12-22,size,all,large,3,243,finance,5,0.0450,high
+2026-12-22,size,all,large,3,243,public relations,3,0.0270,high
+2026-12-22,size,all,large,4,2431,marketing,55,0.7639,medium
+2026-12-22,size,all,large,4,2431,business management,4,0.0556,medium
+2026-12-22,size,all,large,4,2431,business,13,0.1806,medium
+2026-12-22,size,all,large,4,2431,economics,7,0.0972,medium
+2026-12-22,size,all,large,4,2431,business administration,25,0.3472,medium
+2026-12-22,size,all,large,4,2431,digital marketing,3,0.0417,medium
+2026-12-22,size,all,large,4,2431,communications,18,0.2500,medium
+2026-12-22,size,all,large,4,2431,media,4,0.0556,medium
+2026-12-22,size,all,large,4,2431,design,3,0.0417,medium
+2026-12-22,size,all,large,4,2431,finance,4,0.0556,medium
+2026-12-22,size,all,large,4,2433,marketing,5,0.2500,early
+2026-12-22,size,all,large,4,2433,pharmacy,4,0.2000,early
+2026-12-22,size,all,large,4,2433,engineering,3,0.1500,early
+2026-12-22,size,all,large,2,25,computer science,60,0.6667,medium
+2026-12-22,size,all,large,2,25,management information systems,10,0.1111,medium
+2026-12-22,size,all,large,2,25,information technology,59,0.6556,medium
+2026-12-22,size,all,large,2,25,statistics,6,0.0667,medium
+2026-12-22,size,all,large,2,25,information systems,6,0.0667,medium
+2026-12-22,size,all,large,2,25,engineering,4,0.0444,medium
+2026-12-22,size,all,large,2,25,cybersecurity,6,0.0667,medium
+2026-12-22,size,all,large,2,25,software engineering,12,0.1333,medium
+2026-12-22,size,all,large,2,25,business administration,4,0.0444,medium
+2026-12-22,size,all,large,2,25,economics,4,0.0444,medium
+2026-12-22,size,all,large,2,25,data science,3,0.0333,medium
+2026-12-22,size,all,large,3,251,computer science,34,0.6667,medium
+2026-12-22,size,all,large,3,251,management information systems,9,0.1765,medium
+2026-12-22,size,all,large,3,251,information technology,30,0.5882,medium
+2026-12-22,size,all,large,3,251,statistics,5,0.0980,medium
+2026-12-22,size,all,large,3,251,software engineering,11,0.2157,medium
+2026-12-22,size,all,large,3,251,business administration,4,0.0784,medium
+2026-12-22,size,all,large,3,251,economics,4,0.0784,medium
+2026-12-22,size,all,large,4,2511,computer science,13,0.6842,early
+2026-12-22,size,all,large,4,2511,management information systems,5,0.2632,early
+2026-12-22,size,all,large,4,2511,information technology,11,0.5789,early
+2026-12-22,size,all,large,4,2511,statistics,5,0.2632,early
+2026-12-22,size,all,large,4,2511,business administration,4,0.2105,early
+2026-12-22,size,all,large,4,2511,economics,4,0.2105,early
+2026-12-22,size,all,large,4,2512,computer science,9,0.5000,early
+2026-12-22,size,all,large,4,2512,software engineering,6,0.3333,early
+2026-12-22,size,all,large,4,2512,information technology,9,0.5000,early
+2026-12-22,size,all,large,3,252,information technology,29,0.7436,early
+2026-12-22,size,all,large,3,252,computer science,26,0.6667,early
+2026-12-22,size,all,large,3,252,information systems,5,0.1282,early
+2026-12-22,size,all,large,3,252,cybersecurity,6,0.1538,early
+2026-12-22,size,all,large,4,2522,information technology,10,0.8333,early
+2026-12-22,size,all,large,4,2522,computer science,6,0.5000,early
+2026-12-22,size,all,large,2,26,law,9,0.3600,early
+2026-12-22,size,all,large,2,26,counselling,3,0.1200,early
+2026-12-22,size,all,large,2,26,psychology,3,0.1200,early
+2026-12-22,size,all,large,2,26,media,3,0.1200,early
+2026-12-22,size,all,large,2,31,mechanical engineering,7,0.2258,early
+2026-12-22,size,all,large,2,31,electrical engineering,5,0.1613,early
+2026-12-22,size,all,large,2,31,chemistry,4,0.1290,early
+2026-12-22,size,all,large,3,311,mechanical engineering,6,0.3333,early
+2026-12-22,size,all,large,3,311,electrical engineering,4,0.2222,early
+2026-12-22,size,all,large,3,311,chemistry,4,0.2222,early
+2026-12-22,size,all,large,2,33,business administration,123,0.2634,high
+2026-12-22,size,all,large,2,33,finance,132,0.2827,high
+2026-12-22,size,all,large,2,33,business management,32,0.0685,high
+2026-12-22,size,all,large,2,33,accounting,57,0.1221,high
+2026-12-22,size,all,large,2,33,marketing,117,0.2505,high
+2026-12-22,size,all,large,2,33,banking,80,0.1713,high
+2026-12-22,size,all,large,2,33,business,48,0.1028,high
+2026-12-22,size,all,large,2,33,management,44,0.0942,high
+2026-12-22,size,all,large,2,33,supply chain management,24,0.0514,high
+2026-12-22,size,all,large,2,33,procurement,9,0.0193,high
+2026-12-22,size,all,large,2,33,sales,26,0.0557,high
+2026-12-22,size,all,large,2,33,economics,34,0.0728,high
+2026-12-22,size,all,large,2,33,international business,12,0.0257,high
+2026-12-22,size,all,large,2,33,logistics,19,0.0407,high
+2026-12-22,size,all,large,2,33,communications,7,0.0150,high
+2026-12-22,size,all,large,2,33,hospitality,5,0.0107,high
+2026-12-22,size,all,large,2,33,real estate,5,0.0107,high
+2026-12-22,size,all,large,2,33,event management,5,0.0107,high
+2026-12-22,size,all,large,2,33,engineering,11,0.0236,high
+2026-12-22,size,all,large,2,33,supply chain,4,0.0086,high
+2026-12-22,size,all,large,2,33,tourism,4,0.0086,high
+2026-12-22,size,all,large,3,331,accounting,42,0.3111,medium
+2026-12-22,size,all,large,3,331,finance,89,0.6593,medium
+2026-12-22,size,all,large,3,331,business management,18,0.1333,medium
+2026-12-22,size,all,large,3,331,banking,60,0.4444,medium
+2026-12-22,size,all,large,3,331,business,7,0.0519,medium
+2026-12-22,size,all,large,3,331,management,12,0.0889,medium
+2026-12-22,size,all,large,3,331,business administration,17,0.1259,medium
+2026-12-22,size,all,large,3,331,economics,15,0.1111,medium
+2026-12-22,size,all,large,3,331,marketing,5,0.0370,medium
+2026-12-22,size,all,large,4,3312,accounting,11,0.1122,medium
+2026-12-22,size,all,large,4,3312,finance,58,0.5918,medium
+2026-12-22,size,all,large,4,3312,business management,17,0.1735,medium
+2026-12-22,size,all,large,4,3312,banking,51,0.5204,medium
+2026-12-22,size,all,large,4,3312,business,7,0.0714,medium
+2026-12-22,size,all,large,4,3312,management,11,0.1122,medium
+2026-12-22,size,all,large,4,3312,business administration,14,0.1429,medium
+2026-12-22,size,all,large,4,3312,economics,12,0.1224,medium
+2026-12-22,size,all,large,4,3313,accounting,31,0.9394,early
+2026-12-22,size,all,large,4,3313,finance,29,0.8788,early
+2026-12-22,size,all,large,4,3313,banking,8,0.2424,early
+2026-12-22,size,all,large,3,332,business administration,65,0.2569,high
+2026-12-22,size,all,large,3,332,finance,33,0.1304,high
+2026-12-22,size,all,large,3,332,business management,13,0.0514,high
+2026-12-22,size,all,large,3,332,accounting,9,0.0356,high
+2026-12-22,size,all,large,3,332,marketing,96,0.3794,high
+2026-12-22,size,all,large,3,332,banking,20,0.0791,high
+2026-12-22,size,all,large,3,332,business,33,0.1304,high
+2026-12-22,size,all,large,3,332,supply chain management,17,0.0672,high
+2026-12-22,size,all,large,3,332,procurement,9,0.0356,high
+2026-12-22,size,all,large,3,332,sales,23,0.0909,high
+2026-12-22,size,all,large,3,332,economics,18,0.0711,high
+2026-12-22,size,all,large,3,332,management,18,0.0711,high
+2026-12-22,size,all,large,3,332,engineering,8,0.0316,high
+2026-12-22,size,all,large,3,332,logistics,11,0.0435,high
+2026-12-22,size,all,large,3,332,international business,5,0.0198,high
+2026-12-22,size,all,large,3,332,supply chain,4,0.0158,high
+2026-12-22,size,all,large,4,3322,business administration,46,0.2289,high
+2026-12-22,size,all,large,4,3322,finance,20,0.0995,high
+2026-12-22,size,all,large,4,3322,business management,11,0.0547,high
+2026-12-22,size,all,large,4,3322,marketing,86,0.4279,high
+2026-12-22,size,all,large,4,3322,banking,19,0.0945,high
+2026-12-22,size,all,large,4,3322,business,20,0.0995,high
+2026-12-22,size,all,large,4,3322,sales,23,0.1144,high
+2026-12-22,size,all,large,4,3322,economics,15,0.0746,high
+2026-12-22,size,all,large,4,3322,management,18,0.0896,high
+2026-12-22,size,all,large,4,3323,supply chain management,16,0.3721,medium
+2026-12-22,size,all,large,4,3323,business administration,18,0.4186,medium
+2026-12-22,size,all,large,4,3323,procurement,9,0.2093,medium
+2026-12-22,size,all,large,4,3323,finance,7,0.1628,medium
+2026-12-22,size,all,large,4,3323,marketing,3,0.0698,medium
+2026-12-22,size,all,large,4,3323,accounting,6,0.1395,medium
+2026-12-22,size,all,large,4,3323,business,8,0.1860,medium
+2026-12-22,size,all,large,4,3323,engineering,6,0.1395,medium
+2026-12-22,size,all,large,4,3323,logistics,10,0.2326,medium
+2026-12-22,size,all,large,4,3323,supply chain,4,0.0930,medium
+2026-12-22,size,all,large,3,333,business administration,18,0.4091,medium
+2026-12-22,size,all,large,3,333,sales,3,0.0682,medium
+2026-12-22,size,all,large,3,333,marketing,14,0.3182,medium
+2026-12-22,size,all,large,3,333,international business,3,0.0682,medium
+2026-12-22,size,all,large,3,333,logistics,7,0.1591,medium
+2026-12-22,size,all,large,3,333,hospitality,4,0.0909,medium
+2026-12-22,size,all,large,3,333,business,8,0.1818,medium
+2026-12-22,size,all,large,3,333,real estate,5,0.1136,medium
+2026-12-22,size,all,large,3,333,supply chain management,5,0.1136,medium
+2026-12-22,size,all,large,3,333,event management,5,0.1136,medium
+2026-12-22,size,all,large,3,333,communications,4,0.0909,medium
+2026-12-22,size,all,large,3,333,finance,5,0.1136,medium
+2026-12-22,size,all,large,3,333,engineering,3,0.0682,medium
+2026-12-22,size,all,large,4,3332,business administration,4,0.4000,early
+2026-12-22,size,all,large,4,3332,marketing,9,0.9000,early
+2026-12-22,size,all,large,4,3332,event management,5,0.5000,early
+2026-12-22,size,all,large,4,3332,communications,4,0.4000,early
+2026-12-22,size,all,large,4,3332,hospitality,3,0.3000,early
+2026-12-22,size,all,large,4,3334,marketing,4,0.2105,early
+2026-12-22,size,all,large,4,3334,business administration,6,0.3158,early
+2026-12-22,size,all,large,4,3334,business,4,0.2105,early
+2026-12-22,size,all,large,3,334,management,11,0.3143,early
+2026-12-22,size,all,large,3,334,business administration,23,0.6571,early
+2026-12-22,size,all,large,3,334,accounting,5,0.1429,early
+2026-12-22,size,all,large,3,334,finance,5,0.1429,early
+2026-12-22,size,all,large,4,3341,business administration,5,0.4545,early
+2026-12-22,size,all,large,4,3341,management,7,0.6364,early
+2026-12-22,size,all,large,4,3343,management,4,0.1667,early
+2026-12-22,size,all,large,4,3343,business administration,18,0.7500,early
+2026-12-22,size,all,large,4,3343,accounting,5,0.2083,early
+2026-12-22,size,all,large,4,3343,finance,5,0.2083,early
+2026-12-22,size,all,large,2,35,telecommunications,4,0.2353,early
+2026-12-22,size,all,large,2,35,computer science,4,0.2353,early
+2026-12-22,size,all,large,2,35,information technology,9,0.5294,early
+2026-12-22,size,all,large,3,351,computer science,4,0.3077,early
+2026-12-22,size,all,large,3,351,information technology,9,0.6923,early
+2026-12-22,size,all,large,2,41,business administration,6,0.3333,early
+2026-12-22,size,all,large,2,41,marketing,4,0.2222,early
+2026-12-22,size,all,large,3,411,business administration,6,0.4000,early
+2026-12-22,size,all,large,3,411,marketing,4,0.2667,early
+2026-12-22,size,all,large,4,4110,business administration,6,0.4000,early
+2026-12-22,size,all,large,4,4110,marketing,4,0.2667,early
+2026-12-22,size,all,large,2,42,business administration,19,0.3065,medium
+2026-12-22,size,all,large,2,42,economics,3,0.0484,medium
+2026-12-22,size,all,large,2,42,banking,14,0.2258,medium
+2026-12-22,size,all,large,2,42,finance,21,0.3387,medium
+2026-12-22,size,all,large,2,42,accounting,10,0.1613,medium
+2026-12-22,size,all,large,2,42,management,9,0.1452,medium
+2026-12-22,size,all,large,2,42,marketing,7,0.1129,medium
+2026-12-22,size,all,large,2,42,business,4,0.0645,medium
+2026-12-22,size,all,large,2,42,banking and finance,3,0.0484,medium
+2026-12-22,size,all,large,2,42,law,3,0.0484,medium
+2026-12-22,size,all,large,3,421,banking,9,0.3103,early
+2026-12-22,size,all,large,3,421,business administration,7,0.2414,early
+2026-12-22,size,all,large,3,421,finance,14,0.4828,early
+2026-12-22,size,all,large,3,421,accounting,8,0.2759,early
+2026-12-22,size,all,large,3,421,law,3,0.1034,early
+2026-12-22,size,all,large,4,4211,accounting,5,0.4167,early
+2026-12-22,size,all,large,4,4211,finance,8,0.6667,early
+2026-12-22,size,all,large,4,4211,banking,5,0.4167,early
+2026-12-22,size,all,large,4,4214,banking,4,0.2353,early
+2026-12-22,size,all,large,4,4214,business administration,5,0.2941,early
+2026-12-22,size,all,large,4,4214,finance,6,0.3529,early
+2026-12-22,size,all,large,4,4214,law,3,0.1765,early
+2026-12-22,size,all,large,3,422,business administration,12,0.3636,early
+2026-12-22,size,all,large,3,422,management,5,0.1515,early
+2026-12-22,size,all,large,3,422,finance,7,0.2121,early
+2026-12-22,size,all,large,3,422,banking,5,0.1515,early
+2026-12-22,size,all,large,4,4222,finance,5,0.3846,early
+2026-12-22,size,all,large,4,4229,business administration,6,0.6000,early
+2026-12-22,size,all,large,2,43,business administration,14,0.2692,medium
+2026-12-22,size,all,large,2,43,business,10,0.1923,medium
+2026-12-22,size,all,large,2,43,accounting,13,0.2500,medium
+2026-12-22,size,all,large,2,43,management,5,0.0962,medium
+2026-12-22,size,all,large,2,43,finance,10,0.1923,medium
+2026-12-22,size,all,large,2,43,supply chain management,9,0.1731,medium
+2026-12-22,size,all,large,2,43,logistics,10,0.1923,medium
+2026-12-22,size,all,large,3,431,business administration,4,0.2500,early
+2026-12-22,size,all,large,3,431,business,3,0.1875,early
+2026-12-22,size,all,large,3,431,accounting,9,0.5625,early
+2026-12-22,size,all,large,3,431,finance,8,0.5000,early
+2026-12-22,size,all,large,3,432,business,7,0.1944,early
+2026-12-22,size,all,large,3,432,management,4,0.1111,early
+2026-12-22,size,all,large,3,432,business administration,10,0.2778,early
+2026-12-22,size,all,large,3,432,accounting,4,0.1111,early
+2026-12-22,size,all,large,3,432,supply chain management,9,0.2500,early
+2026-12-22,size,all,large,3,432,logistics,10,0.2778,early
+2026-12-22,size,all,large,4,4321,business administration,4,0.2500,early
+2026-12-22,size,all,large,4,4321,logistics,4,0.2500,early
+2026-12-22,size,all,large,4,4323,supply chain management,4,0.3636,early
+2026-12-22,size,all,large,4,4323,business administration,3,0.2727,early
+2026-12-22,size,all,large,4,4323,logistics,4,0.3636,early
+2026-12-22,size,all,large,2,44,business administration,6,0.5000,early
+2026-12-22,size,all,large,4,4416,business administration,6,0.5455,early
+2026-12-22,size,all,large,2,52,marketing,14,0.2745,medium
+2026-12-22,size,all,large,2,52,business,5,0.0980,medium
+2026-12-22,size,all,large,2,52,business administration,5,0.0980,medium
+2026-12-22,size,all,large,3,522,marketing,7,0.3043,early
+2026-12-22,size,all,large,4,5223,marketing,6,0.3529,early
+2026-12-22,size,all,large,3,524,marketing,7,0.2800,early
+2026-12-22,size,all,large,2,72,mechanical engineering,5,0.3846,early
+2026-12-22,size,all,large,3,723,mechanical engineering,5,0.3846,early
+2026-12-22,size,all,medium,2,12,business administration,37,0.5139,medium
+2026-12-22,size,all,medium,2,12,sales,10,0.1389,medium
+2026-12-22,size,all,medium,2,12,marketing,28,0.3889,medium
+2026-12-22,size,all,medium,2,12,economics,3,0.0417,medium
+2026-12-22,size,all,medium,2,12,business,6,0.0833,medium
+2026-12-22,size,all,medium,2,12,accounting,9,0.1250,medium
+2026-12-22,size,all,medium,2,12,finance,10,0.1389,medium
+2026-12-22,size,all,medium,2,12,management,7,0.0972,medium
+2026-12-22,size,all,medium,2,12,communications,5,0.0694,medium
+2026-12-22,size,all,medium,2,12,sales and marketing,3,0.0417,medium
+2026-12-22,size,all,medium,3,121,business administration,11,0.5500,early
+2026-12-22,size,all,medium,3,121,accounting,9,0.4500,early
+2026-12-22,size,all,medium,3,121,finance,10,0.5000,early
+2026-12-22,size,all,medium,3,121,management,4,0.2000,early
+2026-12-22,size,all,medium,3,122,business administration,26,0.5000,medium
+2026-12-22,size,all,medium,3,122,sales,10,0.1923,medium
+2026-12-22,size,all,medium,3,122,marketing,28,0.5385,medium
+2026-12-22,size,all,medium,3,122,business,6,0.1154,medium
+2026-12-22,size,all,medium,3,122,communications,5,0.0962,medium
+2026-12-22,size,all,medium,3,122,management,3,0.0577,medium
+2026-12-22,size,all,medium,3,122,sales and marketing,3,0.0577,medium
+2026-12-22,size,all,medium,4,1221,business administration,26,0.5306,medium
+2026-12-22,size,all,medium,4,1221,sales,10,0.2041,medium
+2026-12-22,size,all,medium,4,1221,marketing,27,0.5510,medium
+2026-12-22,size,all,medium,4,1221,business,5,0.1020,medium
+2026-12-22,size,all,medium,4,1221,communications,4,0.0816,medium
+2026-12-22,size,all,medium,4,1221,management,3,0.0612,medium
+2026-12-22,size,all,medium,4,1221,sales and marketing,3,0.0612,medium
+2026-12-22,size,all,medium,2,13,business administration,8,0.3077,early
+2026-12-22,size,all,medium,2,13,supply chain management,5,0.1923,early
+2026-12-22,size,all,medium,2,13,logistics,6,0.2308,early
+2026-12-22,size,all,medium,2,13,manufacturing,4,0.1538,early
+2026-12-22,size,all,medium,2,13,industrial engineering,3,0.1154,early
+2026-12-22,size,all,medium,3,132,supply chain management,5,0.2632,early
+2026-12-22,size,all,medium,3,132,business administration,7,0.3684,early
+2026-12-22,size,all,small,2,52,marketing,5,0.5000,early
+2026-12-22,size,all,small,4,4321,finance,3,0.1875,early
+2026-12-22,size,all,small,4,4321,accounting,8,0.5000,early
+2026-12-22,size,all,small,4,4321,business administration,7,0.4375,early
+2026-12-22,size,all,small,4,4321,supply chain management,4,0.2500,early
+2026-12-22,size,all,small,4,4321,logistics,5,0.3125,early
+2026-12-22,size,all,small,4,4321,management,4,0.2500,early
+2026-12-22,size,all,small,3,432,finance,3,0.1429,early
+2026-12-22,size,all,small,3,432,accounting,8,0.3810,early
+2026-12-22,size,all,small,3,432,business administration,8,0.3810,early
+2026-12-22,size,all,small,3,432,supply chain management,5,0.2381,early
+2026-12-22,size,all,small,3,432,logistics,8,0.3810,early
+2026-12-22,size,all,small,3,432,management,5,0.2381,early
+2026-12-22,size,all,small,2,43,finance,6,0.2222,early
+2026-12-22,size,all,small,2,43,accounting,11,0.4074,early
+2026-12-22,size,all,small,2,43,business administration,8,0.2963,early
+2026-12-22,size,all,small,2,43,supply chain management,5,0.1852,early
+2026-12-22,size,all,small,2,43,logistics,8,0.2963,early
+2026-12-22,size,all,small,2,43,management,5,0.1852,early
+2026-12-22,size,all,small,2,43,business,3,0.1111,early
+2026-12-22,size,all,small,3,422,business administration,3,0.3000,early
+2026-12-22,size,all,small,3,334,management,5,0.4167,early
+2026-12-22,size,all,small,3,334,business administration,6,0.5000,early
+2026-12-22,size,all,small,4,3331,business administration,5,0.3846,early
+2026-12-22,size,all,small,4,3331,logistics,6,0.4615,early
+2026-12-22,size,all,small,3,333,business administration,5,0.2500,early
+2026-12-22,size,all,small,3,333,logistics,6,0.3000,early
+2026-12-22,size,all,small,4,3322,logistics,3,0.0366,medium
+2026-12-22,size,all,small,4,3322,business administration,21,0.2561,medium
+2026-12-22,size,all,small,4,3322,marketing,35,0.4268,medium
+2026-12-22,size,all,small,4,3322,sales,21,0.2561,medium
+2026-12-22,size,all,small,4,3322,business,11,0.1341,medium
+2026-12-22,size,all,small,3,332,business administration,25,0.2717,medium
+2026-12-22,size,all,small,3,332,supply chain management,5,0.0543,medium
+2026-12-22,size,all,small,3,332,logistics,6,0.0652,medium
+2026-12-22,size,all,small,3,332,marketing,35,0.3804,medium
+2026-12-22,size,all,small,3,332,sales,21,0.2283,medium
+2026-12-22,size,all,small,3,332,business,15,0.1630,medium
+2026-12-22,size,all,small,4,3313,finance,12,0.6316,early
+2026-12-22,size,all,small,4,3313,accounting,14,0.7368,early
+2026-12-22,size,all,small,2,33,banking,3,0.0192,high
+2026-12-22,size,all,small,2,33,business management,3,0.0192,high
+2026-12-22,size,all,small,2,33,international trade,4,0.0256,high
+2026-12-22,size,all,small,2,33,economics,5,0.0321,high
+2026-12-22,size,all,small,2,33,finance,15,0.0962,high
+2026-12-22,size,all,small,3,122,communications,4,0.1111,early
+2026-12-22,size,all,small,3,122,sales,6,0.1667,early
+2026-12-22,size,all,small,3,122,management,3,0.0833,early
+2026-12-22,size,all,small,3,122,business,7,0.1944,early
+2026-12-22,size,all,small,3,122,engineering,3,0.0833,early
+2026-12-22,size,all,small,3,122,marketing,31,0.8611,early
+2026-12-22,size,all,small,3,122,business administration,23,0.6389,early
+2026-12-22,size,all,small,4,1211,finance,8,0.8000,early
+2026-12-22,size,all,small,4,1211,accounting,8,0.8000,early
+2026-12-22,size,all,small,3,121,human resources,3,0.1765,early
+2026-12-22,size,all,small,3,121,business administration,6,0.3529,early
+2026-12-22,size,all,small,3,121,finance,8,0.4706,early
+2026-12-22,size,all,small,3,121,accounting,8,0.4706,early
+2026-12-22,size,all,small,2,12,communications,4,0.0755,medium
+2026-12-22,size,all,small,2,12,sales,6,0.1132,medium
+2026-12-22,size,all,small,2,12,business,7,0.1321,medium
+2026-12-22,size,all,small,2,12,human resources,3,0.0566,medium
+2026-12-22,size,all,small,2,12,management,5,0.0943,medium
+2026-12-22,size,all,small,2,12,engineering,3,0.0566,medium
+2026-12-22,size,all,small,2,12,finance,10,0.1887,medium
+2026-12-22,size,all,small,2,12,accounting,8,0.1509,medium
+2026-12-22,size,all,small,2,12,marketing,31,0.5849,medium
+2026-12-22,size,all,small,2,12,business administration,29,0.5472,medium
+2026-12-22,size,all,medium,4,4321,accounting,3,0.2500,early
+2026-12-22,size,all,medium,4,4321,logistics,4,0.3333,early
+2026-12-22,size,all,small,4,1221,business administration,23,0.6389,early
+2026-12-22,size,all,medium,4,4321,supply chain management,3,0.2500,early
+2026-12-22,size,all,medium,4,4321,business administration,4,0.3333,early
+2026-12-22,size,all,medium,3,432,accounting,3,0.1579,early
+2026-12-22,size,all,medium,3,432,logistics,7,0.3684,early
+2026-12-22,size,all,medium,3,432,supply chain management,6,0.3158,early
+2026-12-22,size,all,medium,3,432,business administration,7,0.3684,early
+2026-12-22,size,all,medium,2,43,finance,5,0.2000,early
+2026-12-22,size,all,medium,2,43,accounting,8,0.3200,early
+2026-12-22,size,all,medium,2,43,logistics,7,0.2800,early
+2026-12-22,size,all,medium,2,43,supply chain management,6,0.2400,early
+2026-12-22,size,all,medium,2,43,business administration,8,0.3200,early
+2026-12-22,size,all,medium,3,132,logistics,6,0.3158,early
+2026-12-22,size,all,medium,3,132,manufacturing,4,0.2105,early
+2026-12-22,size,all,medium,3,132,industrial engineering,3,0.1579,early
+2026-12-22,size,all,medium,2,14,business administration,4,0.3636,early
+2026-12-22,size,all,medium,2,21,graphic design,3,0.1875,early
+2026-12-22,size,all,medium,2,21,civil engineering,4,0.2500,early
+2026-12-22,size,all,medium,2,21,marketing,4,0.2500,early
+2026-12-22,size,all,medium,2,24,taxation,3,0.0508,medium
+2026-12-22,size,all,medium,2,24,accounting,16,0.2712,medium
+2026-12-22,size,all,medium,2,24,law,3,0.0508,medium
+2026-12-22,size,all,medium,2,24,economics,5,0.0847,medium
+2026-12-22,size,all,medium,2,24,finance,17,0.2881,medium
+2026-12-22,size,all,medium,2,24,marketing,27,0.4576,medium
+2026-12-22,size,all,medium,2,24,business administration,17,0.2881,medium
+2026-12-22,size,all,small,2,33,accounting,14,0.0897,high
+2026-12-22,size,all,small,2,33,management,8,0.0513,high
+2026-12-22,size,all,small,2,33,business administration,39,0.2500,high
+2026-12-22,size,all,small,2,33,supply chain management,6,0.0385,high
+2026-12-22,size,all,small,2,33,logistics,12,0.0769,high
+2026-12-22,size,all,small,2,33,marketing,38,0.2436,high
+2026-12-22,size,all,small,2,33,sales,21,0.1346,high
+2026-12-22,size,all,small,2,33,business,18,0.1154,high
+2026-12-22,size,all,small,4,2431,digital marketing,3,0.1071,early
+2026-12-22,size,all,small,4,2431,media,3,0.1071,early
+2026-12-22,size,all,small,4,2431,communications,10,0.3571,early
+2026-12-22,size,all,small,4,2431,communication,3,0.1071,early
+2026-12-22,size,all,small,4,2431,business administration,13,0.4643,early
+2026-12-22,size,all,small,4,2431,marketing,27,0.9643,early
+2026-12-22,size,all,small,4,2431,business,6,0.2143,early
+2026-12-22,size,all,small,3,243,digital marketing,3,0.0769,early
+2026-12-22,size,all,small,3,243,media,3,0.0769,early
+2026-12-22,size,all,small,3,243,communications,10,0.2564,early
+2026-12-22,size,all,small,3,243,communication,3,0.0769,early
+2026-12-22,size,all,small,3,243,business administration,13,0.3333,early
+2026-12-22,size,all,small,3,243,marketing,29,0.7436,early
+2026-12-22,size,all,small,3,243,information technology,4,0.1026,early
+2026-12-22,size,all,small,3,243,business,8,0.2051,early
+2026-12-22,size,all,small,4,2423,management,3,0.2727,early
+2026-12-22,size,all,small,4,2423,human resources,3,0.2727,early
+2026-12-22,size,all,small,4,2423,human resource management,7,0.6364,early
+2026-12-22,size,all,small,4,2423,business administration,9,0.8182,early
+2026-12-22,size,all,small,3,242,management,3,0.2143,early
+2026-12-22,size,all,small,3,242,human resources,3,0.2143,early
+2026-12-22,size,all,small,3,242,human resource management,7,0.5000,early
+2026-12-22,size,all,small,3,242,business administration,10,0.7143,early
+2026-12-22,size,all,small,4,2411,business administration,3,0.0732,medium
+2026-12-22,size,all,small,4,2411,finance,33,0.8049,medium
+2026-12-22,size,all,small,4,2411,accounting,33,0.8049,medium
+2026-12-22,size,all,small,4,2411,auditing,4,0.0976,medium
+2026-12-22,size,all,small,2,24,digital marketing,3,0.0316,medium
+2026-12-22,size,all,small,2,24,human resources,3,0.0316,medium
+2026-12-22,size,all,small,2,24,media,3,0.0316,medium
+2026-12-22,size,all,small,2,24,communications,10,0.1053,medium
+2026-12-22,size,all,small,2,24,communication,3,0.0316,medium
+2026-12-22,size,all,small,2,24,human resource management,7,0.0737,medium
+2026-12-22,size,all,small,2,24,economics,5,0.0526,medium
+2026-12-22,size,all,small,2,24,management,4,0.0421,medium
+2026-12-22,size,all,small,2,24,business administration,27,0.2842,medium
+2026-12-22,size,all,small,2,24,marketing,29,0.3053,medium
+2026-12-22,size,all,small,2,24,information technology,4,0.0421,medium
+2026-12-22,size,all,small,2,24,business,10,0.1053,medium
+2026-12-22,size,all,small,2,24,finance,36,0.3789,medium
+2026-12-22,size,all,small,2,24,accounting,34,0.3579,medium
+2026-12-22,size,all,small,2,24,auditing,4,0.0421,medium

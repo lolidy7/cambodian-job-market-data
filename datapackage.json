@@ -1,0 +1,542 @@
+{
+  "name": "cambodian-job-market-data",
+  "title": "Cambodian Job Market Data",
+  "description": "Cambodian job market data from online job postings: which occupations employers are hiring for and what they ask for, by occupation (ISCO-08 / CSCO), sector (ISIC Rev.4 groups) and company size: skills (linked to ESCO), education, experience, seniority and fields of study. Grouped data only. Every group has at least 10 postings from at least 3 employers, no employer supplies more than half of a group, and each group carries a confidence level.",
+  "homepage": "https://github.com/lolidy7/cambodian-job-market-data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "keywords": [
+    "Cambodia",
+    "labour market",
+    "skills",
+    "job postings",
+    "ISCO",
+    "ESCO",
+    "ISIC",
+    "education"
+  ],
+  "contributors": [
+    {
+      "title": "ACHIP team",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Job postings on CamHR, JobNet and Workingna (collected by ACHIP)",
+      "path": "https://www.camhr.com"
+    },
+    {
+      "title": "ISCO-08, International Standard Classification of Occupations (ILO)",
+      "path": "https://www.ilo.org/public/english/bureau/stat/isco/isco08/"
+    },
+    {
+      "title": "CSCO, Cambodia Standard Classification of Occupations (National Institute of Statistics)",
+      "path": "https://www.nis.gov.kh"
+    },
+    {
+      "title": "ESCO v1.2, European Skills, Competences, Qualifications and Occupations (European Commission, CC BY 4.0)",
+      "path": "https://esco.ec.europa.eu"
+    },
+    {
+      "title": "ISIC Rev.4, International Standard Industrial Classification (UN)",
+      "path": "https://unstats.un.org/unsd/classifications/Econ/isic"
+    }
+  ],
+  "resources": [
+    {
+      "name": "occupation_demand",
+      "title": "Job postings by occupation",
+      "description": "Number of open postings and employers per occupation, for all employers or split by sector, company size, sector x size, or region. An occupation appears at ISCO 4, 3 and 2 digits where each passes the privacy rule. Use the most detailed level available.",
+      "schema": {
+        "primaryKey": [
+          "snapshot_date",
+          "breakdown",
+          "sector",
+          "size_band",
+          "region",
+          "isco_code"
+        ],
+        "fields": [
+          {
+            "name": "snapshot_date",
+            "type": "date",
+            "description": "Date of the snapshot: the postings that were open on the job sites that day."
+          },
+          {
+            "name": "breakdown",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "all",
+                "sector",
+                "size",
+                "sector_x_size",
+                "region"
+              ]
+            },
+            "description": "How the row is split. 'all' = all employers."
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "Sector code (see sectors), or 'all'. Agency postings and employers with unknown sector are only in the 'all' and 'region' rows."
+          },
+          {
+            "name": "size_band",
+            "type": "string",
+            "description": "small / medium / large (see size_bands), or 'all'."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "phnom_penh / other_provinces, or 'all'."
+          },
+          {
+            "name": "isco_level",
+            "type": "integer",
+            "description": "Number of digits of isco_code: 4 (unit group), 3 (minor group) or 2 (sub-major group)."
+          },
+          {
+            "name": "isco_code",
+            "type": "string",
+            "description": "ISCO-08 code. The same code is used in CSCO. Names are in occupations."
+          },
+          {
+            "name": "postings",
+            "type": "integer",
+            "description": "Open postings in the group, after removing duplicates."
+          },
+          {
+            "name": "employers",
+            "type": "integer",
+            "description": "Distinct employers posting in the group. The same company found on several sites counts once."
+          },
+          {
+            "name": "share_of_postings",
+            "type": "number",
+            "description": "postings divided by all postings in the same sector/size/region view (0-1)."
+          },
+          {
+            "name": "confidence",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "high",
+                "medium",
+                "early"
+              ]
+            },
+            "description": "high = 100+ postings from 50+ employers; medium = 40+ from 15+; early = 10+ from 3+."
+          }
+        ]
+      },
+      "path": "data/occupation_demand.csv",
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "skill_demand",
+      "title": "Skills asked for, by occupation",
+      "description": "Share of an occupation's postings that ask for each skill, in the same views as occupation_demand except region. A skill is listed only if at least 3 employers in the group ask for it.",
+      "schema": {
+        "primaryKey": [
+          "snapshot_date",
+          "breakdown",
+          "sector",
+          "size_band",
+          "isco_code",
+          "skill_id"
+        ],
+        "foreignKeys": [
+          {
+            "fields": "skill_id",
+            "reference": {
+              "resource": "skills",
+              "fields": "skill_id"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "name": "snapshot_date",
+            "type": "date"
+          },
+          {
+            "name": "breakdown",
+            "type": "string"
+          },
+          {
+            "name": "sector",
+            "type": "string"
+          },
+          {
+            "name": "size_band",
+            "type": "string"
+          },
+          {
+            "name": "isco_level",
+            "type": "integer"
+          },
+          {
+            "name": "isco_code",
+            "type": "string"
+          },
+          {
+            "name": "skill_id",
+            "type": "integer",
+            "description": "See skills for the name, type and ESCO link."
+          },
+          {
+            "name": "postings_with_skill",
+            "type": "integer",
+            "description": "Postings in the group that ask for the skill."
+          },
+          {
+            "name": "share_of_postings",
+            "type": "number",
+            "description": "postings_with_skill divided by the group's postings (0-1)."
+          },
+          {
+            "name": "confidence",
+            "type": "string",
+            "description": "Confidence of the occupation group (see occupation_demand)."
+          }
+        ]
+      },
+      "path": "data/skill_demand.csv",
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "occupation_requirements",
+      "title": "Education, experience and seniority asked for, by occupation",
+      "description": "Long format: one row per attribute value. 'not_stated' = the posting does not say.",
+      "schema": {
+        "fields": [
+          {
+            "name": "snapshot_date",
+            "type": "date"
+          },
+          {
+            "name": "breakdown",
+            "type": "string"
+          },
+          {
+            "name": "sector",
+            "type": "string"
+          },
+          {
+            "name": "size_band",
+            "type": "string"
+          },
+          {
+            "name": "isco_level",
+            "type": "integer"
+          },
+          {
+            "name": "isco_code",
+            "type": "string"
+          },
+          {
+            "name": "attribute",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "education",
+                "seniority",
+                "experience",
+                "experience_median_years"
+              ]
+            },
+            "description": "education = minimum level asked; seniority = level of the role; experience = minimum years asked, in bands; experience_median_years = median of the minimum years asked, over postings that state it."
+          },
+          {
+            "name": "value",
+            "type": "string",
+            "description": "education: none, high_school, vocational, associate, bachelor, master, doctorate, not_stated. seniority: entry, junior, mid, senior, manager, executive, not_stated. experience: 0, 1-2, 3-5, 6+, not_stated. median row: 'median'."
+          },
+          {
+            "name": "share_of_postings",
+            "type": "number",
+            "description": "Share of the group's postings with this value (0-1). Empty for the median row."
+          },
+          {
+            "name": "number_value",
+            "type": "number",
+            "description": "The median, in years, for experience_median_years. Empty otherwise."
+          },
+          {
+            "name": "confidence",
+            "type": "string"
+          }
+        ]
+      },
+      "path": "data/occupation_requirements.csv",
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "field_of_study_demand",
+      "title": "Fields of study named, by occupation",
+      "description": "Share of an occupation's postings that name each field of study (for example 'a degree in accounting or finance'). A field is listed only if at least 3 employers in the group name it. A posting can name several fields.",
+      "schema": {
+        "fields": [
+          {
+            "name": "snapshot_date",
+            "type": "date"
+          },
+          {
+            "name": "breakdown",
+            "type": "string"
+          },
+          {
+            "name": "sector",
+            "type": "string"
+          },
+          {
+            "name": "size_band",
+            "type": "string"
+          },
+          {
+            "name": "isco_level",
+            "type": "integer"
+          },
+          {
+            "name": "isco_code",
+            "type": "string"
+          },
+          {
+            "name": "field_of_study",
+            "type": "string",
+            "description": "Field as written by employers, normalised to lower case English."
+          },
+          {
+            "name": "postings_naming_field",
+            "type": "integer"
+          },
+          {
+            "name": "share_of_postings",
+            "type": "number",
+            "description": "Share of the group's postings that name the field (0-1)."
+          },
+          {
+            "name": "confidence",
+            "type": "string"
+          }
+        ]
+      },
+      "path": "data/field_of_study_demand.csv",
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "occupations",
+      "title": "Occupation codes (ISCO-08 / CSCO)",
+      "schema": {
+        "primaryKey": [
+          "isco_code"
+        ],
+        "fields": [
+          {
+            "name": "isco_code",
+            "type": "string"
+          },
+          {
+            "name": "isco_level",
+            "type": "integer"
+          },
+          {
+            "name": "parent_code",
+            "type": "string"
+          },
+          {
+            "name": "name_en",
+            "type": "string",
+            "description": "ISCO-08 English name (from ESCO)."
+          },
+          {
+            "name": "name_km",
+            "type": "string",
+            "description": "Khmer name from CSCO (National Institute of Statistics)."
+          }
+        ]
+      },
+      "path": "data/occupations.csv",
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "sectors",
+      "title": "Sector groups",
+      "schema": {
+        "primaryKey": [
+          "sector"
+        ],
+        "fields": [
+          {
+            "name": "sector",
+            "type": "string"
+          },
+          {
+            "name": "name_en",
+            "type": "string"
+          },
+          {
+            "name": "name_km",
+            "type": "string"
+          },
+          {
+            "name": "isic_sections",
+            "type": "string",
+            "description": "ISIC Rev.4 section letters in the group."
+          }
+        ]
+      },
+      "path": "data/sectors.csv",
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "size_bands",
+      "title": "Company size bands",
+      "description": "Based on Cambodia's SME framework (micro 1-10 and small 11-50 are combined as 'small').",
+      "schema": {
+        "primaryKey": [
+          "size_band"
+        ],
+        "fields": [
+          {
+            "name": "size_band",
+            "type": "string"
+          },
+          {
+            "name": "name_en",
+            "type": "string"
+          },
+          {
+            "name": "name_km",
+            "type": "string"
+          },
+          {
+            "name": "employees",
+            "type": "string"
+          }
+        ]
+      },
+      "path": "data/size_bands.csv",
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "skills",
+      "title": "Skill names, with ESCO links",
+      "description": "Standard skill names used in Cambodian postings. A skill has an ESCO link when ESCO has the same competence; Cambodia-specific skills (e.g. Khmer, NSSF, CIFRS) have none.",
+      "schema": {
+        "primaryKey": [
+          "skill_id"
+        ],
+        "fields": [
+          {
+            "name": "skill_id",
+            "type": "integer"
+          },
+          {
+            "name": "name_en",
+            "type": "string"
+          },
+          {
+            "name": "name_km",
+            "type": "string",
+            "description": "Khmer name (not yet filled in v0.1)."
+          },
+          {
+            "name": "skill_type",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "hard",
+                "soft",
+                "tool",
+                "language",
+                "certification"
+              ]
+            }
+          },
+          {
+            "name": "esco_uri",
+            "type": "string"
+          },
+          {
+            "name": "esco_label",
+            "type": "string",
+            "description": "ESCO preferred label."
+          },
+          {
+            "name": "esco_group",
+            "type": "string",
+            "description": "ESCO level-1 group, e.g. 'working with computers'."
+          }
+        ]
+      },
+      "path": "data/skills.csv",
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "dataset_releases",
+      "title": "Releases",
+      "schema": {
+        "primaryKey": [
+          "version"
+        ],
+        "fields": [
+          {
+            "name": "version",
+            "type": "string"
+          },
+          {
+            "name": "snapshot_date",
+            "type": "date"
+          },
+          {
+            "name": "built_at",
+            "type": "datetime"
+          },
+          {
+            "name": "postings",
+            "type": "integer",
+            "description": "Postings used, after removing duplicates and postings with too little text."
+          },
+          {
+            "name": "employers",
+            "type": "integer"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          }
+        ]
+      },
+      "path": "data/dataset_releases.csv",
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ],
+  "version": "v0.1",
+  "created": "2026-12-23T09:23:15+00:00"
+}

@@ -1,0 +1,693 @@
+﻿skill_id,name_en,name_km,skill_type,esco_uri,esco_label,esco_group
+1,sales,,hard,http://data.europa.eu/esco/skill/29a50780-f81b-429c-b410-7f23a492e19d,sell products,"communication, collaboration and creativity"
+2,route sales,,hard,,,
+3,customer relationship management,,hard,http://data.europa.eu/esco/skill/dc9a236c-c640-43c3-812f-269403591edb,customer relationship management,"business, administration and law"
+5,competitor analysis,,hard,,,
+6,communication,,soft,http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7,communication,generic programmes and qualifications
+7,english,,language,http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0,English,languages
+8,khmer,,language,,,
+9,microsoft office,,tool,http://data.europa.eu/esco/skill/f683ae1d-cb7c-4aa1-b9fe-205e1bd23535,use microsoft office,working with computers
+10,business development,,hard,http://data.europa.eu/esco/skill/ee7f90cc-922e-4da7-a7ae-83c2688fed10,align efforts towards business development,"communication, collaboration and creativity"
+11,data analysis,,hard,http://data.europa.eu/esco/skill/2b92a5b2-6758-4ee3-9fb4-b6387a55cc8f,perform data analysis,working with computers
+16,report writing,,soft,http://data.europa.eu/esco/skill/918f5211-b99f-4b29-9a34-6e475583ef55,write work-related reports,"communication, collaboration and creativity"
+18,teamwork,,soft,http://data.europa.eu/esco/skill/60c78287-22eb-4103-9c8c-28deaa460da0,work in teams,social and communication skills and competences
+19,work under pressure,,soft,http://data.europa.eu/esco/skill/7a147904-22b3-498a-b4d9-7bceeb86b45d,cope with stress,self-management skills and competences
+29,system administration,,hard,,,
+30,windows server,,tool,,,
+31,linux,,tool,,,
+32,cybersecurity,,hard,http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44,cyber security,services
+33,network administration,,hard,,,
+34,database administration,,hard,http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f,manage database,information skills
+35,sql,,tool,http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742,SQL,information and communication technologies (icts)
+36,penetration testing,,hard,,,
+37,incident response,,hard,,,
+41,attention to detail,,soft,http://data.europa.eu/esco/skill/83e6510b-ffeb-4aec-959c-4265fd0ff7b7,attend to detail,self-management skills and competences
+42,legal advice,,hard,http://data.europa.eu/esco/skill/ea451251-71ab-4f89-8c0d-53344ef7004f,provide legal advice,"communication, collaboration and creativity"
+44,corporate law,,hard,http://data.europa.eu/esco/skill/d77d7685-04fb-43a4-a1ac-09a10811f646,corporate law,"business, administration and law"
+45,contract drafting,,hard,,,
+46,negotiation,,soft,http://data.europa.eu/esco/skill/7954861c-86d4-4529-afbb-2c23dab9ac74,negotiate compromises,social and communication skills and competences
+47,compliance,,hard,http://data.europa.eu/esco/skill/1dae8445-12e5-423a-bb26-824010e299b9,ensure compliance with legal requirements,assisting and caring
+50,analytical thinking,,soft,http://data.europa.eu/esco/skill/4707da90-9cfc-46ca-8de0-38a0b7bfb137,think analytically,thinking skills and competences
+54,marketing,,hard,http://data.europa.eu/esco/skill/de03f4fd-c147-4477-a048-7109e5ba2d6f,marketing principles,"business, administration and law"
+55,microsoft word,,tool,http://data.europa.eu/esco/skill/81633a44-f1db-4a01-a940-804c6905e330,use word processing software,working with computers
+56,microsoft excel,,tool,http://data.europa.eu/esco/skill/1973c966-f236-40c9-b2d4-5d71a89019be,use spreadsheets software,working with computers
+66,presentation skills,,soft,http://data.europa.eu/esco/skill/fd446407-b08e-49da-b8e3-7e7c79618c3f,conduct public presentations,"communication, collaboration and creativity"
+71,problem solving,,soft,http://data.europa.eu/esco/skill/adc6dc11-3376-467b-96c5-9b0a21edc869,solve problems,thinking skills and competences
+97,strategic planning,,hard,http://data.europa.eu/esco/skill/949ced5f-7536-4614-ac60-563ffc91a2f2,strategic planning,"business, administration and law"
+98,business planning,,hard,http://data.europa.eu/esco/skill/ead58f22-0af5-467c-ac1e-b750e4e1ac6a,develop business plans,management skills
+101,market research,,hard,http://data.europa.eu/esco/skill/8770350e-746f-4adb-9556-18ca68104be6,market research,"business, administration and law"
+102,risk management,,hard,http://data.europa.eu/esco/skill/6eff134b-e34f-4d6e-a6e8-5e47cf2228d0,risk management,"business, administration and law"
+103,leadership,,soft,http://data.europa.eu/esco/skill/75d8e5d9-bef3-418b-9011-01bff9f27207,lead others,social and communication skills and competences
+104,training and development,,hard,http://data.europa.eu/esco/skill/e54ff029-1ce9-447d-a5b2-eb7283a23e6e,train employees,"communication, collaboration and creativity"
+106,decision making,,soft,http://data.europa.eu/esco/skill/d62d2b4c-a6f8-439e-8a1b-4f29ab5f2c47,make decisions,self-management skills and competences
+110,pharmaceutical product knowledge,,hard,http://data.europa.eu/esco/skill/16b1f191-eafd-4821-a08a-9f0cc4e5a71a,pharmaceutical products,health and welfare
+115,organisational skills,,soft,http://data.europa.eu/esco/skill/6b305973-8993-475f-bd8a-daf037c61401,"organise information, objects and resources",thinking skills and competences
+119,visual merchandising,,hard,,,
+121,product display,,hard,http://data.europa.eu/esco/skill/77a11321-754a-41de-b9e4-80d747f528db,organise product display,"communication, collaboration and creativity"
+122,inventory management,,hard,http://data.europa.eu/esco/skill/5aaf2780-04d7-4bbf-8b06-af36eafe8eba,inventory management rules,"business, administration and law"
+131,merchandising,,hard,http://data.europa.eu/esco/skill/51317990-9672-4635-bd76-7882718af136,merchandising techniques,"business, administration and law"
+136,accounts payable,,hard,,,
+137,accounting,,hard,http://data.europa.eu/esco/skill/ecc18804-a466-40d9-98b4-fba5cd67dd4b,accounting,"business, administration and law"
+138,account reconciliation,,hard,,,
+139,data entry,,hard,http://data.europa.eu/esco/skill/88564d2d-2dc9-4789-864a-f9cb73f389ec,maintain data entry requirements,information skills
+140,sap,,tool,,,
+146,debt collection,,hard,http://data.europa.eu/esco/skill/2fd26ae6-bd98-46c7-b1ba-8a0b52734fac,debt collection techniques,"business, administration and law"
+147,cash handling,,hard,http://data.europa.eu/esco/skill/3982571a-e9ce-442a-a4a0-fdfc97727091,manage cash desk,management skills
+150,credit control,,hard,http://data.europa.eu/esco/skill/e126f782-b4e6-4f7d-8dca-8d2e6778559b,credit control processes,"business, administration and law"
+151,dispute resolution,,soft,http://data.europa.eu/esco/skill/afd49651-9119-4327-91fc-844a6dda1254,conflict management,"business, administration and law"
+152,supply chain management,,hard,http://data.europa.eu/esco/skill/f929c89e-c363-4132-a918-e021d57b307c,supply chain management,"business, administration and law"
+153,logistics,,hard,http://data.europa.eu/esco/skill/e843973c-23dd-416a-8a9c-9e89512542fb,logistics,"business, administration and law"
+154,transport planning,,hard,,,
+156,fleet management,,hard,,,
+158,kpi management,,hard,http://data.europa.eu/esco/skill/8dcbcabe-09f7-4d11-940d-125af57bbc40,track key performance indicators,information skills
+161,telesales,,hard,http://data.europa.eu/esco/skill/16132f2b-cf61-4c53-ae8d-9023a8bab90b,telemarketing,"business, administration and law"
+162,customer service,,hard,http://data.europa.eu/esco/skill/15a33d76-4640-438d-ae64-fdc0c1d3eebc,customer service,"business, administration and law"
+172,demand forecasting,,hard,http://data.europa.eu/esco/skill/68e73bf6-2838-4705-86f4-e4bda4ac8a6f,forecast products' demand,management skills
+175,procurement,,hard,http://data.europa.eu/esco/skill/9e9a4209-c7cf-4f6e-973e-dc2ffadccc74,perform procurement processes,"communication, collaboration and creativity"
+184,cost-benefit analysis,,hard,http://data.europa.eu/esco/skill/48b68726-0fd6-4e03-a5eb-82236516ee7a,provide cost benefit analysis reports,information skills
+189,food science,,hard,http://data.europa.eu/esco/skill/78521a78-d0b6-41ca-ae11-d1af9da8a3cb,food science,"engineering, manufacturing and construction"
+194,food safety,,hard,http://data.europa.eu/esco/skill/3f4e4eab-a8e0-4aed-b8bb-79afe7c890e3,food safety principles,services
+199,technical sales,,hard,,,
+200,product knowledge,,hard,http://data.europa.eu/esco/skill/d6d3fee7-47e2-47f4-a0ec-6c75f28c6abd,product comprehension,"business, administration and law"
+201,lead generation,,hard,http://data.europa.eu/esco/skill/6d97bf55-6fb6-4795-8282-3ef915ae0bb8,prospect new customers,"communication, collaboration and creativity"
+205,interpersonal skills,,soft,,,
+215,market analysis,,hard,http://data.europa.eu/esco/skill/b011c8b4-76e1-4bbc-8bb9-1d205e7b618a,market analysis,"business, administration and law"
+221,graphic design,,hard,http://data.europa.eu/esco/skill/7fb699d9-182a-430e-b7a0-6d8ed05c284b,graphic design,arts and humanities
+222,adobe photoshop,,tool,http://data.europa.eu/esco/skill/14ced458-5f4b-495f-bd3d-9c240614bda0,Adobe Photoshop,information and communication technologies (icts)
+223,adobe illustrator,,tool,http://data.europa.eu/esco/skill/27b913f0-3c52-448b-ad27-fc6ef08fb326,Adobe Illustrator,information and communication technologies (icts)
+224,adobe indesign,,tool,,,
+225,branding,,hard,http://data.europa.eu/esco/skill/9242ad54-dc3d-41b3-9cfe-142fa8582511,brand marketing techniques,"business, administration and law"
+226,print design,,hard,,,
+227,creativity,,soft,http://data.europa.eu/esco/skill/c624c6a3-b0ba-4a31-a296-0d433fe47e41,think creatively,thinking skills and competences
+229,time management,,soft,http://data.europa.eu/esco/skill/d9013e0e-e937-43d5-ab71-0e917ee882b8,manage time,self-management skills and competences
+231,bookkeeping,,hard,http://data.europa.eu/esco/skill/faf8943c-72ff-4736-a587-25508695d6f0,maintain financial records,information skills
+232,cost accounting,,hard,http://data.europa.eu/esco/skill/c5b90c0c-3af0-4c8c-a06c-cc3ced02242c,perform cost accounting activities,management skills
+233,fixed asset management,,hard,,,
+234,general ledger,,hard,http://data.europa.eu/esco/skill/dc417e19-edb4-4401-883a-2375f67a162f,manage the general ledger,information skills
+237,taxation,,hard,http://data.europa.eu/esco/skill/d669af41-756c-48d9-a286-1443253f54b1,tax legislation,"business, administration and law"
+238,cifrs,,hard,,,
+244,accounts receivable,,hard,http://data.europa.eu/esco/skill/68b51538-b056-4cb3-bb15-ab8c3e576cc9,follow up accounts receivables,information skills
+245,payment processing,,hard,http://data.europa.eu/esco/skill/bdcac0c8-b77a-4640-9eaf-c0cf3efd1e23,process payments,management skills
+247,cash flow management,,hard,,,
+248,financial reporting,,hard,http://data.europa.eu/esco/skill/4a460161-eaea-4fe2-bd0e-164ccc635be1,financial statements,"business, administration and law"
+253,quality assurance,,hard,http://data.europa.eu/esco/skill/c7cc6dc5-d56b-4323-8e5c-47c4022f615f,quality assurance methodologies,"business, administration and law"
+254,quality control,,hard,http://data.europa.eu/esco/skill/41a3240f-58ba-44e2-a688-edeb21ea5c16,conduct quality control analysis,information skills
+256,haccp,,hard,http://data.europa.eu/esco/skill/5ba1d5b9-3f8d-46ca-bf9f-2e9ca65d1350,apply HACCP,assisting and caring
+257,iso standards,,hard,,,
+258,auditing,,hard,http://data.europa.eu/esco/skill/6a536b36-c5c7-4d10-bf67-a4fb0f8549b2,audit techniques,"business, administration and law"
+266,teaching,,hard,http://data.europa.eu/esco/skill/59eb177a-2f30-4943-8b30-5f87dd51a80d,apply teaching strategies,"communication, collaboration and creativity"
+268,classroom management,,hard,http://data.europa.eu/esco/skill/cedd0710-62ae-4ff4-89ae-ac52375f86ec,perform classroom management,management skills
+269,lesson planning,,hard,http://data.europa.eu/esco/skill/20f57a7f-b90e-4403-8c77-5ddd89b5835b,prepare lesson content,"communication, collaboration and creativity"
+270,teaching materials development,,hard,,,
+279,digital marketing,,hard,http://data.europa.eu/esco/skill/736ef286-fbd3-4e5c-a4b4-d1e2008c9898,plan digital marketing,management skills
+281,google ads,,tool,,,
+282,google analytics,,tool,http://data.europa.eu/esco/skill/1605025e-a179-421f-8f35-5b07d182a6b2,web analytics,information and communication technologies (icts)
+288,canva,,tool,http://data.europa.eu/esco/skill/a71577b2-7550-4222-88ee-dcbd2d881516,graphics editor software,information and communication technologies (icts)
+303,b2b sales,,hard,http://data.europa.eu/esco/skill/29a50780-f81b-429c-b410-7f23a492e19d,sell products,"communication, collaboration and creativity"
+311,payroll,,hard,http://data.europa.eu/esco/skill/9d916d7c-89b3-4084-a6d9-e2b0b3091404,manage payroll,management skills
+315,payment systems,,hard,,,
+316,api integration,,hard,,,
+318,google workspace,,tool,http://data.europa.eu/esco/skill/cf310cff-0d28-4dbc-9dbb-cc500a3196c2,office software,information and communication technologies (icts)
+344,mobile app development,,hard,,,
+345,java,,tool,http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389,Java (computer programming),information and communication technologies (icts)
+346,kotlin,,tool,,,
+347,swift,,tool,http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a,Swift (computer programming),information and communication technologies (icts)
+348,objective-c,,tool,http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8,Objective-C,information and communication technologies (icts)
+349,object-oriented programming,,hard,http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d,use object-oriented programming,working with computers
+350,rest api,,hard,,,
+351,git,,tool,http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f,tools for software configuration management,information and communication technologies (icts)
+352,technical documentation,,hard,http://data.europa.eu/esco/skill/2636b3d3-843e-46a9-8b4c-a9d6ca3f5a2d,provide technical documentation,management skills
+357,software testing,,hard,http://data.europa.eu/esco/skill/913e7e83-b8f8-4574-b1ca-1b38f3fd974a,execute software tests,working with computers
+360,api testing,,hard,,,
+364,oracle database,,tool,http://data.europa.eu/esco/skill/de9f85ba-e77f-48fd-8c66-f5ebaf32d655,Oracle Relational Database,information and communication technologies (icts)
+367,machine maintenance,,hard,http://data.europa.eu/esco/skill/8a4e99e0-f259-4931-888f-604cfdc15b31,perform machine maintenance,working with machinery and specialised equipment
+368,troubleshooting,,hard,http://data.europa.eu/esco/skill/334e3e49-fb02-4051-809a-f06adfdc1c40,troubleshoot,"communication, collaboration and creativity"
+369,preventive maintenance,,hard,http://data.europa.eu/esco/skill/c927ec6e-9082-4b22-afd3-0c4e219eaf73,ensure equipment maintenance,management skills
+370,root cause analysis,,hard,http://data.europa.eu/esco/skill/55514865-3066-4abd-86a9-dbe45a440882,root cause analysis,"business, administration and law"
+371,cmms,,tool,http://data.europa.eu/esco/skill/a28df07f-976c-4eb4-b29a-06161af39756,use computerised maintenance management systems,working with computers
+372,spare parts management,,hard,http://data.europa.eu/esco/skill/5d494ec9-c7d3-402e-8dde-08c2c06beae6,maintain availability of spare parts,management skills
+376,gmp,,hard,http://data.europa.eu/esco/skill/bf7a45c4-0d72-4e6e-9da7-127b2b6656b7,apply GMP,assisting and caring
+377,warehouse management,,hard,http://data.europa.eu/esco/skill/fa7be6bf-f906-4b8e-857d-48a9a7da901c,manage warehouse operations,management skills
+380,loading and unloading,,hard,http://data.europa.eu/esco/skill/c80b2f08-ab07-4632-be78-68c6ec1f3b41,perform loading and unloading operations,handling and moving
+381,stock rotation,,hard,http://data.europa.eu/esco/skill/ca55d9dd-f177-45b6-a2ee-1a4695044b76,carry out stock rotation,handling and moving
+382,5s,,hard,http://data.europa.eu/esco/skill/a276b1ad-c0b7-4b33-899c-0fbfcdbe0eee,5S methodology,"business, administration and law"
+385,lead management,,hard,,,
+390,crm software,,tool,http://data.europa.eu/esco/skill/9889b795-d755-41b2-8afd-2e3c87a65a38,use customer relationship management software,working with computers
+392,marketing strategy,,hard,http://data.europa.eu/esco/skill/08fd2839-670c-4f16-8024-97437f2035ab,plan marketing strategy,management skills
+395,marketing analytics,,hard,http://data.europa.eu/esco/skill/11c56452-fcec-4b00-9695-cca4728e5048,marketing analytics,"business, administration and law"
+398,event management,,hard,http://data.europa.eu/esco/skill/03a0ab28-ce99-4e14-baf8-a66c55da28f8,carry out event management,management skills
+399,public relations,,hard,http://data.europa.eu/esco/skill/5330b70e-16f5-43a7-a6de-18fd6a4bd063,public relations,"business, administration and law"
+400,budgeting,,hard,http://data.europa.eu/esco/skill/21c5790c-0930-4d74-b3b0-84caf5af12ea,manage budgets,management skills
+401,project management,,hard,http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388,project management,"business, administration and law"
+407,administration,,hard,http://data.europa.eu/esco/skill/8ebb2c0a-0baa-43bf-95cf-094047c57427,maintain professional administration,management skills
+416,confidentiality,,soft,http://data.europa.eu/esco/skill/8d202e22-85e9-47b1-a1e0-3296d17244cd,observe confidentiality,assisting and caring
+419,vehicle maintenance,,hard,http://data.europa.eu/esco/skill/0ea0b260-617b-4d04-bf00-988dd0b122e5,execute vehicle maintenance,handling and moving
+433,chinese,,language,http://data.europa.eu/esco/skill/1fe42b38-cd42-4fc7-ae77-14e4c9e96295,Chinese,languages
+437,early childhood education,,hard,,,
+465,social media marketing,,hard,http://data.europa.eu/esco/skill/64e09849-a7db-4d6b-a932-66264420eb97,apply social media marketing,"communication, collaboration and creativity"
+466,content creation,,hard,http://data.europa.eu/esco/skill/d822b4b2-26c7-4bd9-970d-229c6504f615,create digital content,core skills and competences
+467,loan processing,,hard,http://data.europa.eu/esco/skill/539d758d-8625-4b82-bad1-71cddead2a48,assist in loan applications,assisting and caring
+468,credit analysis,,hard,http://data.europa.eu/esco/skill/afe9c5d2-e8bd-4377-9d2d-49b9589f05f9,analyse the credit history of potential customers,information skills
+470,document verification,,hard,http://data.europa.eu/esco/skill/87d0ccdb-3aa3-4af6-94e5-c7a04791c07e,authenticate documents,assisting and caring
+471,numeracy,,hard,http://data.europa.eu/esco/skill/5dd01a1e-7ba0-4b7f-a76c-ed811c12bfde,apply numeracy skills,information skills
+472,record keeping,,hard,http://data.europa.eu/esco/skill/43b13058-68d0-40c6-8031-caf5a7b7d20c,keep task records,information skills
+483,dealer management,,hard,,,
+491,construction materials knowledge,,hard,,,
+493,product promotion,,hard,,,
+529,drawing,,hard,,,
+533,cooking,,hard,http://data.europa.eu/esco/skill/f3934441-4bff-4076-9945-e6c51a01c467,use cooking techniques,assisting and caring
+535,food preparation,,hard,http://data.europa.eu/esco/skill/4b15a965-9bb4-42f1-8e44-1024aeb0b08c,use food preparation techniques,assisting and caring
+1072,access control,,hard,,,
+1074,housekeeping,,hard,,,
+1075,cleaning,,hard,http://data.europa.eu/esco/skill/ce2dbe33-9e13-47bb-91bf-00cf799ac34c,cleaning techniques,services
+1081,health education,,hard,http://data.europa.eu/esco/skill/99c90174-eb03-4221-b1b6-1ad8b7035e15,health education,education
+1082,first aid,,hard,http://data.europa.eu/esco/skill/f7464f30-662b-4177-85a0-3df9693e9e58,first aid,health and welfare
+1084,photography,,hard,http://data.europa.eu/esco/skill/38509fa4-7c06-4a4b-9622-f521f03c37b8,photography,arts and humanities
+1085,videography,,hard,,,
+1086,camera operation,,hard,,,
+1087,lighting,,hard,,,
+1088,video editing,,hard,http://data.europa.eu/esco/skill/5ce80f97-b385-4a41-9339-a6593d0709c1,perform video editing,working with computers
+1089,adobe premiere pro,,tool,,,
+1090,adobe lightroom,,tool,http://data.europa.eu/esco/skill/d4ae4774-a81d-4255-8491-cade3580685a,Adobe Photoshop Lightroom,information and communication technologies (icts)
+1107,petty cash management,,hard,http://data.europa.eu/esco/skill/63321ecf-4fc6-44d9-88f1-5373a4f3038a,handle petty cash,management skills
+1110,accounting software,,tool,http://data.europa.eu/esco/skill/a0d79341-8398-4019-ad1b-27888ec35aaa,use accounting systems,management skills
+1121,translation,,hard,http://data.europa.eu/esco/skill/449f0945-4943-49f9-bd98-edfdfd7c00ba,translate texts,"communication, collaboration and creativity"
+1122,interpretation,,hard,http://data.europa.eu/esco/skill/8b5962d7-b195-4459-addb-d15a48cc4b64,interpret spoken language between two parties,"communication, collaboration and creativity"
+1136,computer literacy,,tool,http://data.europa.eu/esco/skill/d15ce60f-ddab-41ce-ba56-398451b77b60,have computer literacy,working with computers
+1138,shipping documentation,,hard,http://data.europa.eu/esco/skill/fce983b6-f54d-4ef3-8a20-e101c76a79a8,prepare documentation for international shipping,information skills
+1139,international trade regulations,,hard,,,
+1140,customs clearance,,hard,http://data.europa.eu/esco/skill/42ab725f-e57f-4320-a9fd-ac3d6717963d,ensure customs compliance,assisting and caring
+1141,shipment tracking,,hard,http://data.europa.eu/esco/skill/3d913cd3-4ba3-4be9-8b35-4ad0de5ccb60,track shipments,information skills
+1148,logistics software,,tool,,,
+1152,import export procedures,,hard,http://data.europa.eu/esco/skill/c4118654-695f-44bc-b9d3-1b26f3a955f8,international import export regulations,"business, administration and law"
+1163,material planning,,hard,,,
+1164,production planning,,hard,http://data.europa.eu/esco/skill/2a778aeb-f246-4f03-9a96-c60183001037,schedule production,management skills
+1165,production management,,hard,,,
+1187,microsoft powerpoint,,tool,http://data.europa.eu/esco/skill/234aeb8d-56c3-4531-9193-1c5e6a8d16cb,use presentation software,working with computers
+1251,copywriting,,hard,http://data.europa.eu/esco/skill/ce592b28-4467-4908-b2e6-64bbe18da631,perform copywriting,"communication, collaboration and creativity"
+1265,driving,,hard,http://data.europa.eu/esco/skill/2a82241a-216e-44d8-bb50-6b9a0ef82084,drive vehicles,working with machinery and specialised equipment
+1266,driving licence,,certification,http://data.europa.eu/esco/skill/2a82241a-216e-44d8-bb50-6b9a0ef82084,drive vehicles,working with machinery and specialised equipment
+1313,sales management,,hard,,,
+1325,tiktok ads,,tool,,,
+1329,seo,,hard,http://data.europa.eu/esco/skill/eda4d727-4374-49af-ace4-118c7c906835,search engine optimisation,"business, administration and law"
+1330,sem,,hard,,,
+1331,content marketing,,hard,http://data.europa.eu/esco/skill/b0560439-14eb-41d1-aa53-1938efc24123,content marketing strategy,"business, administration and law"
+1332,email marketing,,hard,http://data.europa.eu/esco/skill/36931cb7-ca3f-4be1-8428-f38eefc8e1ed,execute email marketing,"communication, collaboration and creativity"
+1345,motion graphics,,hard,http://data.europa.eu/esco/skill/8afe68ff-b261-4fa8-ab25-bb30b0e5c292,motion graphics,arts and humanities
+1352,adobe after effects,,tool,,,
+1353,figma,,tool,,,
+1355,html,,tool,http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26,use markup languages,working with computers
+1360,sales forecasting,,hard,http://data.europa.eu/esco/skill/146eccdc-c52a-4d61-9406-3af617caa7d6,forecast sales over periods of time,information skills
+1372,real estate sales,,hard,,,
+1379,social media,,tool,http://data.europa.eu/esco/skill/5303169c-75d6-4751-9136-a4b88343388c,social media management,"business, administration and law"
+1408,invoicing,,hard,http://data.europa.eu/esco/skill/e3e42d54-78bd-4337-aa87-bb31a7670c9a,issue sales invoices,management skills
+1420,performance management,,hard,http://data.europa.eu/esco/skill/8a98707e-b2ee-48fe-9f36-e47e3555ecf7,evaluate employees work,management skills
+1428,minute taking,,hard,,,
+1429,travel arrangement,,hard,http://data.europa.eu/esco/skill/382ed835-8958-4d86-8471-cff55c6df3e7,organise travel arrangements for staff,"communication, collaboration and creativity"
+1439,electrical maintenance,,hard,http://data.europa.eu/esco/skill/386774ac-fe5b-431a-b485-9aec0bf5c09e,maintain electrical equipment,working with machinery and specialised equipment
+1440,electrical troubleshooting,,hard,,,
+1442,electrical safety,,hard,,,
+1447,structural design,,hard,,,
+1448,site supervision,,hard,http://data.europa.eu/esco/skill/fc1a75bb-70e3-4005-881f-7709bf7b0ed4,monitor construction site,information skills
+1449,construction management,,hard,,,
+1451,autocad,,tool,http://data.europa.eu/esco/skill/a2b5dcf3-5b6a-453d-876c-cff540c0faf1,CAD software,information and communication technologies (icts)
+1474,thai,,language,,,
+1574,change management,,hard,http://data.europa.eu/esco/skill/3c03ee71-4a23-448f-b79e-81fd75d27dca,apply change management,management skills
+1581,invoice verification,,hard,,,
+1582,bank reconciliation,,hard,,,
+1587,erp systems,,tool,,,
+1604,adaptability,,soft,http://data.europa.eu/esco/skill/49de9958-2aa4-4eef-a89d-fe5d5bcd28c4,adapt to change,self-management skills and competences
+1605,integrity,,soft,http://data.europa.eu/esco/skill/bcf002ce-90f8-42e5-ac1b-5dba208639b0,demonstrate trustworthiness,social and communication skills and competences
+1607,stock counting,,hard,,,
+1611,document management,,hard,http://data.europa.eu/esco/skill/ea1bf5e5-e7f0-4d2c-a415-1c39c00512b1,document management,"social sciences, journalism and information"
+1621,prepare tax returns,,hard,http://data.europa.eu/esco/skill/22a173f5-868c-4d82-87e6-beed500ce070,prepare tax returns forms,information skills
+1622,gdt e-filing,,tool,,,
+1623,quickbooks,,tool,,,
+1636,fixed asset accounting,,hard,,,
+1637,month-end closing,,hard,,,
+1667,customs procedures,,hard,http://data.europa.eu/esco/skill/42ab725f-e57f-4320-a9fd-ac3d6717963d,ensure customs compliance,assisting and caring
+1681,recruitment,,hard,http://data.europa.eu/esco/skill/496932f1-0b6b-4f73-9432-d95c7ddcd43b,recruit employees,management skills
+1687,student assessment,,hard,http://data.europa.eu/esco/skill/6fe019dd-027f-45f3-b19c-d27f7ae00980,assess students,management skills
+1699,human resource management,,hard,http://data.europa.eu/esco/skill/e437eba1-3e22-41f2-8703-741e94785cba,human resource management,"business, administration and law"
+1705,financial analysis,,hard,http://data.europa.eu/esco/skill/99571e68-801f-49af-a897-5f75996642e1,financial analysis,"business, administration and law"
+1706,cold calling,,hard,http://data.europa.eu/esco/skill/16132f2b-cf61-4c53-ae8d-9023a8bab90b,telemarketing,"business, administration and law"
+1736,business analysis,,hard,http://data.europa.eu/esco/skill/633a3637-2c6b-40ae-ac38-289eb2a62aa6,business analysis,"business, administration and law"
+1738,user acceptance testing,,hard,,,
+1746,ai tools,,tool,,,
+1755,internal controls,,hard,,,
+1756,labour law,,hard,http://data.europa.eu/esco/skill/b3f22ab4-b553-439d-80a2-5b8ae6d11e0d,labour law,"business, administration and law"
+1759,hotel pms,,tool,,,
+1760,acca,,certification,,,
+1766,vendor management,,hard,http://data.europa.eu/esco/skill/fe1ec582-d63b-466c-9149-e7fc4fe93e22,supplier management,"business, administration and law"
+1770,cost control,,hard,,,
+1771,contract management,,hard,http://data.europa.eu/esco/skill/92721092-fe7c-4689-96bd-4f02385bc0e7,manage contracts,"communication, collaboration and creativity"
+1781,inventory management software,,tool,,,
+1802,korean,,language,http://data.europa.eu/esco/skill/f9bc2890-d1f2-4a83-bd7b-b150a7679c79,Korean,languages
+1817,event planning,,hard,http://data.europa.eu/esco/skill/a4b7f1be-7058-45e4-ac90-66580499187f,plan events,management skills
+1818,employee engagement,,hard,,,
+1846,plumbing,,hard,,,
+1851,adult learning,,hard,http://data.europa.eu/esco/skill/60856bbb-e5db-4398-babb-300a24a7fe97,adult education,education
+1852,training evaluation,,hard,,,
+1859,distributor management,,hard,,,
+1861,sales planning,,hard,,,
+1868,security patrol,,hard,http://data.europa.eu/esco/skill/e95dc989-ae49-49c6-bfc4-9aef35e92f35,patrol areas,assisting and caring
+1869,incident reporting,,hard,http://data.europa.eu/esco/skill/3fa8e226-4f06-4efb-8abe-26dbc1f5c085,maintain incident reporting records,information skills
+1879,employee relations,,hard,,,
+1883,conflict resolution,,soft,http://data.europa.eu/esco/skill/0ee94af1-b445-4973-9c3f-459fab250342,apply conflict management,"communication, collaboration and creativity"
+1902,goods receiving,,hard,http://data.europa.eu/esco/skill/2cae39d6-78c2-4ce3-bee8-628504371463,receive goods,handling and moving
+1907,warehouse management system,,tool,http://data.europa.eu/esco/skill/7c821387-b428-4f75-b5a7-7b038aa81cfd,use a warehouse management system,working with computers
+1913,forecasting,,hard,,,
+1914,financial modelling,,hard,,,
+1916,variance analysis,,hard,,,
+1920,power bi,,tool,http://data.europa.eu/esco/skill/65e58886-bd1e-4c5b-8ca5-8d9b353c8aa1,data visualisation software,information and communication technologies (icts)
+1928,key account management,,hard,,,
+1976,brand management,,hard,http://data.europa.eu/esco/skill/ab5c3fac-238f-4006-a122-1114082a2f46,supervise brand management,management skills
+1977,marketing planning,,hard,http://data.europa.eu/esco/skill/08fd2839-670c-4f16-8024-97437f2035ab,plan marketing strategy,management skills
+1980,trade marketing,,hard,,,
+1991,social media advertising,,hard,http://data.europa.eu/esco/skill/64e09849-a7db-4d6b-a932-66264420eb97,apply social media marketing,"communication, collaboration and creativity"
+2012,event coordination,,hard,http://data.europa.eu/esco/skill/2111dff8-f830-46ad-80ce-7885893b3134,coordinate events,management skills
+2031,go-to-market strategy,,hard,http://data.europa.eu/esco/skill/62bf2e21-2613-47f1-a624-fe0fc925e671,market entry strategies,"business, administration and law"
+2032,campaign management,,hard,http://data.europa.eu/esco/skill/9c6e951f-aa88-4890-983d-e7a6ee49f5bb,plan marketing campaigns,management skills
+2037,partnership management,,hard,,,
+2045,lean manufacturing,,hard,http://data.europa.eu/esco/skill/82fea746-853f-4f1b-8ab7-55de8619cccd,lean manufacturing,"business, administration and law"
+2065,cctv monitoring,,hard,http://data.europa.eu/esco/skill/b0288eea-74b3-460a-8ac5-edc4ba70b75c,manage closed-circuit television system,working with computers
+2076,cloud computing,,hard,http://data.europa.eu/esco/skill/bd14968e-e409-45af-b362-3495ed7b10e0,cloud technologies,information and communication technologies (icts)
+2083,python,,tool,http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d,Python (computer programming),information and communication technologies (icts)
+2085,terraform,,tool,,,
+2086,cloud certification,,certification,,,
+2093,freight forwarding,,hard,,,
+2103,firewall management,,hard,http://data.europa.eu/esco/skill/e5b5053e-0ef6-4c4e-a3f2-42f955f4322c,implement a firewall,working with computers
+2104,siem,,tool,,,
+2109,iso 27001,,hard,,,
+2110,disaster recovery,,hard,http://data.europa.eu/esco/skill/64852ade-6ae1-4760-ba4a-976bf07ca255,manage disaster recovery plans,management skills
+2113,comptia security+,,certification,,,
+2114,cissp,,certification,,,
+2147,javascript,,tool,http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7,JavaScript,information and communication technologies (icts)
+2149,postgresql,,tool,http://data.europa.eu/esco/skill/a8d07b5a-c1a1-42c6-9d53-db9c7a2ca996,PostgreSQL,information and communication technologies (icts)
+2150,api development,,hard,,,
+2151,software development,,hard,,,
+2164,coaching,,soft,http://data.europa.eu/esco/skill/0cc9c234-f817-4f4c-908a-4d28fe3b0f4a,coach employees,"communication, collaboration and creativity"
+2215,content strategy,,hard,http://data.europa.eu/esco/skill/b0560439-14eb-41d1-aa53-1938efc24123,content marketing strategy,"business, administration and law"
+2217,meta business suite,,tool,,,
+2249,product demonstration,,hard,http://data.europa.eu/esco/skill/de7b8c6c-9ed4-4776-924c-4265dd1d9cde,demonstrate products' features,"communication, collaboration and creativity"
+2254,it support,,hard,,,
+2280,photo editing,,hard,http://data.europa.eu/esco/skill/df11ab22-3c40-4dc8-ab0c-e9f41e62449e,edit photographs,working with computers
+2317,typography,,hard,http://data.europa.eu/esco/skill/080a3bf6-c8e8-481e-b97e-8fbc964ebab7,typography,arts and humanities
+2342,sales team management,,hard,http://data.europa.eu/esco/skill/0bfb44c7-c412-49ed-aab4-e33d0dd3b265,manage sales teams,management skills
+2418,continuous improvement,,hard,http://data.europa.eu/esco/skill/0550431f-9c8b-4204-9c45-59bc5feacf06,continuous improvement philosophies,"business, administration and law"
+2424,banking regulations,,hard,,,
+2436,feasibility studies,,hard,http://data.europa.eu/esco/skill/d74df140-eb69-43e2-bac9-1cafc824d702,execute feasibility study,information skills
+2445,account management,,hard,,,
+2450,stakeholder management,,soft,http://data.europa.eu/esco/skill/1af2db15-2af9-44dd-9639-bf1fc69d4c34,manage relationships with stakeholders,"communication, collaboration and creativity"
+2455,ui/ux design,,hard,,,
+2457,prototyping,,hard,http://data.europa.eu/esco/skill/ed1d8bd4-cd2a-4c64-b665-56d70651026c,Prototyping development,information and communication technologies (icts)
+2486,workforce planning,,hard,,,
+2493,hris,,tool,,,
+2495,import export documentation,,hard,http://data.europa.eu/esco/skill/0959a14b-9743-4d71-93ba-a1fefa56e5ae,create import-export commercial documentation,"communication, collaboration and creativity"
+2521,interior design,,hard,,,
+2522,space planning,,hard,http://data.europa.eu/esco/skill/65ce30a8-8190-4ed9-9903-68f1c6eb1b0a,plan allocation of space,management skills
+2526,sketchup,,tool,http://data.europa.eu/esco/skill/97965983-0da4-4902-9daf-d5cd2693ef73,3D modelling,"natural sciences, mathematics and statistics"
+2527,3ds max,,tool,,,
+2528,revit,,tool,,,
+2548,retail operations,,hard,,,
+2551,complaint handling,,hard,http://data.europa.eu/esco/skill/28d715e3-3e5b-4fb6-8dd2-4be4919c8587,handle customer complaints,"communication, collaboration and creativity"
+2560,3d modelling,,hard,http://data.europa.eu/esco/skill/97965983-0da4-4902-9daf-d5cd2693ef73,3D modelling,"natural sciences, mathematics and statistics"
+2561,technical drawing,,hard,http://data.europa.eu/esco/skill/59ea80e1-463a-4dba-82c6-d0b6d577d532,technical drawings,"engineering, manufacturing and construction"
+2572,supplier evaluation,,hard,http://data.europa.eu/esco/skill/96ec2d53-4f41-4172-8ef2-70742c4bb540,assess supplier risks,information skills
+2579,vietnamese,,language,http://data.europa.eu/esco/skill/bf60009d-8afb-4306-9b0d-cfe2f66ab08f,Vietnamese,languages
+2602,vulnerability assessment,,hard,,,
+2607,pci dss,,hard,,,
+2618,inventory accounting,,hard,,,
+2628,cpa,,certification,,,
+2660,trade promotion,,hard,,,
+2662,distribution channel management,,hard,http://data.europa.eu/esco/skill/5a5adfe3-5afe-4a24-b9a8-cee8481995e7,manage distribution channels,management skills
+2677,social media analytics,,hard,,,
+2679,capcut,,tool,,,
+2687,compensation and benefits,,hard,,,
+2690,attendance management,,hard,http://data.europa.eu/esco/skill/a8fe6eae-cfc1-4580-ad12-f325e8c2b21b,keep records of attendance,information skills
+2703,asset management,,hard,http://data.europa.eu/esco/skill/b02b38c4-d46d-44da-9479-1310060bd74d,asset management,"business, administration and law"
+2704,fire safety,,hard,http://data.europa.eu/esco/skill/61268e22-9367-4c3b-91d9-b651e4c142e2,fire safety regulations,services
+2733,calendar management,,hard,,,
+2864,tendering,,hard,http://data.europa.eu/esco/skill/2c4b6914-4b97-4e35-85cb-e6602a8bb04a,carry out tendering,management skills
+2876,japanese,,language,http://data.europa.eu/esco/skill/39c675c4-af13-49db-bbed-cf762102f85e,Japanese,languages
+3005,product testing,,hard,http://data.europa.eu/esco/skill/371d57e6-cc5f-4fc0-9c0c-58feb595cc5b,perform product testing,information skills
+3052,product development,,hard,,,
+3063,customs documentation,,hard,,,
+3098,route planning,,hard,,,
+3108,data visualization,,hard,http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389,deliver visual presentation of data,"communication, collaboration and creativity"
+3160,vehicle inspection,,hard,,,
+3188,hardware troubleshooting,,hard,http://data.europa.eu/esco/skill/744442ac-c157-4350-8be0-ce454df4f5c5,perform ICT troubleshooting,working with computers
+3189,software installation,,hard,http://data.europa.eu/esco/skill/c8de8023-ab8a-402b-a828-b2b57cd3b2f7,install software,working with computers
+3192,network troubleshooting,,hard,http://data.europa.eu/esco/skill/744442ac-c157-4350-8be0-ce454df4f5c5,perform ICT troubleshooting,working with computers
+3207,student counselling,,soft,http://data.europa.eu/esco/skill/f7940b22-764a-43f0-9642-f60f5897109b,counsel students,"communication, collaboration and creativity"
+3215,curriculum development,,hard,http://data.europa.eu/esco/skill/7ee872de-db39-4ae3-8e19-75d1a2cdf697,develop learning curriculum,management skills
+3230,curriculum planning,,hard,http://data.europa.eu/esco/skill/7ee872de-db39-4ae3-8e19-75d1a2cdf697,develop learning curriculum,management skills
+3240,medical diagnosis,,hard,,,
+3243,prescribing medication,,hard,http://data.europa.eu/esco/skill/8eab4e4f-03f8-4a66-a830-ec4e5db43253,prescribe medication,assisting and caring
+3245,patient care,,hard,,,
+3260,operations management,,hard,http://data.europa.eu/esco/skill/2d140a3a-45a6-4248-80dd-b3760ebc9cc6,operations management,"business, administration and law"
+3311,tender preparation,,hard,http://data.europa.eu/esco/skill/6789d5a3-34ca-4417-bb93-331319b01da3,draft tender documentation,information skills
+3334,staff scheduling,,hard,http://data.europa.eu/esco/skill/85aa1871-db96-42f7-801f-c39f924de2d7,plan shifts of employees,management skills
+3364,project sales,,hard,,,
+3369,pricing strategy,,hard,http://data.europa.eu/esco/skill/1c460d2d-90c6-4fc9-ad49-febb6e15605a,pricing strategies,"business, administration and law"
+3385,sales analysis,,hard,http://data.europa.eu/esco/skill/2dd6ecdf-8a08-438b-8b4b-e0374f7b523b,carry out sales analysis,information skills
+3392,network monitoring,,hard,,,
+3419,quotation preparation,,hard,http://data.europa.eu/esco/skill/2206af0c-3deb-48c5-a544-b9983d347da3,answer requests for quotation,"communication, collaboration and creativity"
+3506,proposal writing,,hard,,,
+3510,database management,,hard,http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f,manage database,information skills
+3589,financial forecasting,,hard,http://data.europa.eu/esco/skill/4b2db903-cd8e-48ce-97fb-a92db4def54e,financial forecasting,"business, administration and law"
+3593,cost estimation,,hard,,,
+3602,building codes,,hard,http://data.europa.eu/esco/skill/615cfc39-797f-4229-8e92-159fcf8f3030,building codes,"engineering, manufacturing and construction"
+3608,microsoft project,,tool,,,
+3613,pmp,,certification,,,
+3670,legal research,,hard,http://data.europa.eu/esco/skill/a8585efe-4011-47b2-9aed-cd01bd3652c0,legal research,"business, administration and law"
+3675,microsoft outlook,,tool,http://data.europa.eu/esco/skill/f683ae1d-cb7c-4aa1-b9fe-205e1bd23535,use microsoft office,working with computers
+3711,pos systems,,tool,http://data.europa.eu/esco/skill/0cb013af-6dd9-4fb2-b34e-63dda1a5cf82,operate cash register,management skills
+3731,shipment coordination,,hard,,,
+3732,export documentation,,hard,http://data.europa.eu/esco/skill/0959a14b-9743-4d71-93ba-a1fefa56e5ae,create import-export commercial documentation,"communication, collaboration and creativity"
+3795,food and beverage service,,hard,http://data.europa.eu/esco/skill/ecb34d35-867f-4b7e-97cb-0ff2f1710857,provide food and beverages,assisting and caring
+3797,order taking,,hard,,,
+3811,table setting,,hard,,,
+3860,onboarding,,hard,http://data.europa.eu/esco/skill/9d9ba780-4aa2-43d2-888c-95a41a713fb9,introduce new employees,management skills
+3872,order processing,,hard,http://data.europa.eu/esco/skill/ec66b111-d8d0-4516-88ba-ee0b6fe6f695,process customer orders,management skills
+3907,online advertising,,hard,http://data.europa.eu/esco/skill/750f86d2-18be-4015-84b1-d4a26d9b2d88,online ads campaign techniques,"business, administration and law"
+3915,policy development,,hard,,,
+3925,incident management,,hard,,,
+3933,treasury management,,hard,,,
+3949,employment contracts,,hard,,,
+3964,hr certification,,certification,,,
+3990,hydraulic systems,,hard,http://data.europa.eu/esco/skill/68e66ed6-a171-4350-8ec1-2cfc4cae50e4,hydraulics,"engineering, manufacturing and construction"
+3993,mechanical troubleshooting,,hard,http://data.europa.eu/esco/skill/334e3e49-fb02-4051-809a-f06adfdc1c40,troubleshoot,"communication, collaboration and creativity"
+4003,bill of quantities,,hard,,,
+4050,routing and switching,,hard,http://data.europa.eu/esco/skill/0da6cab1-0ee9-4391-a299-f71fbf21db56,ICT network routing,information and communication technologies (icts)
+4052,network security,,hard,,,
+4056,data center management,,hard,,,
+4059,ccna,,certification,,,
+4075,aml/cft,,hard,,,
+4078,fraud investigation,,hard,http://data.europa.eu/esco/skill/541cdc23-1eec-4520-81fc-3392eaf538ed,fraud detection,services
+4085,traffic regulations,,hard,http://data.europa.eu/esco/skill/48f480aa-c9a8-4552-b1c5-e94330912257,road traffic laws,"business, administration and law"
+4108,emergency response,,hard,http://data.europa.eu/esco/skill/445b65c5-5b16-4f66-94ce-f2a7f49f9ee7,manage emergency procedures,management skills
+4142,cost analysis,,hard,,,
+4152,gaap,,hard,,,
+4203,cambodian tax law,,hard,,,
+4275,incoterms,,hard,,,
+4390,training needs analysis,,hard,http://data.europa.eu/esco/skill/4dafe480-f2ae-46b5-bd5e-8d4e538f50c7,identify training needs,management skills
+4392,sop development,,hard,,,
+4395,facilities management,,hard,http://data.europa.eu/esco/skill/50f5e41d-7ce3-481b-aed7-ee9484545bc4,facilities management in the organisation,"business, administration and law"
+4398,microsoft visio,,tool,http://data.europa.eu/esco/skill/86f7126d-97fd-4da5-be96-d1cf6ecd54e6,Microsoft Visio,information and communication technologies (icts)
+4505,purchase order processing,,hard,http://data.europa.eu/esco/skill/73225018-7139-433b-bdba-2b90774761d9,issue purchase orders,management skills
+4506,supplier sourcing,,hard,http://data.europa.eu/esco/skill/11747665-0e98-4f27-bd0d-536862cd5746,identify suppliers,management skills
+4520,raw materials knowledge,,hard,,,
+4536,scheduling,,hard,http://data.europa.eu/esco/skill/c73ea1b8-e121-4f91-b8f0-dee4ee28d6ec,plan schedule,management skills
+4537,correspondence management,,hard,http://data.europa.eu/esco/skill/ab821cc3-a0cb-4fcc-b4c0-bf7c96352cbf,maintain correspondence records,information skills
+4557,meeting coordination,,hard,http://data.europa.eu/esco/skill/906c9e66-bdee-4f8e-93d7-88d9fcf39a0a,fix meetings,management skills
+4593,training coordination,,hard,,,
+4650,construction industry knowledge,,hard,http://data.europa.eu/esco/skill/fe77f9ca-7bd2-4a68-98f4-8463a4fb8301,construction industry,"engineering, manufacturing and construction"
+4734,maintenance planning,,hard,http://data.europa.eu/esco/skill/649b00ec-a70d-4b3a-ae2e-5662964b0fb8,plan maintenance activities,management skills
+4735,project scheduling,,hard,,,
+4744,stock reconciliation,,hard,,,
+5052,cash management,,hard,,,
+5126,p&l management,,hard,,,
+5153,networking,,soft,http://data.europa.eu/esco/skill/bf5d77ad-e18c-48d8-83f0-bc79c011c74a,develop professional network,"communication, collaboration and creativity"
+5245,typing,,hard,http://data.europa.eu/esco/skill/d181042e-c531-4461-af7c-4071c53418fe,type on electronic devices,information skills
+5460,subcontractor management,,hard,,,
+10512,contract review,,hard,http://data.europa.eu/esco/skill/ed008ded-ce2a-449c-89cc-c559cf66ed1f,review completed contracts,information skills
+10568,process mapping,,hard,,,
+10677,school management,,hard,,,
+10681,learning management systems,,tool,http://data.europa.eu/esco/skill/6c80d53c-d8c9-41fe-998f-091fca208834,learning management systems,"business, administration and law"
+10692,candidate sourcing,,hard,,,
+10693,employer branding,,hard,,,
+10736,sales reporting,,hard,http://data.europa.eu/esco/skill/b0565bd9-29c8-42f6-b174-702970fc2f4f,produce sales reports,information skills
+10788,laboratory testing,,hard,http://data.europa.eu/esco/skill/0b917c3e-e49f-40d9-8f95-3bc8e9c06fd2,perform laboratory tests,working with machinery and specialised equipment
+10799,hr administration,,hard,,,
+10813,inventory reporting,,hard,,,
+10823,3d rendering,,hard,http://data.europa.eu/esco/skill/e8171178-9a60-40a6-ad3b-510e10cfebad,render 3D images,"communication, collaboration and creativity"
+10826,site measurement,,hard,,,
+10839,hr policy development,,hard,,,
+10847,iso 9001,,hard,,,
+10877,mep systems,,hard,,,
+10921,property management,,hard,,,
+10923,tenant relations,,hard,http://data.europa.eu/esco/skill/fe6a2b76-95f5-48b0-b120-a77d7d66794a,communicate with tenants,"communication, collaboration and creativity"
+10927,site inspection,,hard,,,
+10936,cambridge curriculum,,hard,,,
+10955,account opening,,hard,http://data.europa.eu/esco/skill/4ab4e298-4e35-4e2e-938c-da2c1e11864c,create banking accounts,management skills
+11023,e-commerce,,hard,http://data.europa.eu/esco/skill/b1272de4-1f5f-408b-8b26-061f2550fc72,e-commerce systems,information and communication technologies (icts)
+11094,sales strategy,,hard,http://data.europa.eu/esco/skill/b99aa3b8-0066-46b2-a027-30afae444ad8,implement sales strategies,"communication, collaboration and creativity"
+11097,channel management,,hard,http://data.europa.eu/esco/skill/4ffec20b-5bbb-47a2-bed5-eb70c4cbb572,manage sales channels,information skills
+11107,product launch,,hard,,,
+11116,front desk operations,,hard,http://data.europa.eu/esco/skill/20697183-d42a-45fc-b8ad-03e49bdb7d9e,manage front operations,management skills
+11148,incident investigation,,hard,,,
+11151,safety inspection,,hard,http://data.europa.eu/esco/skill/36e9c099-614e-44f1-ab0a-5e6fda4a0763,undertake inspections,information skills
+11163,health and safety,,hard,http://data.europa.eu/esco/skill/198b614d-a9af-46f5-b3fd-2672b401dd8e,health and safety in the workplace,services
+11192,manufacturing processes,,hard,http://data.europa.eu/esco/skill/3786b61f-f22e-48d1-af8d-ad4c354534db,manufacturing processes,"engineering, manufacturing and construction"
+11508,pl/sql,,tool,,,
+11510,sql server,,tool,http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead,SQL Server,information and communication technologies (icts)
+11514,machine learning,,hard,http://data.europa.eu/esco/skill/3a2d5b45-56e4-4f5a-a55a-4a4a65afdc43,machine learning,information and communication technologies (icts)
+11515,data pipelines,,hard,,,
+11517,version control,,tool,http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f,tools for software configuration management,information and communication technologies (icts)
+11518,fraud detection,,hard,http://data.europa.eu/esco/skill/541cdc23-1eec-4520-81fc-3392eaf538ed,fraud detection,services
+11520,mentoring,,soft,http://data.europa.eu/esco/skill/a584a638-a2c0-4b3c-bdf3-a64f87225be9,mentor individuals,"communication, collaboration and creativity"
+11548,regulatory reporting,,hard,,,
+11559,it audit,,hard,http://data.europa.eu/esco/skill/7e1f9657-ab4e-407c-842f-b846197060e3,execute ICT audits,information skills
+11665,field sales,,hard,,,
+11708,risk assessment,,hard,http://data.europa.eu/esco/skill/594bd121-9614-4e87-9ecf-6ccb95507efe,draw up risk assessment,information skills
+11802,mechanical systems,,hard,http://data.europa.eu/esco/skill/69bece91-c806-42ad-bde4-db28c7f8fc4b,mechanical systems,"engineering, manufacturing and construction"
+11824,brand strategy,,hard,,,
+11827,advertising,,hard,http://data.europa.eu/esco/skill/aba1f05b-f312-47d8-be71-7c574134de8f,advertising techniques,"business, administration and law"
+11848,mathematics,,hard,http://data.europa.eu/esco/skill/4339176e-3acd-4f7f-a5d9-445bee3d23f2,mathematics,"natural sciences, mathematics and statistics"
+11863,tesol,,certification,,,
+11869,childcare,,hard,,,
+11898,patience,,soft,http://data.europa.eu/esco/skill/1bb3a4b7-c0e4-434a-850d-0d2874a9c251,exercise patience,management skills
+11912,video production,,hard,,,
+11925,staff supervision,,hard,http://data.europa.eu/esco/skill/9601b2a8-68e4-4906-9306-a23679b8f0b0,supervise staff,management skills
+11937,welding,,hard,http://data.europa.eu/esco/skill/530cb489-d900-46ab-9350-4d50ccd49eea,welding techniques,"engineering, manufacturing and construction"
+12006,door-to-door sales,,hard,,,
+12034,appointment scheduling,,hard,,,
+12035,telephone handling,,hard,http://data.europa.eu/esco/skill/de2f0ce8-f8d6-48c5-a213-4d065251cecf,communicate by telephone,"communication, collaboration and creativity"
+12069,filing,,hard,http://data.europa.eu/esco/skill/3d427a49-4f85-42cd-8a92-62d4a34f41a1,file documents,information skills
+12162,email,,tool,http://data.europa.eu/esco/skill/debef2fc-7af4-4bff-ac92-4d0317915a84,electronic communication,"engineering, manufacturing and construction"
+12187,kpi development,,hard,,,
+12225,user training,,hard,,,
+12233,test automation,,hard,http://data.europa.eu/esco/skill/7557f0f4-b8bc-4ac0-b91e-222ab1ba744f,tools for ICT test automation,information and communication technologies (icts)
+12239,jira,,tool,,,
+12241,ci/cd,,hard,,,
+12323,kitchen management,,hard,,,
+12327,food cost control,,hard,,,
+12426,coffee preparation,,hard,,,
+12512,price analysis,,hard,,,
+12569,active listening,,soft,http://data.europa.eu/esco/skill/a17286c5-238d-4f0b-bc24-29e9121345de,listen actively,"communication, collaboration and creativity"
+12582,route knowledge,,hard,http://data.europa.eu/esco/skill/7bf0c60a-9303-414b-a43c-21c28a98d4ff,geographical routes,"natural sciences, mathematics and statistics"
+12588,storytelling,,soft,,,
+12669,scriptwriting,,hard,,,
+12676,facebook ads,,tool,,,
+12678,influencer marketing,,hard,,,
+12716,fire protection systems,,hard,http://data.europa.eu/esco/skill/ccde26f3-e822-4b6a-94a1-39af4ae41fed,fire-fighting systems,services
+12730,web development,,hard,http://data.europa.eu/esco/skill/69bbd53f-fbb0-4476-b4b2-ef7844464e28,web programming,information and communication technologies (icts)
+12732,css,,tool,http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777,CSS,information and communication technologies (icts)
+12734,system integration,,hard,http://data.europa.eu/esco/skill/6fa1c2c0-a012-4ca0-9642-e01569ba322c,ICT system integration,information and communication technologies (icts)
+12914,print production,,hard,,,
+12934,tax compliance,,hard,,,
+12953,product management,,hard,http://data.europa.eu/esco/skill/29fb886c-6be0-4e93-9ea1-232881f2092a,plan product management,management skills
+12977,interviewing,,hard,http://data.europa.eu/esco/skill/324f0243-1a21-4f5c-9f71-52eebc2596ed,interview techniques,"social sciences, journalism and information"
+13015,performance appraisal,,hard,,,
+13127,medical device knowledge,,hard,http://data.europa.eu/esco/skill/df958b10-9e1c-4a80-9170-5572a5366e84,medical devices,health and welfare
+13207,process improvement,,hard,http://data.europa.eu/esco/skill/75b30aeb-34c0-40f4-b77d-271d75a98b14,improve business processes,management skills
+13270,food product knowledge,,hard,,,
+13271,restaurant operations,,hard,http://data.europa.eu/esco/skill/c2fdfd64-6bdb-4ebc-b763-0a5d3eaa1ffe,manage restaurant service,management skills
+13317,delivery documentation,,hard,,,
+13336,manual handling,,hard,,,
+13354,sales administration,,hard,,,
+13374,sales coaching,,hard,,,
+13400,technical drawing interpretation,,hard,http://data.europa.eu/esco/skill/dfce2aba-783e-4e17-9c17-e74aca505ec2,interpret 2D plans,information skills
+13644,fmcg sales,,hard,,,
+13669,team building,,soft,http://data.europa.eu/esco/skill/eab3bafa-eebb-47bf-85ce-e336c5019108,team building,generic programmes and qualifications
+13810,nursing,,hard,,,
+13817,medication administration,,hard,,,
+13830,medical licence,,certification,,,
+13959,banking law,,hard,,,
+13960,contract law,,hard,http://data.europa.eu/esco/skill/5c606d18-6404-4047-b235-350f18e11827,contract law,"business, administration and law"
+13968,lawyer licence,,certification,,,
+13981,cross-selling,,hard,http://data.europa.eu/esco/skill/d9fe85a8-d69f-40bc-9a1f-57c23ec273cf,utilise cross-selling,"communication, collaboration and creativity"
+13994,php,,tool,http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f,PHP,information and communication technologies (icts)
+13996,crystal reports,,tool,,,
+14081,quality management systems,,hard,http://data.europa.eu/esco/skill/72b5b695-fe1c-4b21-97e4-fa3a680cab2e,implement quality management systems,management skills
+14150,online sales,,hard,,,
+14188,real estate marketing,,hard,,,
+14191,media relations,,hard,,,
+14212,c#,,tool,http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a,C#,information and communication technologies (icts)
+14221,database design,,hard,http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511,design database scheme,"communication, collaboration and creativity"
+14224,agile,,hard,http://data.europa.eu/esco/skill/0a9acb6b-1139-4be9-b431-3a80a959f2f4,Agile project management,"business, administration and law"
+14368,commercial law,,hard,http://data.europa.eu/esco/skill/d63c2bad-817d-4116-b4d8-b927cb01212d,commercial law,"business, administration and law"
+14509,self-motivation,,soft,,,
+14518,differentiated instruction,,hard,,,
+14532,classroom observation,,hard,,,
+23656,laboratory safety,,hard,http://data.europa.eu/esco/skill/6f571969-3640-4774-a9bc-fd2ef583fdec,apply safety procedures in laboratory,assisting and caring
+23658,equipment calibration,,hard,,,
+23699,teaching qualification,,certification,,,
+23762,content planning,,hard,,,
+23823,waste management,,hard,http://data.europa.eu/esco/skill/40f65a56-ccbe-4601-9f32-1cc6cdd24f28,waste management,services
+23824,gardening,,hard,,,
+23906,audit planning,,hard,http://data.europa.eu/esco/skill/ed0718f6-5823-4c74-9749-2936c9c06203,develop audit plan,management skills
+23984,color correction,,hard,,,
+24007,distribution management,,hard,,,
+24195,workshop management,,hard,,,
+24206,automotive repair,,hard,,,
+24207,vehicle diagnostics,,hard,http://data.europa.eu/esco/skill/af851217-a577-401a-b7ed-887865e92951,perform vehicle diagnostic procedures,constructing
+24235,docker,,tool,,,
+24238,mysql,,tool,http://data.europa.eu/esco/skill/4da171e5-779c-4983-a76f-91c16751e99f,MySQL,information and communication technologies (icts)
+24240,vmware,,tool,,,
+24257,layout design,,hard,,,
+24259,packaging design,,hard,http://data.europa.eu/esco/skill/e10d57dd-6717-4b24-961a-8a87c7e80b5d,plan new packaging designs,"communication, collaboration and creativity"
+24367,team management,,hard,http://data.europa.eu/esco/skill/cb668e89-6ef5-4ff3-ab4a-506010e7e70b,manage a team,management skills
+24400,beverage preparation,,hard,,,
+24547,packing,,hard,,,
+24628,financial management,,hard,http://data.europa.eu/esco/skill/52e53619-fa77-4f72-b237-5e4aae784dc2,financial management,"business, administration and law"
+24663,it governance,,hard,,,
+24864,architectural design,,hard,http://data.europa.eu/esco/skill/80c042de-bc1a-4d78-b266-35bc80ba3093,architectural design,"engineering, manufacturing and construction"
+24865,construction drawings,,hard,http://data.europa.eu/esco/skill/59ea80e1-463a-4dba-82c6-d0b6d577d532,technical drawings,"engineering, manufacturing and construction"
+24889,counselling,,hard,http://data.europa.eu/esco/skill/0ffed47f-d320-48cf-988d-40449825085c,counselling methods,health and welfare
+24890,child development,,hard,,,
+24929,baking,,hard,http://data.europa.eu/esco/skill/5626b3b1-5415-47f6-acf1-b573d457d180,bake goods,handling and moving
+24947,teacher evaluation,,hard,,,
+25081,cost reduction,,hard,,,
+25111,critical thinking,,soft,http://data.europa.eu/esco/skill/7dd94ad3-13d6-43fe-8b94-51fcbf67ced9,think critically,thinking skills and competences
+25305,territory management,,hard,,,
+25313,shop drawings,,hard,http://data.europa.eu/esco/skill/59ea80e1-463a-4dba-82c6-d0b6d577d532,technical drawings,"engineering, manufacturing and construction"
+25336,real estate market knowledge,,hard,http://data.europa.eu/esco/skill/6f6163dc-a801-416c-86e9-ce857d71c24d,real estate market,"business, administration and law"
+25436,windows,,tool,,,
+25497,leasing,,hard,http://data.europa.eu/esco/skill/a0225b42-4c3a-4551-962b-9facffa07d4c,leasing process,"business, administration and law"
+25534,document control,,hard,http://data.europa.eu/esco/skill/c241f5a5-e23f-47bf-ad24-d83ea0010166,ensure proper document management,information skills
+25555,food presentation,,hard,,,
+25587,art direction,,hard,,,
+25729,order management,,hard,http://data.europa.eu/esco/skill/ec66b111-d8d0-4516-88ba-ee0b6fe6f695,process customer orders,management skills
+25769,medical records,,hard,http://data.europa.eu/esco/skill/5d7890d5-d229-4b79-a5da-6819e38a52b6,health records management,"business, administration and law"
+25829,contractor management,,hard,http://data.europa.eu/esco/skill/d89f5cee-649a-44bd-9aa9-8e74bbdbd50d,monitor contractor performance,management skills
+25913,quantity surveying,,hard,http://data.europa.eu/esco/skill/9be758b6-a45d-403c-8943-68390ee2c961,quantity surveying,"engineering, manufacturing and construction"
+26368,promotion planning,,hard,,,
+26378,retail management,,hard,,,
+26417,culinary certificate,,certification,,,
+26436,office management,,hard,http://data.europa.eu/esco/skill/6a609f8f-1451-4102-ad2d-62c5270e1237,office administration,"business, administration and law"
+26631,virtualization,,hard,http://data.europa.eu/esco/skill/ae4f0cc6-e0b9-47f5-bdca-2fc2e6316dce,manage ICT virtualisation environments,working with computers
+26640,ccnp,,certification,,,
+26642,itil,,certification,http://data.europa.eu/esco/skill/d12e9d68-84c5-444e-aa98-d36533bf03f6,apply operations for an ITIL-based environment,assisting and caring
+26679,pricing,,hard,http://data.europa.eu/esco/skill/1c460d2d-90c6-4fc9-ad49-febb6e15605a,pricing strategies,"business, administration and law"
+26691,strategic thinking,,soft,http://data.europa.eu/esco/skill/6c870993-9341-438b-91c0-c7fe4f96d8f5,apply strategic thinking,management skills
+26777,banking products,,hard,http://data.europa.eu/esco/skill/3c209873-c757-47bb-91b5-9b6dc05df116,banking activities,"business, administration and law"
+26786,loan recovery,,hard,,,
+26816,automotive knowledge,,hard,,,
+27035,branch operations,,hard,,,
+27120,customer segmentation,,hard,http://data.europa.eu/esco/skill/136e0cab-0b19-48f7-9086-745d615f416b,customer segmentation,"business, administration and law"
+27189,digital banking,,hard,,,
+27206,microservices,,hard,,,
+27268,core banking systems,,tool,http://data.europa.eu/esco/skill/84f583f4-f32a-4202-9b92-e25f0c978410,core banking software,information and communication technologies (icts)
+27270,requirements analysis,,hard,http://data.europa.eu/esco/skill/b04f377b-ee80-4b38-aca1-19d266a23b17,analyse business requirements,information skills
+27296,shell scripting,,tool,http://data.europa.eu/esco/skill/5ef0c719-5bcb-49f8-b8eb-824388225333,use scripting programming,working with computers
+27314,prospecting,,hard,http://data.europa.eu/esco/skill/6d97bf55-6fb6-4795-8282-3ef915ae0bb8,prospect new customers,"communication, collaboration and creativity"
+27349,foreign exchange,,hard,http://data.europa.eu/esco/skill/2a38d8fa-92ad-46d3-9bcd-9e5c7f90ad2e,foreign valuta,"business, administration and law"
+27362,tax audit,,hard,,,
+27437,cfa,,certification,,,
+27460,vpn,,hard,http://data.europa.eu/esco/skill/acf0a78c-f4e3-4bd9-a5cc-9cf4791b3b95,implement a virtual private network,working with computers
+27489,persuasion,,soft,http://data.europa.eu/esco/skill/39e7d2a3-8d01-497c-8c5f-d51ab53a4a22,present arguments persuasively,"communication, collaboration and creativity"
+27524,supply planning,,hard,,,
+27568,applicant tracking systems,,tool,,,
+27610,telecommunications industry knowledge,,hard,http://data.europa.eu/esco/skill/60b44dab-03f1-46de-be08-0e5ba8662b3d,telecommunication industry,"engineering, manufacturing and construction"
+27760,node.js,,tool,,,
+27767,system monitoring,,hard,,,
+27773,loan portfolio management,,hard,http://data.europa.eu/esco/skill/c35b19ad-b06f-44e8-be9f-c20c68750346,monitor loan portfolio,information skills
+27879,motorcycle driving licence,,certification,http://data.europa.eu/esco/skill/e7f63440-6007-486b-948f-ea124839c418,drive two-wheeled vehicles,working with machinery and specialised equipment
+27907,devops,,hard,http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4,DevOps,information and communication technologies (icts)
+27911,active directory,,tool,http://data.europa.eu/esco/skill/d1e954cd-d290-4d80-97c0-7969960d2928,distributed directory information services,information and communication technologies (icts)
+28236,hardware maintenance,,hard,http://data.europa.eu/esco/skill/c77db25e-bb51-4a10-b2ad-99b48b1b4a37,maintain computer hardware,working with machinery and specialised equipment
+28252,inventory costing,,hard,,,
+28395,payment collection,,hard,,,
+28536,e-learning development,,hard,,,
+28644,etl,,hard,http://data.europa.eu/esco/skill/9d0d89be-bffa-4393-b6f6-8d05bea49051,"data extraction, transformation and loading tools",information and communication technologies (icts)
+28704,candidate screening,,hard,http://data.europa.eu/esco/skill/d763af4e-9132-4596-a537-6a82410169ce,undertake employee screening,information skills
+28731,press release writing,,hard,http://data.europa.eu/esco/skill/7800332c-a8eb-4792-8d72-50d509616154,draft press releases,"communication, collaboration and creativity"
+28983,patient education,,hard,,,
+29483,banking operations,,hard,http://data.europa.eu/esco/skill/3c209873-c757-47bb-91b5-9b6dc05df116,banking activities,"business, administration and law"
+29911,pre-sales support,,hard,,,
+29915,storage systems,,hard,,,
+30825,cocktail preparation,,hard,http://data.europa.eu/esco/skill/81d5b408-e805-4788-8dbd-42f22e8fd199,prepare mixed beverages,assisting and caring
+30850,vendor coordination,,hard,,,
+31102,nosql,,tool,http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c,NoSQL,information and communication technologies (icts)
+31119,collateral appraisal,,hard,,,
+31141,government relations,,hard,http://data.europa.eu/esco/skill/5e9de344-2bea-40dc-8410-f940121330e4,maintain relationships with government agencies,"communication, collaboration and creativity"
+31501,local market knowledge,,hard,,,
+31607,real estate law,,hard,http://data.europa.eu/esco/skill/b3a4924a-f793-485c-8dc1-54e12198d95d,property law,"business, administration and law"
+31985,partnership development,,hard,,,
+32231,registered nurse licence,,certification,,,
+32236,health screening,,hard,,,
+32249,debugging,,hard,http://data.europa.eu/esco/skill/2522a6ce-3202-4ac8-9f5b-b9cb5a3a83a1,debug software,working with computers
+32267,property listing,,hard,,,
+32283,campaign analytics,,hard,http://data.europa.eu/esco/skill/11c56452-fcec-4b00-9695-cca4728e5048,marketing analytics,"business, administration and law"
+32305,menu planning,,hard,http://data.europa.eu/esco/skill/5c6ca864-76d5-4217-b3e1-9a7ba7f8f47b,plan menus,"communication, collaboration and creativity"
+32317,hotel reservations,,hard,http://data.europa.eu/esco/skill/936a42f0-a586-4595-9e47-ca93210761fd,process reservations,information skills
+32318,guest check-in and check-out,,hard,,,
+32371,cisa,,certification,,,
+32416,cash flow forecasting,,hard,http://data.europa.eu/esco/skill/4b2db903-cd8e-48ce-97fb-a92db4def54e,financial forecasting,"business, administration and law"
+32439,internet banking,,tool,,,
+32491,pedagogy,,hard,http://data.europa.eu/esco/skill/a117f32c-662b-4dd9-b739-1230dd04cb60,pedagogy,education
+32502,data governance,,hard,,,
+32505,data warehousing,,hard,http://data.europa.eu/esco/skill/fd6d2981-3d4a-4ce2-9741-cfc98c5b74bd,implement data warehousing techniques,working with computers
+32507,data modelling,,hard,http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5,data models,information and communication technologies (icts)
+32601,backup and recovery,,hard,http://data.europa.eu/esco/skill/82de2df7-0d6c-42b1-94ac-b3e9a029e917,use back-up and recovery tools,working with computers
+32928,closing sales,,hard,,,
+33040,spring boot,,tool,,,
+33052,jenkins,,tool,http://data.europa.eu/esco/skill/f47a1998-0beb-43be-9f46-380aa4d183da,Jenkins (tools for software configuration management),information and communication technologies (icts)
+33141,educational technology,,tool,,,
+33182,safeguarding,,hard,http://data.europa.eu/esco/skill/c44fb412-b830-425e-9371-5451780fa973,provide safeguarding to individuals,assisting and caring
+33254,cambridge igcse,,hard,,,
+33410,content writing,,hard,http://data.europa.eu/esco/skill/be40c4c3-a855-4d67-9ca5-6f4428c34b0d,provide written content,"communication, collaboration and creativity"
+34191,revenue recognition,,hard,,,
+34208,kubernetes,,tool,,,
+34240,cleaning equipment,,hard,,,
+54148,ifrs,,hard,,,
+54455,survey design,,hard,,,
+54717,procurement systems,,tool,,,
+54874,general trade sales,,hard,,,
+55057,kyc procedures,,hard,,,
+55521,transaction monitoring,,hard,,,
+55565,sampling,,hard,http://data.europa.eu/esco/skill/17fa2e6a-ca80-4d60-afb0-03f170e9d5f3,collect samples,handling and moving
+55617,hvac,,hard,,,
+55988,upselling,,hard,http://data.europa.eu/esco/skill/306a1555-9fa2-47af-b996-a0a8833cbe81,upsell products,"communication, collaboration and creativity"
+56062,insurance products,,hard,http://data.europa.eu/esco/skill/fce3268c-c944-4a5f-8b9c-034a72d5df13,types of insurance,"business, administration and law"
+56092,bancassurance,,hard,,,
+56440,corporate secretarial,,hard,,,
+56508,hygiene standards,,hard,http://data.europa.eu/esco/skill/d9449998-c1f5-478c-a103-2255398cf0b6,apply hygiene standards,life skills and competences
+56510,reliability,,soft,http://data.europa.eu/esco/skill/113b4428-0a31-4199-8496-070af7854b91,meet commitments,self-management skills and competences
+56952,call centre operations,,hard,,,
+58640,user access management,,hard,http://data.europa.eu/esco/skill/5da73370-f6b9-417d-a94c-09bf01f84aa2,use access control software,working with computers
+59161,depreciation,,hard,http://data.europa.eu/esco/skill/64be6a06-52e8-4f5c-b64d-caa516cfa291,depreciation,"business, administration and law"
+59476,property leasing,,hard,,,
+59630,performance tuning,,hard,,,
+59781,quotation comparison,,hard,,,
+60108,treatment planning,,hard,,,
+60275,mongodb,,tool,,,
+60279,system architecture,,hard,,,
+61450,vba,,tool,,,
+62031,dashboard development,,hard,,,
+62141,branch management,,hard,,,
+63019,campaign planning,,hard,http://data.europa.eu/esco/skill/9c6e951f-aa88-4890-983d-e7a6ee49f5bb,plan marketing campaigns,management skills
+63414,pastry,,hard,http://data.europa.eu/esco/skill/15d5041a-4ff3-4527-ba5c-2445a4fd044a,cook pastry products,assisting and caring
+63432,software development life cycle,,hard,http://data.europa.eu/esco/skill/09f2f811-a3fb-4de3-a70f-6420a6935575,systems development life-cycle,information and communication technologies (icts)
+63464,code review,,hard,http://data.europa.eu/esco/skill/9d1b08b3-ba1e-41f6-a466-1ac1e62eb5f0,conduct ICT code review,working with computers
+64237,portfolio management,,hard,,,
+66455,tefl,,certification,,,
+66456,celta,,certification,,,
+66658,colour theory,,hard,,,
+66845,reservation management,,hard,http://data.europa.eu/esco/skill/936a42f0-a586-4595-9e47-ca93210761fd,process reservations,information skills
+67331,route-to-market management,,hard,,,
+68992,merchant acquisition,,hard,,,
+70866,nssf administration,,hard,,,
+70901,ansible,,tool,http://data.europa.eu/esco/skill/6f8a40d6-f9ce-43ec-a72f-d4213a53f3ed,Ansible,information and communication technologies (icts)
+70994,claims processing,,hard,http://data.europa.eu/esco/skill/c57fbedb-6e0b-49cf-9ba2-cf431d61972e,manage claims process,"communication, collaboration and creativity"
+71174,curriculum coordination,,hard,,,
+72178,legal proceedings,,hard,,,
+73520,gps navigation,,tool,http://data.europa.eu/esco/skill/97fb21db-a4e5-4b03-af21-03b9d510d872,operate GPS systems,working with computers
+76184,appointment setting,,hard,,,
+76403,wholesale sales,,hard,,,
+76616,customer needs analysis,,hard,http://data.europa.eu/esco/skill/31c83903-8fc8-4bd8-9ca4-7a98a9c31eae,perform customers’ needs analysis,"communication, collaboration and creativity"
+76844,modern trade sales,,hard,,,
+76864,wholesale distribution,,hard,,,
+77071,internet research,,tool,http://data.europa.eu/esco/skill/ba93b71b-c433-4a01-8246-ed2daa85a9a2,conduct web searches,core skills and competences
