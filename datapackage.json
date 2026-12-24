@@ -1,7 +1,7 @@
 {
   "name": "cambodian-job-market-data",
   "title": "Cambodian Job Market Data",
-  "description": "Cambodian job market data from online job postings: which occupations employers are hiring for and what they ask for, by occupation (ISCO-08 / CSCO), sector (ISIC Rev.4 groups) and company size: skills (linked to ESCO), education, experience, seniority, fields of study and advertised pay. Also what kind of work each occupation is (interests, subjects, activities), from O*NET. Grouped data only. Every group has at least 10 postings from at least 3 employers, no employer supplies more than half of a group, and each group carries a confidence level.",
+  "description": "Cambodian job market data from online job postings: which occupations employers are hiring for and what they ask for, by occupation (ISCO-08 / CSCO), sector (ISIC Rev.4 groups) and company size: skills (linked to ESCO), education, experience, seniority, fields of study, usual responsibilities and advertised pay. Also what kind of work each occupation is (interests, subjects, activities), from O*NET. Grouped data only. Every group has at least 10 postings from at least 3 employers, no employer supplies more than half of a group, and each group carries a confidence level.",
   "homepage": "https://github.com/lolidy7/cambodian-job-market-data",
   "licenses": [
     {
@@ -339,6 +339,61 @@
         ]
       },
       "path": "data/field_of_study_demand.csv",
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "occupation_responsibilities",
+      "title": "What people in an occupation usually do in Cambodia",
+      "description": "Duties mentioned in the postings of a 4-digit occupation. A duty is listed when at least 10 postings from at least 3 employers mention it and no employer supplies more than half of them. The wording is ACHIP's own; no posting text is included. All employers together, not split by sector or size.",
+      "schema": {
+        "primaryKey": [
+          "snapshot_date",
+          "isco_code",
+          "responsibility_en"
+        ],
+        "foreignKeys": [
+          {
+            "fields": "isco_code",
+            "reference": {
+              "resource": "occupations",
+              "fields": "isco_code"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "name": "snapshot_date",
+            "type": "date"
+          },
+          {
+            "name": "isco_code",
+            "type": "string",
+            "description": "ISCO-08 unit group (4 digits)."
+          },
+          {
+            "name": "responsibility_en",
+            "type": "string",
+            "description": "The duty, as a short phrase."
+          },
+          {
+            "name": "postings",
+            "type": "integer",
+            "description": "Postings in the occupation that mention the duty."
+          },
+          {
+            "name": "employers",
+            "type": "integer"
+          },
+          {
+            "name": "share_of_postings",
+            "type": "number",
+            "description": "0-1. Share of the occupation's postings that mention the duty."
+          }
+        ]
+      },
+      "path": "data/occupation_responsibilities.csv",
       "encoding": "utf-8-sig",
       "format": "csv",
       "mediatype": "text/csv"
@@ -733,6 +788,6 @@
       "mediatype": "text/csv"
     }
   ],
-  "version": "v0.2",
-  "created": "2026-12-23T19:15:41+00:00"
+  "version": "v0.3",
+  "created": "2026-12-24T17:19:47+00:00"
 }

@@ -4,7 +4,7 @@
 data comes from online job postings and is grouped by occupation, sector,
 company size and region. For each group it gives the number of postings and
 employers, plus the skills asked for (linked to ESCO), education, experience,
-seniority, fields of study and advertised pay. It also
+seniority, fields of study, usual responsibilities and advertised pay. It also
 describes what kind of work each occupation is, to help match people with
 careers.
 
@@ -17,7 +17,7 @@ ACHIP career-insights app on the same tables.
 | Publisher | ACHIP team (Open Data × AI Venture Hackathon 1.0) |
 | Source code | [github.com/lolidy7/achip](https://github.com/lolidy7/achip) |
 | Licence | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it freely and credit "Cambodian Job Market Data". |
-| Version | v0.2. Snapshot of postings open on 2026-12-22 |
+| Version | v0.3. Snapshot of postings open on 2026-12-22 |
 | Coverage | 3,490 job postings from 683 employers on CamHR, JobNet and Workingna |
 | Standards | ISCO-08 / CSCO occupations, ISIC Rev.4 sectors, ESCO v1.2 skills, O\*NET 31.1 interests |
 | Languages | English and Khmer names for occupations, sectors and size bands. Khmer skill names are planned. |
@@ -32,6 +32,7 @@ ACHIP career-insights app on the same tables.
 | `data/skill_demand.csv` | a skill asked for in an occupation group: share of postings |
 | `data/occupation_requirements.csv` | an education level, seniority level or experience band asked for in an occupation group |
 | `data/field_of_study_demand.csv` | a field of study named in an occupation group |
+| `data/occupation_responsibilities.csv` | a duty that people in an occupation usually have in Cambodia: postings, employers and share of postings that mention it |
 | `data/salary_ranges.csv` | advertised monthly pay (25th percentile, median, 75th percentile, USD) for an occupation, by experience and degree |
 | `data/occupation_profiles.csv` | what people in an occupation do, for 429 ISCO-08 unit groups, also those with few online postings |
 | `data/occupation_traits.csv` | how strongly an occupation matches an interest type (RIASEC), a school subject or an activity |
@@ -65,6 +66,9 @@ Example: *What do banks want from accountants?* Filter `skill_demand.csv` to
   average, and splits it by the experience asked for. Compare starting pay
   (`0`, `1-2`) with later pay (`3-4`, `5+`). If a 4-digit occupation has no
   row, its 3-digit or 2-digit parent describes similar careers.
+- **Responsibilities.** `occupation_responsibilities.csv` lists what the
+  postings say people do. Sort by `share_of_postings` for the main ones. The
+  share is a minimum: many ads describe the job in a few words only.
 - **Interests.** `occupation_traits.csv` comes from ratings of occupations in
   the United States. Use it for "what kind of work is this?", and use the
   other files for what Cambodian employers ask for and pay.
@@ -81,6 +85,9 @@ text, no company names and no personal data are included.
   totals are hidden too.
 - **Skills and fields.** A skill or field of study is listed only when at least
   3 employers in the group ask for it.
+- **Responsibilities.** A duty is listed only when the postings that mention it
+  pass the size and dominance rules themselves. The wording is ours, not copied
+  from an advertisement.
 
 ## Limits
 
@@ -88,7 +95,7 @@ text, no company names and no personal data are included.
   Workingna. Office, sales and business jobs in Phnom Penh are over-represented
   compared with the whole labour market. Farm, factory, trade and informal work
   is rarely posted online.
-- **One snapshot.** v0.2 is a single snapshot, so it has no trend data yet.
+- **One snapshot.** v0.3 is a single snapshot, so it has no trend data yet.
 - **AI tagging.** Occupations, skills, education and fields of study were
   tagged from the posting text by an AI model, with rules and spot checks. See
   [METHODOLOGY.md](METHODOLOGY.md).
@@ -100,7 +107,7 @@ text, no company names and no personal data are included.
 
 ## Credit
 
-Please cite as: *Cambodian Job Market Data, v0.2 (2026), CC BY 4.0.*
+Please cite as: *Cambodian Job Market Data, v0.3 (2026), CC BY 4.0.*
 
 This dataset uses:
 - **ESCO** © European Union, CC BY 4.0.

@@ -1,3 +1,4 @@
 ﻿version,snapshot_date,built_at,postings,employers,notes
 v0.1,2026-12-22,2026-12-23 09:23:15.788081+00:00,3490,683,"First release: one snapshot of open postings on CamHR, JobNet and Workingna."
 v0.2,2026-12-22,2026-12-23 19:15:41.688227+00:00,3490,683,"Adds advertised pay ranges and career profiles (interests, subjects, activities). Same snapshot as v0.1."
+v0.3,2026-12-22,2026-12-24 17:19:47.603962+00:00,3490,683,Adds usual responsibilities by occupation. Same snapshot as v0.2.

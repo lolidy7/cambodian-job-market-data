@@ -1,4 +1,4 @@
-# Methodology (v0.2)
+# Methodology (v0.3)
 
 ## 1. Collection
 
@@ -109,7 +109,26 @@ the files.
   together. They are split by the minimum experience asked for and by whether
   a degree is asked for.
 
-## 7. Interests, subjects and activities
+## 7. Responsibilities
+
+These are counted for 4-digit occupations, over all employers together.
+
+- **List.** For each occupation, an AI model (DeepSeek) reads up to 40 postings
+  from different employers and names 8 to 12 common duties in short, new
+  wording. The list is then kept, so counts can be compared between releases.
+- **Reading.** The model reads every posting and marks which of these duties it
+  mentions, with the words that show it. A mark counts only when a program
+  finds those words in the posting.
+- **Publishing.** A duty is listed when at least 10 postings from at least 3
+  employers mention it, and no employer supplies more than half of them. The
+  quoted words are never published.
+- **Accuracy.** 100 marks drawn from 19 occupations were compared with the
+  words that show them; about 9 in 10 were right. This check was done with an
+  AI model, not by a person. Most errors were related duties, such as filing
+  documents counted as reviewing invoices.
+- Occupations with few postings have few duties or none.
+
+## 8. Interests, subjects and activities
 
 These two tables describe the occupation itself and do not come from postings.
 
@@ -125,7 +144,7 @@ These two tables describe the occupation itself and do not come from postings.
 - The ratings suggest careers to explore. They are not a validated test for
   Cambodia.
 
-## 8. Confidence levels
+## 9. Confidence levels
 
 The thresholds come from a stability test. For each occupation, the employers
 were split into two random halves 30 times, and the top 10 skills of each half
@@ -137,7 +156,7 @@ were compared.
 | medium | 40+ postings, 15+ employers | about 7 of 10 |
 | early | 10+ postings, 3+ employers | about 5–6 of 10 |
 
-## 9. Known limits
+## 10. Known limits
 
 - **Online postings are not the whole labour market.**
   - The data over-represents office, sales, finance and marketing jobs and

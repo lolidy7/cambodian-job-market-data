@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.3 (snapshot 2026-12-22): responsibilities
+
+- Same postings as v0.2. The earlier tables have not changed.
+- New table:
+  - occupation_responsibilities: what people in an occupation usually do in
+    Cambodia, counted in the postings
+
 ## v0.2 (snapshot 2026-12-22): pay and career profiles
 
 - Same postings as v0.1. The v0.1 tables have not changed.
