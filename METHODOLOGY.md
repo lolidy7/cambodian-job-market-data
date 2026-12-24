@@ -28,8 +28,9 @@ posting is collected.
 
 ## 3. Tagging
 
-Each posting was read in full by an AI model (Claude), following written rules,
-and tagged with:
+Each posting was read in full by an AI model (Claude for the postings collected
+until 2026-12-23, DeepSeek for later ones), following the same written rules, and
+tagged with:
 - an **occupation** (ISCO-08 4-digit code, which is the same as CSCO)
 - **seniority**: entry, junior, mid, senior, manager or executive
 - **minimum education** and **minimum years of experience**
